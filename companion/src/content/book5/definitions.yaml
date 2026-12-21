@@ -85,11 +85,13 @@ items:
       $$A : B = C : D \iff \forall m, n \in \mathbb{N}:\ \begin{cases} mA > nB \Rightarrow mC > nD \\ mA = nB \Rightarrow mC = nD \\ mA < nB \Rightarrow mC < nD \end{cases}$$
       In terms of fractions: $A : B = C : D$ exactly when the fractions $n/m$ below $A/B$ are the same as
       those below $C/D$ — the same *Dedekind cut* of the rationals.
-    figure: |
-      <svg viewBox="0 0 300 120"><line class="l2" x1="20" y1="20" x2="80" y2="20"/><line class="l2" x1="20" y1="40" x2="110" y2="40"/><line class="l" x1="20" y1="70" x2="200" y2="70"/><line class="l" x1="20" y1="95" x2="200" y2="95"/><line class="thin" x1="80" y1="64" x2="80" y2="76"/><line class="thin" x1="140" y1="64" x2="140" y2="76"/><line class="thin" x1="110" y1="89" x2="110" y2="101"/><text class="fig-label" x="86" y="25">A</text><text class="fig-label" x="116" y="45">B</text><text class="fig-label" x="208" y="75">3A</text><text class="fig-label" x="208" y="100">2B</text><text class="fig-note" x="150" y="25">compare mA with nB …</text></svg>
+    widget: multiples-grid
     figureCaption: |
-      Three times $A$ against twice $B$: one of the infinitely many comparisons Def. 5 calls for. The same
-      comparison must come out the same way for $C$ and $D$.
+      Each cell of the left grid compares $m$ times $A$ with $n$ times $B$; the right grid does the same for
+      $C$ and $D$. Def. 5 says the ratios are the same when the two grids agree in every cell, for every $m$
+      and $n$, not only the ones shown. Point at a cell to read it; change the lengths or pick an example.
+      The coloured staircase in each grid is the cut that separates the fractions $n/m$ below the ratio
+      from those above it.
     interpretations: |
       Richard Dedekind (1872) said that his definition of the real numbers by cuts was inspired by this
       definition; Heath, in his long note, sets the two side by side. The difference is one of aim: Euclid
@@ -121,6 +123,11 @@ items:
     modern: |
       $A : B > C : D \iff \exists m, n:\ mA > nB \text{ and } mC \le nD$, i.e. some fraction $n/m$ lies
       below $A/B$ but not below $C/D$.
+    widget: multiples-grid-greater
+    figureCaption: |
+      The grids of Def. 5. Where they disagree (outlined), one ratio is the greater, and the ringed cell is the
+      witness pair $(m, n)$ with the least $m$. For the diagonal of a square against $1.41$ times a line, every
+      cell shown agrees: the first witness is at $m = 17$.
 
   - id: V.Def.8
     title: Proportion in three terms

@@ -5,6 +5,7 @@ import { peek, usePeek } from "../lib/peek";
 import { bookOf } from "../content/books";
 import type { Item } from "../types";
 import { Diagram } from "../components/Diagram";
+import { MultiplesGrid } from "../components/MultiplesGrid";
 import { Heath, JoyceLink, Rich } from "../components/Rich";
 import { PeekCard, RefGroups } from "../components/Refs";
 import { PanelShell } from "../components/Layout";
@@ -85,8 +86,9 @@ export function PrinciplesPage({ book, kind, select }: { book: string; kind: Exc
     navigate(hrefFor(id), true);
   };
 
+  const widget = selected?.principle?.widget;
   const fig = selected?.principle?.figure;
-  const joyceFig = !fig ? selected?.joyce?.figures[0] : undefined;
+  const joyceFig = !fig && !widget ? selected?.joyce?.figures[0] : undefined;
 
   return (
     <div className="reading">
@@ -135,7 +137,11 @@ export function PrinciplesPage({ book, kind, select }: { book: string; kind: Exc
 
       <PanelShell
         figure={
-          fig ? (
+          widget ? (
+            <figure className="svg-figure">
+              <MultiplesGrid key={selected!.id} mode={widget === "multiples-grid-greater" ? "greater" : "same"} />
+            </figure>
+          ) : fig ? (
             <figure className="svg-figure" dangerouslySetInnerHTML={{ __html: fig }} />
           ) : joyceFig ? (
             <Diagram joyceConfig={joyceFig.config} width={joyceFig.width} height={joyceFig.height} label={`Figure for ${selected!.label}`} compact />

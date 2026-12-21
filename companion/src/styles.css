@@ -330,6 +330,34 @@ h1, h2, h3, h4 { font-weight: 600; line-height: 1.2; }
 .svg-figure .arc { stroke: var(--euclid); stroke-width: 1.4; fill: none; }
 .svg-figure .no { stroke: var(--gap); stroke-width: 1.6; fill: none; }
 
+/* Book V, Defs. 5 and 7: the grid of comparisons of multiples (MultiplesGrid). */
+.mg svg { width: 100%; height: auto; display: block; max-height: none; }
+.mg .mg-bars { margin-bottom: 0.3rem; }
+.mg-c { stroke: none; }
+.mg-gt { fill: var(--euclid); fill-opacity: 0.7; }
+.mg-lt { fill: var(--note); fill-opacity: 0.16; }
+.mg-eq { fill: var(--select-rule); }
+.mg-c.mg-diff { stroke: var(--ink); stroke-width: 1.6; }
+.mg-c.mg-w { stroke: var(--gap); stroke-width: 2.6; }
+.mg-c.mg-h { stroke: var(--ink); stroke-width: 1; stroke-dasharray: 2 1.5; }
+.mg-ax { font: 8px var(--sans); fill: var(--muted); }
+.mg-axname { font-size: 7.5px; }
+.mg-cap { font: italic 10px var(--serif); fill: var(--ink); }
+.mg-legend { font: 0.75rem var(--sans); color: var(--muted); margin: 0.2rem 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.35rem; }
+.mg-key { display: inline-block; width: 0.7rem; height: 0.7rem; vertical-align: -0.08rem; }
+.mg-key.mg-gt { background: var(--euclid); opacity: 0.7; }
+.mg-key.mg-lt { background: color-mix(in srgb, var(--note) 16%, transparent); }
+.mg-key.mg-eq { background: var(--select-rule); }
+.mg-key.mg-diff-key { outline: 1.6px solid var(--ink); outline-offset: -1.6px; margin-left: 0.4rem; }
+.mg-status { font: 0.82rem/1.4 var(--sans); margin: 0.45rem 0 0.2rem; min-height: 2.3em; }
+.mg-controls { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+.mg-sliders { display: grid; grid-template-columns: 1fr 1fr; gap: 0.1rem 0.9rem; margin-top: 0.4rem; }
+.mg-sliders label { display: grid; grid-template-columns: 1rem 1fr 2.6rem; align-items: center; gap: 0.3rem; }
+.mg-sliders input { width: 100%; min-width: 0; accent-color: var(--euclid); }
+.mg-val { font: 0.75rem var(--sans); color: var(--muted); text-align: right; }
+.mg-presets { display: flex; flex-wrap: wrap; gap: 0.25rem; margin-top: 0.35rem; }
+.mg-presets .on { color: var(--euclid); }
+
 /* ─── Headers and nav ────────────────────────────────────────────────────── */
 .item-nav { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-size: 0.86rem; color: var(--muted); margin-bottom: 1.25rem; }
 .item-nav a { color: var(--ink-2); text-decoration: none; }

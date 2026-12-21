@@ -147,6 +147,8 @@ export interface PrincipleAnnotation {
   nonExamples?: Rich[];
   /** Inline SVG (uses currentColor + CSS classes) */
   figure?: string;
+  /** An interactive figure drawn by a component instead of `figure`: Book V's grid of multiples. */
+  widget?: "multiples-grid" | "multiples-grid-greater";
   figureCaption?: Rich;
   notes?: Rich;
   interpretations?: Rich;
