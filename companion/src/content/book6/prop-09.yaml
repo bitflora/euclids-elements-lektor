@@ -42,6 +42,9 @@ diagram:
 
   equal:
     - [AD, DE, EC]
+  readouts:
+    - show: ["AF : AB"]
+      note: "one third, wherever the points are"
 
 steps:
   - part: enunciation

@@ -58,6 +58,19 @@ diagram:
   caption: |
     Drag {A} (the common vertex) and the points {B}, {C}, {D} on the base line. {BG}, {GH} copy {BC}; {DK}, {KL} copy
     {CD}. Whenever the base {HC} is longer than {CL}, the triangle {AHC} is larger than {ALC}.
+  readouts:
+    - ["BC : CD", "ABC : ACD", "EC : CF"]
+
+explore:
+  - type: multiples-grid
+    title: The test of V.Def.5, run on this figure
+    intro: |
+      Euclid's proof takes $m$ copies of {BC} and $n$ of {CD}, and the same multiples of the triangles, and shows
+      that the bases and the triangles always compare alike. The grid makes every such comparison at once: row
+      $m$, column $n$ compares $m${BC} with $n${CD} on the left and $m${ABC} with $n${ACD} on the right. Drag the
+      figure: the two grids change, but always together — that is what "same ratio" means in [[V.Def.5]].
+    values: ["BC", "CD", "ABC", "ACD"]
+    names: ["BC", "CD", "ABC", "ACD"]
 
 steps:
   - part: enunciation

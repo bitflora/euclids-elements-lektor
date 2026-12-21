@@ -33,6 +33,10 @@ diagram:
   caption: |
     {ADE} is constructed so that $CA : AD = EA : AB$; slide {D} along {CA} produced, or drag {A}, {B}, {C}. The two
     triangles always have equal area.
+  readouts:
+    - ["CA : AD", "EA : AB"]
+    - show: ["ABC : ADE"]
+      note: "equal triangles"
 
 steps:
   - part: enunciation

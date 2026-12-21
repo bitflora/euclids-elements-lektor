@@ -60,6 +60,9 @@ diagram:
     - [DF, AC]
     - [angABC, angDCE]
     - [angACB, angCED]
+  readouts:
+    - ["AB : BC", "DC : CE"]
+    - ["BA : AC", "CD : DE"]
 
 steps:
   - part: enunciation

@@ -115,7 +115,17 @@ export interface DiagramSpec {
   /** Classes of parts the proposition declares equal; each class is drawn in its own colour. */
   equal?: string[][];
   caption?: Rich;
+  /**
+   * Live numbers shown under the figure, recomputed as it is dragged. Each row lists
+   * quantities the proposition says are the same; they are ticked when they agree.
+   * An item is an expression in the figure's letters (see lib/measure.ts), or
+   * { label, expr } to show it under another name.
+   */
+  readouts?: ReadoutRow[];
 }
+
+export type ReadoutItem = string | { label: string; expr: string };
+export type ReadoutRow = ReadoutItem[] | { show: ReadoutItem[]; note?: string };
 
 export interface ReconstructionLine {
   /** 1-based step numbers of Euclid's proof that this line reconstructs. */
@@ -129,6 +139,8 @@ export interface PropositionAnnotation {
   title: string;
   paraphrase: Rich;
   diagram: DiagramSpec;
+  /** Interactive explorations, shown in the panel's Explore tab. */
+  explore?: Exploration[];
   steps: StepAnnotation[];
   reconstruction: { preamble?: Rich; lines: ReconstructionLine[]; closing?: Rich };
   commentary?: Rich;
@@ -148,11 +160,33 @@ export interface PrincipleAnnotation {
   /** Inline SVG (uses currentColor + CSS classes) */
   figure?: string;
   /** An interactive figure drawn by a component instead of `figure`: Book V's grid of multiples. */
-  widget?: "multiples-grid" | "multiples-grid-greater";
+  widget?: WidgetName;
   figureCaption?: Rich;
   notes?: Rich;
   interpretations?: Rich;
 }
+
+export type WidgetName =
+  | "multiples-grid"
+  | "multiples-grid-greater"
+  | "similar-figures"
+  | "compound-ratio"
+  | "golden-section";
+
+/** One exploration in a proposition's Explore tab. */
+export type Exploration = { title: string; intro?: Rich } & (
+  | {
+      type: "multiples-grid";
+      /** A, B, C, D as expressions in the figure's letters, followed live. */
+      values: [string, string, string, string];
+      /** How to name them in the grid. */
+      names: [string, string, string, string];
+    }
+  | { type: "application"; mode: "greatest" | "defect" | "excess" }
+  | { type: "duplicate-ratio" }
+  | { type: "compound-ratio" }
+  | { type: "golden-section" }
+);
 
 // ─── The assembled corpus the UI reads ───────────────────────────────────
 export interface Step extends StepAnnotation {

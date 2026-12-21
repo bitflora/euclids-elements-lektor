@@ -44,6 +44,10 @@ diagram:
 
   equal:
     - [angABC, angDEF]
+  readouts:
+    - ["AB : BC", "DE : EF"]
+    - show: ["AB : BG"]
+      note: "equals AB : BC only when G reaches C"
 
 steps:
   - part: enunciation

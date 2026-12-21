@@ -67,6 +67,18 @@ diagram:
   caption: |
     Two equal circles. Drag {A}, {B}, {C} (the second circle follows in size), or slide {D}, {E}, {F}. {CK}, {KL} repeat the arc {BC} and {FM}, {MN}
     repeat {EF}.
+  readouts:
+    - ["∠BGC : ∠EHF", "∠BAC : ∠EDF", { label: "arc BC : arc EF", expr: "GB·∠BGC : HE·∠EHF" }]
+
+explore:
+  - type: multiples-grid
+    title: The test of V.Def.5, run on this figure
+    intro: |
+      As in [[VI.1]], Euclid lays off equal arcs ({CK}, {KL} after {BC}; {FM}, {MN} after {EF}) and shows the arcs
+      and the angles at the centre compare alike for every choice of multiples. Row $m$, column $n$ compares
+      $m$ arc {BC} with $n$ arc {EF} (left) and $m$ angle {BGC|angBGC} with $n$ angle {EHF|angEHF} (right).
+    values: ["GB·∠BGC", "HE·∠EHF", "∠BGC", "∠EHF"]
+    names: ["arc BC", "arc EF", "∠BGC", "∠EHF"]
 
 steps:
   - part: enunciation

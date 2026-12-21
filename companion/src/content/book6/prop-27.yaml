@@ -64,6 +64,17 @@ diagram:
 
   equal:
     - [AC, CB]
+  readouts:
+    - show: ["AF : AD"]
+      note: "never more than 1: AD, on the half, is the greatest"
+
+explore:
+  - type: application
+    mode: greatest
+    title: Why the half gives the greatest
+    intro: |
+      Drawn as rectangles on $AB = 1$, with the defect of the shape of {D} (sides as $1 : k$). If the applied
+      figure ends at distance $x$ from {A}, its area is $k\,x(1 - x)$, a parabola with its top at the half. Dashed: the figure applied to the half, with its defect.
 
 steps:
   - part: enunciation

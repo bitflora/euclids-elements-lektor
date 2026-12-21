@@ -10,6 +10,7 @@ import { Heath } from "../components/Rich";
 import { PeekCard } from "../components/Refs";
 import { PanelShell } from "../components/Layout";
 import { StepNotes } from "../components/StepNotes";
+import { ExplorePanel } from "../components/Explore";
 import { Overview, ProseView, StepsView } from "../components/Proposition";
 import { KINDS, SectionHead } from "./PrinciplesPage";
 
@@ -122,6 +123,12 @@ export function PropositionsPage({ book, select, step }: { book: string; select?
 
   const joyceFig = shown && !ann ? shown.joyce?.figures[0] : undefined;
 
+  // The panel's tabs: notes, and the proposition's explorations if it has any.
+  const explore = ann?.explore;
+  const [tab, setTab] = useState<"notes" | "explore">("notes");
+  useEffect(() => setTab("notes"), [shown?.id, stepIdx]);
+  const exploring = tab === "explore" && !!explore?.length && stack.length === 0;
+
   return (
     <div className="reading">
       <main className="text-col" ref={mainRef}>
@@ -164,9 +171,14 @@ export function PropositionsPage({ book, select, step }: { book: string; select?
         tabs={
           shown && (
             <div className="tabs" role="tablist">
-              <button role="tab" aria-selected className="on">
+              <button role="tab" aria-selected={!exploring} className={exploring ? "" : "on"} onClick={() => setTab("notes")}>
                 Notes
               </button>
+              {!!explore?.length && (
+                <button role="tab" aria-selected={exploring} className={exploring ? "on" : ""} onClick={() => setTab("explore")}>
+                  Explore
+                </button>
+              )}
             </div>
           )
         }
@@ -175,6 +187,8 @@ export function PropositionsPage({ book, select, step }: { book: string; select?
       >
         {stack.length > 0 ? (
           <PeekCard id={stack[stack.length - 1]} depth={stack.length} onBack={() => peek.back()} />
+        ) : exploring ? (
+          <ExplorePanel key={shown!.id} list={explore!} />
         ) : cur ? (
           <StepNotes
             item={selected!}

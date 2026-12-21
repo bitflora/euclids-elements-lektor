@@ -44,6 +44,15 @@ diagram:
 
   equal:
     - [EF, AB]
+  readouts:
+    - ["AB : AE", "AE : EB"]
+
+explore:
+  - type: golden-section
+    title: The cut that repeats
+    intro: |
+      Move the cut point. Only one position makes $AB : AC = AC : CB$; there, laying the less part off on the
+      greater cuts the greater in the same ratio again, and so on without end.
 
 steps:
   - part: enunciation

@@ -10,8 +10,9 @@
 //                  text on the page (geomlib's bold `emphasized`)
 
 import { useEffect, useId, useMemo, useRef, useState } from "react";
-import type { DiagramSpec } from "../types";
+import type { DiagramSpec, ReadoutItem, ReadoutRow } from "../types";
 import { diagramBus } from "../lib/diagramBus";
+import { agree, evaluate, figureBus, fmtValue, parse, type Figure } from "../lib/measure";
 
 interface Props {
   spec?: DiagramSpec;
@@ -62,6 +63,17 @@ export function Diagram({ spec, joyceConfig, width, height, highlight, visible, 
   const [failed, setFailed] = useState(false);
   const [generation, setGeneration] = useState(0);
   const hovered = useRef<string | null>(null);
+  // Bumped whenever the figure may have moved, so the readouts recompute.
+  const [tick, setTick] = useState(0);
+  const frame = useRef(0);
+  const moved = () => {
+    if (frame.current) return;
+    frame.current = requestAnimationFrame(() => {
+      frame.current = 0;
+      setTick((t) => t + 1);
+      figureBus.publish(slate.current as unknown as Figure | null);
+    });
+  };
 
   const w = spec?.width ?? width ?? 340;
   const h = spec?.height ?? height ?? 260;
@@ -129,6 +141,7 @@ export function Diagram({ spec, joyceConfig, width, height, highlight, visible, 
         }
       });
       slate.current.clearVisibility();
+      moved();
     } catch (e) {
       console.warn("geomlib.init failed", e);
       setFailed(true);
@@ -138,6 +151,7 @@ export function Diagram({ spec, joyceConfig, width, height, highlight, visible, 
       const i = g.slates.indexOf(mine);
       if (i >= 0) g.slates.splice(i, 1);
       slate.current = null;
+      figureBus.publish(null);
       el.innerHTML = "";
     };
   }, [spec, joyceConfig, w, h, uid, label, generation]);
@@ -184,13 +198,74 @@ export function Diagram({ spec, joyceConfig, width, height, highlight, visible, 
 
   return (
     <figure className={`diagram${compact ? " compact" : ""}`}>
-      <div className="diagram-canvas" ref={host} style={{ aspectRatio: `${w} / ${h}`, maxWidth: w }} />
+      <div
+        className="diagram-canvas"
+        ref={host}
+        style={{ aspectRatio: `${w} / ${h}`, maxWidth: w }}
+        onPointerMove={(e) => e.buttons && moved()}
+        onPointerUp={moved}
+        onTouchMove={moved}
+      />
       {failed && <p className="diagram-failed">The diagram library did not load.</p>}
+      {spec?.readouts && slate.current && <Readouts rows={spec.readouts} fig={slate.current as unknown as Figure} tick={tick} />}
       <div className="diagram-tools">
         <button type="button" className="btn-quiet" onClick={reset} title="Put every point back where it started">
           ↺ Reset diagram
         </button>
       </div>
     </figure>
+  );
+}
+
+// ─── Live readouts ───────────────────────────────────────────────────────
+/** An expression's letters as hoverable names, so pointing at one lights it. */
+function Lettered({ src }: { src: string }) {
+  const parts = src.split(/(∠?[A-Z][A-Za-z0-9′']*)/g);
+  return (
+    <>
+      {parts.map((p, i) =>
+        i % 2 ? (
+          <span key={i} className="el" data-el={p.startsWith("∠") ? `ang${p.slice(1)}` : p} tabIndex={0}>
+            {p}
+          </span>
+        ) : (
+          p
+        ),
+      )}
+    </>
+  );
+}
+
+function Readouts({ rows, fig }: { rows: ReadoutRow[]; fig: Figure; tick: number }) {
+  return (
+    <div className="readouts" aria-live="off">
+      {rows.map((row, r) => {
+        const items: ReadoutItem[] = Array.isArray(row) ? row : row.show;
+        const note = Array.isArray(row) ? undefined : row.note;
+        const vals = items.map((it) => {
+          const expr = typeof it === "string" ? it : it.expr;
+          return { label: typeof it === "string" ? it : it.label, v: evaluate(fig, expr), isAngle: parse(expr).isAngle };
+        });
+        const ok = agree(vals.map((x) => x.v));
+        return (
+          <p key={r} className={`readout${ok ? " agree" : ""}`}>
+            {vals.map((x, i) => (
+              <span key={i} className="ro-item">
+                <span className="ro-expr">
+                  <Lettered src={x.label} />
+                </span>{" "}
+                = <span className="ro-val">{fmtValue(x.v, x.isAngle)}</span>
+              </span>
+            ))}
+            {ok && (
+              <span className="ro-ok" title="These agree, however the figure is dragged">
+                ✓
+              </span>
+            )}
+            {note && <span className="ro-note">{note}</span>}
+          </p>
+        );
+      })}
+    </div>
   );
 }

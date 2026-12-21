@@ -99,6 +99,17 @@ diagram:
     - [AE, EB]
     - [FL, FE]
     - [FLM, KH]
+  readouts:
+    - show: ["AO : C"]
+      note: "the applied figure equals C"
+
+explore:
+  - type: application
+    mode: excess
+    title: Application with an excess as an equation
+    intro: |
+      With $AB = 1$ and an excess of the shape of {D} (sides as $1 : k$) on the overshoot $BP = x$, the applied
+      figure has area $k\,x(1 + x)$. The curve rises without bound, so $k\,x(1 + x) = C$ always has a solution.
 
 steps:
   - part: enunciation

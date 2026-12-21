@@ -22,10 +22,10 @@ items:
     nonExamples:
       - 'a square and a rhombus that is not a square (sides proportional, angles not equal)'
       - 'a square and a non-square rectangle (angles equal, sides not proportional)'
-    figure: |
-      <svg viewBox="0 0 300 120"><polygon class="fill" points="30,100 110,100 60,40"/><polygon class="fill" points="150,105 270,105 195,15"/><text class="fig-note" x="70" y="116" text-anchor="middle">ABC</text><text class="fig-note" x="210" y="118" text-anchor="middle">DEF</text></svg>
+    widget: similar-figures
     figureCaption: |
-      Same angles; every side of the second is 1½ times the corresponding side of the first.
+      Change the second figure. For parallelograms, equal angles and proportional sides can each hold without the
+      other (the rectangle, the rhombus); for triangles they cannot be separated.
     notes: |
       Joyce points out that the definition takes for granted a *correspondence* between the vertices,
       taken in order; "the sides about the equal angles" only makes sense once it is fixed which angle
@@ -64,10 +64,9 @@ items:
       $AB : AC = AC : CB$ with $AC > CB$. If $AB = 1$ and $AC = x$, then $1/x = x/(1 - x)$, so
       $x^2 + x - 1 = 0$ and $x = \frac{\sqrt5 - 1}{2} \approx 0.618$; the ratio $AB : AC$ is the golden
       ratio $\varphi = \frac{1 + \sqrt5}{2} \approx 1.618$.
-    figure: |
-      <svg viewBox="0 0 300 70"><line class="l" x1="30" y1="35" x2="270" y2="35"/><circle class="pt" cx="30" cy="35" r="2.5"/><circle class="pt" cx="178" cy="35" r="2.5"/><circle class="pt" cx="270" cy="35" r="2.5"/><text class="fig-label" x="26" y="58">A</text><text class="fig-label" x="174" y="58">C</text><text class="fig-label" x="266" y="58">B</text></svg>
+    widget: golden-section
     figureCaption: |
-      $AB : AC = AC : CB$.
+      $AB : AC = AC : CB$ at one point only; there the cut repeats in the greater part.
     notes: |
       The name "golden section" is modern (19th century); Euclid's term is ἄκρος καὶ μέσος λόγος, "extreme
       and mean ratio".
@@ -99,6 +98,9 @@ items:
       [[V.22]].
     modern: |
       $(a : b) \cdot (c : d) = ac : bd$; with a common middle term, $(a : b)(b : c) = a : c$.
+    widget: compound-ratio
+    figureCaption: |
+      The ratio compounded of $BC : CG$ and $DC : CE$, as [[VI.23]] builds it: chained through a middle term *L*.
     interpretations: |
       The interpolated definition speaks of multiplying the "sizes" (πηλικότητες) of ratios — treating
       ratios as numbers, which Book V carefully avoids. That is one reason for thinking it is not Euclid's.

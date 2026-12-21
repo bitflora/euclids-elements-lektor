@@ -35,6 +35,10 @@ diagram:
 
   equal:
     - [B, D]
+  readouts:
+    - ["A : B", "B : C"]
+    - show: ["A·C : B²"]
+      note: "rectangle A, C against the square on B"
 
 steps:
   - part: enunciation

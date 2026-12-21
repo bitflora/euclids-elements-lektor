@@ -43,6 +43,9 @@ diagram:
   caption: |
     Slide {A} round the semicircle (the angle at {A} stays right), drag {B}, {C}, or the free corners {E}, {F} of the figure on {BC}: the
     figures on {BA} and {AC} keep its shape, and their areas always add up to its area.
+  readouts:
+    - show: ["ABHG + CANK : BCFE"]
+      note: "the figures on the legs make up the figure on the hypotenuse"
 
 steps:
   - part: enunciation

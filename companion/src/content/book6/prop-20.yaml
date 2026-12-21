@@ -102,6 +102,16 @@ diagram:
     - [angEBC, angLGH]
     - [angBAC, angGFH]
     - [angAMB, angFNG]
+  readouts:
+    - ["ABCDE : FGHKL", "(AB : FG)²"]
+    - ["ABE : FGL", "EBC : LGH", "ECD : LHK"]
+
+explore:
+  - type: duplicate-ratio
+    title: Areas go as the square of the sides
+    intro: |
+      Each similar polygon is cut into similar triangles, and every pair of triangles is in the duplicate ratio
+      of the sides ([[VI.19]]), so the wholes are too. The triangle case, for any scale:
 
 steps:
   - part: enunciation

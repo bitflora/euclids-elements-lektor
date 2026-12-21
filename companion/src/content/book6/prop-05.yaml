@@ -62,6 +62,10 @@ diagram:
     - [angBCA, angEFD, angEFG]
     - [DE, EG]
     - [FD, FG]
+  readouts:
+    - ["AB : BC", "DE : EF"]
+    - ["∠ABC", "∠DEF"]
+    - ["∠BCA", "∠EFD"]
 
 steps:
   - part: enunciation

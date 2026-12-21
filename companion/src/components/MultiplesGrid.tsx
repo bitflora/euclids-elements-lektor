@@ -3,7 +3,8 @@
 // compares mA with nB; the right grid compares mC with nD. Two ratios are the
 // same exactly when the two grids agree in every cell, for every m and n; a
 // cell where they disagree is the witness Def. 7 asks for.
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { evaluate, figureBus } from "../lib/measure";
 
 export type GridPreset = { label: string; a: number; b: number; c: number; d: number };
 
@@ -52,12 +53,36 @@ function findWitness(a: number, b: number, c: number, d: number): Witness | null
   return null;
 }
 
+/** "3A", but "3 arc BC": a multiplier, run on to a short name. */
+const times = (k: number | string, name: string) => (name.includes(" ") ? `${k} ${name}` : `${k}${name}`);
+
 const SIGN = { 1: ">", 0: "=", [-1]: "<" } as Record<number, string>;
 const fmt = (x: number) => (Number.isInteger(x) ? String(x) : x.toFixed(3).replace(/0+$/, ""));
 
-export function MultiplesGrid({ mode = "same" }: { mode?: "same" | "greater" }) {
+/**
+ * `live`: instead of sliders, take A, B, C, D from the figure on screen — four
+ * expressions in its letters (lib/measure.ts) — and follow it as it is dragged.
+ */
+export function MultiplesGrid({
+  mode = "same",
+  live,
+}: {
+  mode?: "same" | "greater";
+  live?: { exprs: [string, string, string, string]; names: [string, string, string, string] };
+}) {
   const presets = GRID_PRESETS[mode];
   const [v, setV] = useState(presets[0]);
+  const N = (live?.names ?? ["A", "B", "C", "D"]) as [string, string, string, string];
+  const liveKey = live?.exprs.join("|");
+  useEffect(() => {
+    if (!live) return;
+    return figureBus.subscribe((f) => {
+      if (!f) return;
+      const [a, b, c, d] = live.exprs.map((e) => evaluate(f, e));
+      if ([a, b, c, d].every((x) => Number.isFinite(x) && x > 0)) setV({ label: "", a, b, c, d });
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [liveKey]);
   const [win, setWin] = useState({ m0: 0, n0: 0 }); // the grid shows m0+1 … m0+G, n0+1 … n0+G
   const [hover, setHover] = useState<{ m: number; n: number } | null>(null);
 
@@ -91,7 +116,7 @@ export function MultiplesGrid({ mode = "same" }: { mode?: "same" | "greater" }) 
             className={`mg-c mg-${s > 0 ? "gt" : s < 0 ? "lt" : "eq"}${s !== t ? " mg-diff" : ""}${isW ? " mg-w" : ""}${isH ? " mg-h" : ""}`}
             onPointerEnter={() => setHover({ m, n })}
           >
-            <title>{`${m}${names[0]} ${SIGN[s]} ${n}${names[1]}`}</title>
+            <title>{`${times(m, names[0])} ${SIGN[s]} ${times(n, names[1])}`}</title>
           </rect>,
         );
       }
@@ -116,7 +141,7 @@ export function MultiplesGrid({ mode = "same" }: { mode?: "same" | "greater" }) 
         {labels}
         {cells}
         <text className="mg-cap" x={dx + AXIS + (G * CELL) / 2} y={AXIS + G * CELL + 14} textAnchor="middle">
-          {`m${names[0]} against n${names[1]}`}
+          {`${times("m", names[0])} against ${times("n", names[1])}`}
         </text>
       </g>
     );
@@ -124,7 +149,8 @@ export function MultiplesGrid({ mode = "same" }: { mode?: "same" | "greater" }) 
 
   // Bars for A, B (left) and C, D (right), each pair on its own scale: they may be of different kinds.
   const bars = (p: number, q: number, dx: number, names: [string, string]) => {
-    const k = (GRID_W - 22) / Math.max(p, q);
+    const off = 8 + 8 * Math.max(names[0].length, names[1].length);
+    const k = (GRID_W - off - 6) / Math.max(p, q);
     return (
       <g>
         {[p, q].map((len, i) => (
@@ -132,7 +158,7 @@ export function MultiplesGrid({ mode = "same" }: { mode?: "same" | "greater" }) 
             <text className="fig-label" x={dx} y={14 + i * 18}>
               {names[i]}
             </text>
-            <line className={i ? "l" : "l2"} x1={dx + 16} x2={dx + 16 + len * k} y1={9 + i * 18} y2={9 + i * 18} />
+            <line className={i ? "l" : "l2"} x1={dx + off} x2={dx + off + len * k} y1={9 + i * 18} y2={9 + i * 18} />
           </g>
         ))}
       </g>
@@ -145,16 +171,16 @@ export function MultiplesGrid({ mode = "same" }: { mode?: "same" | "greater" }) 
   return (
     <div className="mg" onPointerLeave={() => setHover(null)}>
       <svg viewBox={`0 0 ${2 * GRID_W + GAP} 40`} className="mg-bars" aria-hidden="true">
-        {bars(a, b, 0, ["A", "B"])}
-        {bars(c, d, GRID_W + GAP, ["C", "D"])}
+        {bars(a, b, 0, [N[0], N[1]])}
+        {bars(c, d, GRID_W + GAP, [N[2], N[3]])}
       </svg>
       <svg
         viewBox={`0 0 ${2 * GRID_W + GAP} ${AXIS + G * CELL + 20}`}
         role="img"
         aria-label="Comparisons of multiples: mA with nB on the left, mC with nD on the right"
       >
-        {grid(a, b, [c, d], 0, ["A", "B"])}
-        {grid(c, d, [a, b], GRID_W + GAP, ["C", "D"])}
+        {grid(a, b, [c, d], 0, [N[0], N[1]])}
+        {grid(c, d, [a, b], GRID_W + GAP, [N[2], N[3]])}
       </svg>
       <p className="mg-legend">
         <span className="mg-key mg-gt" /> greater <span className="mg-key mg-eq" /> equal <span className="mg-key mg-lt" /> less
@@ -164,13 +190,14 @@ export function MultiplesGrid({ mode = "same" }: { mode?: "same" | "greater" }) 
       <p className="mg-status" aria-live="polite">
         {h && hs ? (
           <>
-            m = {h.m}, n = {h.n}: {h.m}A {SIGN[hs[0]]} {h.n}B and {h.m}C {SIGN[hs[1]]} {h.n}D —{" "}
+            m = {h.m}, n = {h.n}: {times(h.m, N[0])} {SIGN[hs[0]]} {times(h.n, N[1])} and {times(h.m, N[2])} {SIGN[hs[1]]}{" "}
+            {times(h.n, N[3])} —{" "}
             {hs[0] === hs[1] ? "alike." : <b>they differ.</b>}
           </>
         ) : same ? (
           <>
             <b>Same ratio.</b> Every comparison agrees, for every m and n, not only those shown.
-            {!hasEqualCell(a, b) ?" No cell is ever “equal”: the magnitudes are incommensurable." : ""}
+            {!live && !hasEqualCell(a, b) ?" No cell is ever “equal”: the magnitudes are incommensurable." : ""}
           </>
         ) : witness ? (
           <>
@@ -205,6 +232,8 @@ export function MultiplesGrid({ mode = "same" }: { mode?: "same" | "greater" }) 
         )}
       </div>
 
+      {!live && (
+      <>
       <div className="mg-sliders">
         {(["a", "b", "c", "d"] as const).map((k) => (
           <label key={k}>
@@ -229,6 +258,8 @@ export function MultiplesGrid({ mode = "same" }: { mode?: "same" | "greater" }) 
           </button>
         ))}
       </div>
+      </>
+      )}
     </div>
   );
 }

@@ -49,6 +49,10 @@ diagram:
   caption: |
     Drag the vertices of {ABC} and of {D}. {BE} is applied to {BC} equal to {ABC}, {CM} applied to {CE} equal to {D}; {GH} is the mean
     proportional between {BC} and {CF}, and {KGH} on it has the shape of {ABC} and the size of {D}.
+  readouts:
+    - show: ["KGH : D"]
+      note: "the size of D"
+    - ["BC : GH", "GH : CF"]
 
 steps:
   - part: enunciation

@@ -64,6 +64,9 @@ diagram:
   equal:
     - [DH, FG]
     - [HK, GB]
+  readouts:
+    - ["AF : FG", "AD : DE"]
+    - ["FG : GB", "DE : EC"]
 
 steps:
   - part: enunciation

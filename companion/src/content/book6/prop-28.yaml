@@ -103,6 +103,20 @@ diagram:
     - [AE, EB]
     - [GO, KL]
     - [GP, LM]
+  readouts:
+    - show: ["ST : C"]
+      note: "the applied figure equals C"
+    - show: ["C : AG"]
+      note: "must not exceed 1 (VI.27)"
+
+explore:
+  - type: application
+    mode: defect
+    title: Application with a defect as an equation
+    intro: |
+      With $AB = 1$ and the defect of the shape of {D} (sides as $1 : k$), the figure applied along $AS = x$ has
+      area $k\,x(1 - x)$. Setting it equal to {C} is the quadratic $k\,x(1 - x) = C$: the line {C} meets the curve
+      twice, once, or not at all. Dashed: the figure applied to the half, with its defect.
 
 steps:
   - part: enunciation

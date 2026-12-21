@@ -58,6 +58,17 @@ diagram:
   caption: |
     {AC} and {CF} are placed with their equal angles vertical at {C}. Drag {A}, {C}, {F}, {H}, or the lower end of {K}: {L} and {M}
     are constructed so that $BC : CG = K : L$ and $DC : CE = L : M$.
+  readouts:
+    - ["BC : CG", "K : L"]
+    - ["DC : CE", "L : M"]
+    - ["AC : CF", "K : M", "(BC : CG)·(DC : CE)"]
+
+explore:
+  - type: compound-ratio
+    title: Compounding two ratios
+    intro: |
+      Euclid takes any line {K}, finds {L} with $K : L = BC : CG$ and {M} with $L : M = DC : CE$, and shows the
+      parallelograms are as $K : M$. Change the sides and watch the chain.
 
 steps:
   - part: enunciation

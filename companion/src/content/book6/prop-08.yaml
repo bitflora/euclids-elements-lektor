@@ -44,6 +44,9 @@ diagram:
   equal:
     - [angBAC, angADB, angADC]
     - [angACB, angBAD]
+  readouts:
+    - ["BD : DA", "DA : DC"]
+    - ["CB : BA", "BA : BD"]
 
 steps:
   - part: enunciation

@@ -53,6 +53,8 @@ diagram:
     - [A, DG]
     - [B, GE]
     - [C, DH]
+  readouts:
+    - ["A : B", "C : HF"]
 
 steps:
   - part: enunciation

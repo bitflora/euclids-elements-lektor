@@ -65,6 +65,8 @@ diagram:
 
   equal:
     - [angAFG, angDCA]
+  readouts:
+    - ["AB : AD", "AE : AG", "CK : CH"]
 
 steps:
   - part: enunciation

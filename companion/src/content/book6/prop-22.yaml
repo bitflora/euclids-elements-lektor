@@ -63,6 +63,9 @@ diagram:
 
   equal:
     - [EF, QR]
+  readouts:
+    - ["AB : CD", "EF : GH"]
+    - ["KAB : LCD", "MF : NH"]
 
 steps:
   - part: enunciation

@@ -55,6 +55,9 @@ diagram:
     - [DE, DG]
     - [EF, FG]
     - [angABC, angDEF]
+  readouts:
+    - ["BA : AC", "ED : DF"]
+    - ["∠ABC", "∠DEF"]
 
 steps:
   - part: enunciation

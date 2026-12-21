@@ -42,6 +42,10 @@ diagram:
   caption: |
     {AB} and {BC} are drawn as the two complements about the diagonal of a larger parallelogram, so they are always
     equal ([[I.43]]). Slide {B} along that diagonal, or drag {A}, {C}.
+  readouts:
+    - ["DB : BE", "GB : BF"]
+    - show: ["AB : BC"]
+      note: "equal parallelograms"
 
 steps:
   - part: enunciation

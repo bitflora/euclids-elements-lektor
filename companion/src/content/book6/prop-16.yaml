@@ -40,6 +40,10 @@ diagram:
   equal:
     - [E, CH]
     - [F, AG]
+  readouts:
+    - ["AB : CD", "E : F"]
+    - show: ["BG : DH"]
+      note: "the rectangles are equal exactly when the ratios agree"
 
 steps:
   - part: enunciation

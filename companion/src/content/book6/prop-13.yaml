@@ -31,6 +31,8 @@ diagram:
   given: [A, B, C, AB, BC, AC]
   caption: |
     Slide {B} along {AC}, or drag {A}, {C}. {DB} is always the mean proportional between {AB} and {BC}.
+  readouts:
+    - ["AB : BD", "BD : BC"]
 
 steps:
   - part: enunciation

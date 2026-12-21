@@ -36,6 +36,16 @@ diagram:
   caption: |
     {DEF} is constructed similar to {ABC}. {BG} is the third proportional to {BC}, {EF}; the triangle {ABG} turns out equal
     to {DEF}. Slide {B}, {C}, {E}, {F} or drag {A}.
+  readouts:
+    - ["ABC : DEF", "(BC : EF)²", "BC : BG"]
+
+explore:
+  - type: duplicate-ratio
+    title: Areas go as the square of the sides
+    intro: |
+      Euclid has no squares of numbers; he says the triangles are in the *duplicate* ratio of {BC} to {EF}, and
+      realises it with the third proportional {BG}: $BC : BG$ is $BC : EF$ taken twice. When the sides are as a
+      whole number to one, the greater triangle visibly splits into that number squared of copies.
 
 steps:
   - part: enunciation

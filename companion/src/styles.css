@@ -317,6 +317,15 @@ h1, h2, h3, h4 { font-weight: 600; line-height: 1.2; }
 .diagram-tools { display: flex; justify-content: flex-start; gap: 0.25rem; margin-top: 0.2rem; }
 .diagram-failed { color: var(--gap); font-size: 0.85rem; }
 .diagram.compact .diagram-tools { justify-content: flex-end; }
+.readouts { margin: 0.3rem 0 0; font: 0.8rem/1.35 var(--sans); color: var(--ink-2); }
+.readout { margin: 0.1rem 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 0.9rem; }
+.ro-item { white-space: nowrap; }
+.ro-expr { font: italic 0.95rem var(--serif); color: var(--ink); }
+.ro-expr .el { cursor: default; }
+.ro-val { font-variant-numeric: tabular-nums; }
+.readout.agree .ro-val { color: var(--modern); }
+.ro-ok { color: var(--modern); font-weight: 600; }
+.ro-note { color: var(--muted); font-size: 0.76rem; }
 .svg-figure { margin: 0; color: var(--ink); }
 .svg-figure svg { width: 100%; height: auto; max-height: 260px; display: block; }
 .svg-figure .fig-label { font: italic 15px var(--serif); fill: currentColor; }
@@ -726,3 +735,29 @@ blockquote.quote { margin: 0 0 0.8rem; }
 /* A Euclid proposition that the Zhou bi also proves: shown first, so it is not missed. */
 .parallels-callout { margin: 0 0 1rem; padding: 0.7rem 0.85rem 0.2rem; border: 1px solid var(--zhao); border-left-width: 4px; border-radius: 6px; background: var(--zhao-tint); }
 .parallels-callout h4 { color: var(--zhao); }
+
+/* ─── Explorations (Explore tab, definition widgets) ─────────────────────── */
+.explore-item { margin: 0 0 1.4rem; }
+.explore-item h4 { margin: 0 0 0.25rem; font-size: 0.95rem; }
+.explore-item > .small { color: var(--ink-2); margin-bottom: 0.4rem; }
+.explore-item > .small p { margin: 0 0 0.35rem; }
+.wg svg { width: 100%; height: auto; display: block; max-height: none; }
+.wg .fig-note { font: 10px var(--sans); }
+.wg-axis { stroke: var(--muted); stroke-width: 1; }
+.wg-c { stroke: var(--note); stroke-width: 1.4; stroke-dasharray: 5 3; }
+.wg-root { fill: none; stroke: var(--modern); stroke-width: 2; }
+.wg-now { stroke: var(--euclid); stroke-width: 1; stroke-dasharray: 2 2; }
+.wg-pt { fill: var(--euclid); }
+.wg-l { font-family: var(--serif); }
+.wg-status { font: 0.82rem/1.45 var(--sans); margin: 0.45rem 0 0.3rem; }
+.wg-status .ok { color: var(--modern); }
+.wg-status .no { color: var(--gap); }
+.wg-sliders { display: grid; gap: 0.15rem; margin-top: 0.3rem; }
+.wg-slider { display: grid; grid-template-columns: 6.5rem 1fr 4.2rem; align-items: center; gap: 0.4rem; font: 0.8rem var(--sans); }
+.wg-slider input { width: 100%; min-width: 0; accent-color: var(--euclid); }
+.wg-sl-name { color: var(--ink-2); }
+.wg-tabs { padding: 0 0 0; margin-bottom: 0.4rem; }
+.wg-table { border-collapse: collapse; font: 0.8rem var(--sans); margin-top: 0.3rem; font-variant-numeric: tabular-nums; }
+.wg-table th, .wg-table td { padding: 0.1rem 0.7rem 0.1rem 0; text-align: left; }
+.wg-table th { color: var(--muted); font-weight: 600; }
+.wg-table tr.agree td { color: var(--modern); }

@@ -5,7 +5,7 @@ import { peek, usePeek } from "../lib/peek";
 import { bookOf } from "../content/books";
 import type { Item } from "../types";
 import { Diagram } from "../components/Diagram";
-import { MultiplesGrid } from "../components/MultiplesGrid";
+import { PrincipleWidget } from "../components/Explore";
 import { Heath, JoyceLink, Rich } from "../components/Rich";
 import { PeekCard, RefGroups } from "../components/Refs";
 import { PanelShell } from "../components/Layout";
@@ -139,7 +139,7 @@ export function PrinciplesPage({ book, kind, select }: { book: string; kind: Exc
         figure={
           widget ? (
             <figure className="svg-figure">
-              <MultiplesGrid key={selected!.id} mode={widget === "multiples-grid-greater" ? "greater" : "same"} />
+              <PrincipleWidget key={selected!.id} name={widget} />
             </figure>
           ) : fig ? (
             <figure className="svg-figure" dangerouslySetInnerHTML={{ __html: fig }} />

@@ -30,6 +30,8 @@ diagram:
 
   equal:
     - [AC, BD]
+  readouts:
+    - ["BA : AC", "AC : CE"]
 
 steps:
   - part: enunciation

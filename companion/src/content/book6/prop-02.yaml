@@ -36,6 +36,8 @@ diagram:
   caption: |
     Drag {A}, {B}, {C}, or slide {D} along {AB}; {DE} stays parallel to {BC}. The shaded triangle {ADE} is the "other
     area" the proof compares with.
+  readouts:
+    - ["BD : DA", "CE : EA"]
 
 steps:
   - part: enunciation
