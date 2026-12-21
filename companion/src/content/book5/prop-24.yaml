@@ -100,13 +100,13 @@ steps:
 
 reconstruction:
   lines:
-    - steps: [1, 2, 3, 4, 5]
+    - steps: [1, 2, 3, 4]
       text: |
-        Inverting and composing: $AB : BG = DE : EH$.
-    - steps: [6]
+        Inverting $BG : C = EH : F$, then *ex aequali*: $AB : BG = DE : EH$.
+    - steps: [5]
       text: |
         Componendo: $AG : GB = DH : HE$.
-    - steps: [7]
+    - steps: [6, 7]
       text: |
         With $GB : C = HE : F$, *ex aequali*: $AG : C = DH : F$. $\blacksquare$
 

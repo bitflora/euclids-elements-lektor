@@ -180,7 +180,8 @@ steps:
 
 reconstruction:
   preamble: |
-    Joyce's streamlined version, using [[V.4]].
+    A streamlined version using [[V.4]], as [[V.22]] does. Joyce observes that [[V.4]] could replace
+    [[V.15]] and [[V.11]] for the first proportion; using it for the second as well removes the alternation.
   lines:
     - steps: [1, 2, 3, 4, 5, 6]
       text: |

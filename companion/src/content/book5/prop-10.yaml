@@ -161,7 +161,8 @@ reconstruction:
     This direct proof, which Joyce gives, needs neither [[V.8]] nor the Archimedean property.
 
 commentary: |
-  Euclid's indirect proof is the one place where Book V visibly treats ratios as if they were themselves
-  magnitudes, obeying "exactly one of greater, equal, less". The statement is right, but the reasoning
+  Euclid's indirect proof is where Book V most openly treats ratios as if they were themselves
+  magnitudes, obeying "exactly one of greater, equal, less" ([[V.9]] already assumes part of this, that
+  "same" and "greater" ratio exclude each other). The statement is right, but the reasoning
   borrows the trichotomy without proof. Heath reports that Robert Simson, in his 1756 edition, objected to
   the proof on these grounds and substituted a direct one.

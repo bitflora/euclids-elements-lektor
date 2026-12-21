@@ -108,8 +108,10 @@ reconstruction:
 commentary: |
   The porism after V.19 — *convertendo*: if $A : B = C : D$ then $A : (A - B) = C : (C - D)$
   ([[V.Def.16]]) — does not follow from V.19 itself, as the bracket signals. Heath and Heiberg both regard
-  it as an early interpolation; Joyce notes that it follows from [[V.17]] and inversion, and holds even
-  when the two pairs are of different kinds, which V.19 does not allow. Joyce notes that the porism is used
+  it as an early interpolation. Joyce notes that it follows instead from the two previous propositions with
+  inversion — separando ([[V.17]]) gives $(A - B) : B = (C - D) : D$, inverting gives
+  $B : (A - B) = D : (C - D)$, and componendo ([[V.18]]) gives $A : (A - B) = C : (C - D)$ — and so holds
+  even when the two pairs are of different kinds, which V.19 does not allow. Joyce notes that the porism is used
   once each in Books VI and XIII and often in Book X.
 
   V.19 is the subtraction counterpart of [[V.12]], and is used in [[V.25]].
