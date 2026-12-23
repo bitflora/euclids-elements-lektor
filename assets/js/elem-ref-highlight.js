@@ -146,6 +146,24 @@
         listening.push(slate);
     }
 
+    // Colour for an element picked out by a prose ref (hover or pin). Differs
+    // from geomlib's default gold, which slides keep using for their own
+    // `highlighted` sets.
+    var REF_COLOR = "#00FF00";
+    var COLOR_PROPS = ["edgeHighlightColor", "vertexHighlightColor",
+                       "faceHighlightColor", "nameHighlightColor"];
+
+    // Swap an element's highlight colours to REF_COLOR, or put its own back.
+    function tint(element, on) {
+        if (on && !element._preRefColors) {
+            element._preRefColors = COLOR_PROPS.map(function (p) { return element[p]; });
+            COLOR_PROPS.forEach(function (p) { element[p] = REF_COLOR; });
+        } else if (!on && element._preRefColors) {
+            COLOR_PROPS.forEach(function (p, i) { element[p] = element._preRefColors[i]; });
+            element._preRefColors = null;
+        }
+    }
+
     // Resolve a span to a LIST of {slate, element} targets.
     //   data-canvases="canvas_0,canvas_1"  →  multi-canvas (geomlib >= 0.13.0,
     //     #130): bind to each, so a shared ref (e.g. I.26's two ASA/AAS
@@ -187,6 +205,7 @@
         }
 
         function setHighlight(on) {
+            for (var k = 0; k < targets.length; k++) tint(targets[k].element, on);
             // Multi-canvas: one alias-aware call lights every listed canvas
             // and fires each one's geomlib:highlight event (#130).
             if (canvasIds && window.geomlib
