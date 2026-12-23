@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
-import { BOOKS } from "../content/books";
+import { BOOKS, bookOf as bookNumber } from "../content/books";
 import { byOrder, getItem, isAnnotated, items, resolveQuery, sequence } from "../lib/corpus";
 import { WORKS, allParallels, allSections, getSection, workByKey, type IndexedParallel, type Work } from "../lib/works";
 import { hrefFor, jump, navigate, type Route } from "../lib/router";
@@ -211,16 +211,25 @@ export function TopBar({ route, onToc }: { route: Route; onToc: () => void }) {
 }
 
 // ─── Table of contents drawer ─────────────────────────────────────────────
-export function Toc({ open, onClose, current }: { open: boolean; onClose: () => void; current?: string }) {
-  // Open the book or part being read: Euclid's books are 1–13, a work's parts 100·(k+1) + n.
-  const tocKey = (w: Work, part: number) => 100 * (WORKS.indexOf(w) + 1) + part;
-  const [openBook, setOpenBook] = useState(() => {
-    const s = getSection(current);
-    return s ? tocKey(workByKey(s.work), s.part) : 1;
-  });
+// Drawer keys: Euclid's books are 1–13, a work's parts 100·(k+1) + n.
+const tocKey = (w: Work, part: number) => 100 * (WORKS.indexOf(w) + 1) + part;
+
+/** The book or part a page belongs to; Book I for pages outside the texts. */
+function tocKeyFor(route: Route): number {
+  if (route.page === "work") return tocKey(workByKey(route.work), route.part);
+  const n = route.page === "item" ? getItem(route.id)?.book : route.page === "principles" ? bookNumber(route.book) : undefined;
+  return n && n > 0 ? n : 1;
+}
+
+export function Toc({ open, onClose, route, current }: { open: boolean; onClose: () => void; route: Route; current?: string }) {
+  // Start at the page first loaded; after that the reader's own choice stands.
+  const [openBook, setOpenBook] = useState(() => tocKeyFor(route));
   const ref = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    if (open) ref.current?.querySelector<HTMLElement>(".current")?.scrollIntoView({ block: "center" });
+    if (!open) return;
+    // With nothing selected on this page, show the heading of the open book or part.
+    const at = ref.current?.querySelector(".current") ?? ref.current?.querySelector(".toc-book:has(+ .toc-book-body)");
+    at?.scrollIntoView({ block: "center" });
   }, [open]);
   return (
     <>

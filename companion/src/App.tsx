@@ -153,7 +153,7 @@ export default function App() {
         Skip to text
       </a>
       <TopBar route={route} onToc={() => setToc(true)} />
-      <Toc open={toc} onClose={() => setToc(false)} current={current} />
+      <Toc open={toc} onClose={() => setToc(false)} route={route} current={current} />
       {page}
     </div>
   );
