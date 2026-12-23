@@ -4,7 +4,7 @@ title: The side of a rational line times a first apotome is an apotome
 
 paraphrase: |
   If an area {AB} is contained by a rational line {AC} and a first apotome {AD}, its side {LN} is an apotome. The
-  subtractive twin of [[X.54]]: $\sqrt{\rho(a - \sqrt b)} = \sqrt u - \sqrt v$.
+  subtractive twin of [[X.54]]: $\sqrt{\rho(a - \sqrt b)} = \sqrt{\rho u} - \sqrt{\rho v}$.
 
 diagram:
   width: 410
@@ -243,7 +243,7 @@ steps:
 reconstruction:
   lines:
     - text: |
-        $\rho(a - \sqrt b) = (\sqrt u - \sqrt v)^2$ with $u + v = a$, $4uv = b$, $u, v$ rational ([[X.17]]).
+        $\rho(a - \sqrt b) = (\sqrt{\rho u} - \sqrt{\rho v})^2$ with $u + v = a$, $4uv = b$, $u, v$ rational ([[X.17]]).
         $\blacksquare$
 
 commentary: |

@@ -119,8 +119,7 @@ steps:
 reconstruction:
   lines:
     - text: |
-        If $a - b = c + d$ with $a, c$ rational in length, then $a - c = b + d$ would be rational in length and an
-        apotome at once. $\blacksquare$
+        If $a - b = c + d$ with $a, c$ rational in length, then $a - c$ is rational in length, so $d = (a - c) - b$ (a difference of rational lines commensurable in square only) is an apotome, yet $d$ is a rational term of the binomial: impossible. $\blacksquare$
 
 commentary: |
   The closing result of Book X's classification: together with [[X.42]]–[[X.47]], [[X.79]]–[[X.84]] and the
