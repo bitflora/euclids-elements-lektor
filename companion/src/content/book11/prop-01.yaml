@@ -21,9 +21,9 @@ diagram:
     - "AD;line;connect;A,D"
     - "Z;point;free;150,100000;0;0"
     - "C;point;lineSlider;D,Z,230,80"
-    - "BD;line;connect;B,C"
+    - "BC;line;connect;B,C"
     - "AB;line;connect;A,B;0;0;0"
-    - "BC;line;connect;B,C;0;0;0"
+    - "BD;line;connect;B,D;0;0;0"
     - "ABC;polygon;triangle;A,B,C;0;0;0"
     - "ABD;polygon;triangle;A,B,D;0;0;0"
   aliases: { DA: AD, DB: BD, BA: AB, CB: BC }
