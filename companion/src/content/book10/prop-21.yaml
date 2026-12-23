@@ -36,7 +36,7 @@ steps:
     hint: |
       The first irrational line: the *medial*, the side of a square equal to $\rho \cdot \rho\sqrt{q}$.
     modern: |
-      $\rho\sqrt{\rho\cdot\rho\sqrt q} = \rho\sqrt[4]{q}$, $q$ not a square.
+      $\sqrt{\rho\cdot\rho\sqrt q} = \rho\sqrt[4]{q}$, $q$ not a square.
 
   - part: setting-out
     text: "For let the rectangle AC be contained by the rational straight lines AB, BC commensurable in square only;"

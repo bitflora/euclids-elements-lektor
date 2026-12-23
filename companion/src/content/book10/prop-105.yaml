@@ -3,7 +3,7 @@ kind: theorem
 title: A line commensurable with a minor line is minor
 
 paraphrase: |
-  A line {CD} commensurable in length with a minor line {AB} is itself a minor line (of the same order). The
+  A line {CD} commensurable in length with a minor line {AB} is itself a minor line. The
   subtractive counterpart of [[X.68]].
 
 diagram:

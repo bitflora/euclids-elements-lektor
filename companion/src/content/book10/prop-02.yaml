@@ -126,11 +126,11 @@ reconstruction:
   lines:
     - steps: [3, 4, 5, 6]
       text: |
-        If $e$ divides $a$ and $b$, it divides every remainder $r_k$.
+        Suppose $e$ divides $a$ and $b$. The remainders decrease without end (at least halving every two steps),
+        so some $r_k < e$, with $r_k > 0$.
     - steps: [7, 8, 9, 10, 11]
       text: |
-        The remainders decrease without end (at least halving every two steps), so some $r_k < e$ — yet $e \mid
-        r_k$ and $r_k > 0$. $\blacksquare$
+        But $e$ divides every remainder, so $e \mid r_k$: contradiction. $\blacksquare$
 
 commentary: |
   The magnitude version of [[VII.1]]: there, the algorithm on numbers always stops; for magnitudes it may

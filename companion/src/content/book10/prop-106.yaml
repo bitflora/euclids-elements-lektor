@@ -3,7 +3,7 @@ kind: theorem
 title: A line commensurable with that which produces with a rational area a medial whole is such a line
 
 paraphrase: |
-  A line {CD} commensurable in length with the line which produces with a rational area a medial whole {AB} is itself the line which produces with a rational area a medial whole (of the same order). The
+  A line {CD} commensurable in length with the line which produces with a rational area a medial whole {AB} is itself the line which produces with a rational area a medial whole. The
   subtractive counterpart of [[X.69]].
 
 diagram:

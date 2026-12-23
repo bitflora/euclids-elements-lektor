@@ -55,7 +55,7 @@ steps:
     text: "Let it be contrived that the ratio of BE to DF is the same as the ratio of AB to CD; therefore also, as one is to one, so are all to all; therefore also, as the whole AE is to the whole CF, so is AB to CD."
     highlight: [DF, CF]
     hint: |
-      Make {BE} : {DF} = {AB} : {CD}; then also {AE} : {CF} ([[V.19]]).
+      Make {BE} : {DF} = {AB} : {CD}; then also {AE} : {CF} ([[V.12]]).
 
   - part: proof
     text: "But AB is commensurable in length with CD."

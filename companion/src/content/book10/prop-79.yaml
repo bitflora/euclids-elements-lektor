@@ -3,7 +3,7 @@ kind: theorem
 title: Only one rational line can be annexed to an apotome
 
 paraphrase: |
-  A apotome {AB} has only one annex {BC} of the kind its definition ([[X.73]]) requires. The subtractive
+  An apotome {AB} has only one annex {BC} of the kind its definition ([[X.73]]) requires. The subtractive
   counterpart of [[X.42]].
 
 diagram:
