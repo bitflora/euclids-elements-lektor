@@ -8,22 +8,24 @@ paraphrase: |
 
 diagram:
   width: 270
-  height: 200
+  height: 225
   elements:
     - "A;point;free;150,130"
     - "B;point;free;40,170"
-    - "C;point;free;230,170"
     - "D;point;free;150,40"
+    - "E';point;similar;B,A,D,A,B;0;0"
+    - "E;point;cutoff;A,E',A,D"
+    - "C;point;lineSlider;B,E,245,204"
     - "ABC;polygon;triangle;A,B,C;0;0;black;random"
     - "ABD;polygon;triangle;A,B,D;0;0;black;random"
     - "ACD;polygon;triangle;A,C,D;0;0;black;random"
-    - "E';point;similar;B,A,D,A,B;0;0"
-    - "E;point;intersection;B,C,A,E'"
     - "AE;line;connect;A,E"
     - "AD;line;connect;A,D;0;0;0"
   aliases: { EA: AE, DA: AD }
   caption: |
     The solid angle at {A}; ∠*BAE* = ∠*DAB* made in the plane of *BA*, *AC*, with {AE} = {AD}.
+  equal:
+    - [AE, AD]
 
 steps:
   - part: enunciation

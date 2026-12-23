@@ -58,9 +58,14 @@ const same = (vs: number[]) => Math.max(...vs) - Math.min(...vs) <= 1e-4 * Math.
 
 const marked = [...items.values()].filter((i) => i.prop?.annotation?.diagram.equal?.length);
 
-it.each(marked.map((i) => [i.id, i.prop!.annotation!.diagram] as const))("%s: parts marked equal stay equal when dragged", (id, spec) => {
+/** Repeatable pseudo-random shifts, ±6 px. */
+function shifts(): () => number {
   let seed = 1;
-  const shift = () => ((seed = (seed * 16807) % 2147483647) / 2147483647 - 0.5) * 12; // repeatable, ±6 px
+  return () => ((seed = (seed * 16807) % 2147483647) / 2147483647 - 0.5) * 12;
+}
+
+it.each(marked.map((i) => [i.id, i.prop!.annotation!.diagram] as const))("%s: parts marked equal stay equal when dragged", (id, spec) => {
+  const shift = shifts();
   for (let k = 0; k < 5; k++) {
     const slate = draw(spec, shift);
     for (const group of spec.equal!) {
@@ -70,4 +75,67 @@ it.each(marked.map((i) => [i.id, i.prop!.annotation!.diagram] as const))("%s: pa
       expect(same(space) || same(drawn), `${id}: ${group.join(" = ")} is false once dragged: ${drawn.map((v) => v.toFixed(2)).join(", ")}`).toBe(true);
     }
   }
+});
+
+// A line called BD lights up when the notes mention BD, so it must join B and D
+// (or points on it produced, which are named Bx, Dx).
+it("lines named by two points join those points", () => {
+  const wrong: string[] = [];
+  for (const i of items.values())
+    for (const e of i.prop?.annotation?.diagram.elements ?? []) {
+      const [name, type, construction, params] = e.split(";");
+      if (type !== "line" || construction !== "connect" || !/^[A-Z]{2}$/.test(name)) continue;
+      const ends = params.split(",").map((p) => p[0]);
+      if ([...name].sort().join() !== ends.sort().join()) wrong.push(`${i.id}: ${e}`);
+    }
+  expect(wrong).toEqual([]);
+});
+
+// Measures the proofs depend on that `equal:` cannot state. Each pair must agree
+// wherever the figure is dragged.
+type Measure = (at: (n: string) => number[]) => [number, number][];
+const sub = (a: number[], b: number[]) => a.map((x, i) => x - b[i]);
+const dist = (a: number[], b: number[]) => Math.hypot(...sub(a, b));
+const angle = (a: number[], v: number[], b: number[]) => {
+  const [p, q] = [sub(a, v), sub(b, v)];
+  return (Math.acos(p.reduce((s, x, i) => s + x * q[i], 0) / Math.hypot(...p) / Math.hypot(...q)) * 180) / Math.PI;
+};
+const measures: Record<string, Measure> = {
+  // equal cylinders: radius² × height
+  "XII.15": (at) => [[dist(at("K"), at("A")) ** 2 * dist(at("K"), at("L")), dist(at("N"), at("E")) ** 2 * dist(at("N"), at("M"))]],
+  // LD is the side of a regular octagon
+  "XII.16": (at) => [[angle(at("L"), at("K"), at("D")), 45]],
+  // BC is the side of a regular decagon
+  "XIII.9": (at) => [[angle(at("B"), at("E"), at("C")), 36]],
+  // the pentagon is equilateral, with its corners on the sphere about Z
+  "XIII.17": (at) =>
+    [..."UBWCV"].flatMap((p, i, all): [number, number][] => [
+      [dist(at(p), at(all[(i + 1) % 5])), dist(at("U"), at("V"))],
+      [dist(at(p), at("Z")), dist(at("B"), at("Z"))],
+    ]),
+  // N cuts FB in extreme and mean ratio, NB the greater segment
+  "XIII.18": (at) => [
+    [dist(at("F"), at("N")) + dist(at("N"), at("B")), dist(at("F"), at("B"))],
+    [dist(at("F"), at("B")) * dist(at("F"), at("N")), dist(at("N"), at("B")) ** 2],
+  ],
+};
+
+const place = (slate: Slate) => (n: string) => {
+  const p = slate.lookupElement(n)!;
+  return [p.x, p.y, p.z ?? 0];
+};
+
+it.each(Object.entries(measures))("%s: the figure keeps the measures its proof uses", (id, measure) => {
+  const spec = items.get(id)!.prop!.annotation!.diagram;
+  const shift = shifts();
+  for (let k = 0; k < 5; k++)
+    for (const [got, want] of measure(place(draw(spec, shift)))) expect(Math.abs(got / want - 1), `${id}: ${got} should be ${want}`).toBeLessThan(1e-4);
+});
+
+it("XII.3: the pyramid is solid, not flat", () => {
+  const at = place(draw(items.get("XII.3")!.prop!.annotation!.diagram, () => 0));
+  const [a, b, c] = ["A", "B", "C"].map((n) => sub(at(n), at("D")));
+  const cross = [b[1] * c[2] - b[2] * c[1], b[2] * c[0] - b[0] * c[2], b[0] * c[1] - b[1] * c[0]];
+  const volume = Math.abs(a.reduce((s, x, i) => s + x * cross[i], 0)) / 6;
+  expect(volume).toBeGreaterThan(1e5);
 });
