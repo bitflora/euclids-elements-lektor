@@ -213,5 +213,6 @@ steps:
 reconstruction:
   lines:
     - text: |
-        Every prism in the division has height ½ of the pyramid's, so its volume is its base times a common factor.
+        At each stage the prisms in the two pyramids match in pairs, with equal heights and with bases in the ratio
+        $ABC : DEF$. So each pair is in that ratio ([[XI.32]]), and so are the sums ([[V.12]]).
         $\blacksquare$
