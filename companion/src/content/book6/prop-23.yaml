@@ -196,7 +196,7 @@ reconstruction:
     $[DG]/[CF]$ only the second.
 
 commentary: |
-  The one place in the *Elements* where a "product" of ratios is used outright, and the reason the
+  Here, and in its arithmetic twin [[VIII.5]], a "product" of ratios is used outright. VI.23 is the reason the
   (probably interpolated) definition of compound ratio ([[VI.Def.5]]) exists. Joyce reads VI.23 as Euclid's
   version of "area = length × width", stated without units: the ratio of a rectangle to a square is the
   product of the ratios of the rectangle's sides to the square's side.

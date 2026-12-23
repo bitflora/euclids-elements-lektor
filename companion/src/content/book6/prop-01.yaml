@@ -199,10 +199,10 @@ reconstruction:
   preamble: |
     Let $h$ be the common height.
   lines:
-    - steps: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+    - steps: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
       text: |
         $[ABC] = \tfrac12 h\cdot BC$ and $[ACD] = \tfrac12 h\cdot CD$, so $[ABC] : [ACD] = BC : CD$.
-    - steps: [10, 11]
+    - steps: [11, 12]
       text: |
         The parallelograms are $h\cdot BC$ and $h\cdot CD$: the same ratio. $\blacksquare$
   closing: |

@@ -137,7 +137,7 @@ reconstruction:
     Let the figure on a side $s$ have area $k s^2$ (same $k$
     for similar figures).
   lines:
-    - steps: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+    - steps: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
       text: |
         $k\,BA^2 + k\,AC^2 = k(BA^2 + AC^2) = k\,BC^2$ by [[I.47]]. $\blacksquare$
   closing: |

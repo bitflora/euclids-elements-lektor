@@ -356,7 +356,7 @@ reconstruction:
       text: |
         Diagonals from {E} and {L} cut the polygons into corresponding triangles; each pair is similar with ratio $k$
         (SAS, [[VI.6]]).
-    - steps: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+    - steps: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34]
       text: |
         Each pair of triangles has area ratio $k^2$ ([[VI.19]]); so the sums do too:
         $[ABCDE] = k^2[FGHKL]$. $\blacksquare$
