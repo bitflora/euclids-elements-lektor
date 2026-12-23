@@ -307,10 +307,10 @@ reconstruction:
     - steps: [3, 4, 5, 6, 7, 8, 9, 10, 11]
       text: |
         Every prime factor of $d \mid p^n$ divides $p$ ([[IX.12]]), so is $p$.
-    - steps: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
+    - steps: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
       text: |
         Hence $d$ is a power of $p$. Euclid instead descends: $p^4 = ef$, $p^3 = fg$, $p^2 = gh$, $p = h \cdot
-        (p/g)$, forcing a factor of $p$ other than $1$ and $p$. $\blacksquare$
+        (g/p)$, forcing a factor of $p$ other than $1$ and $p$. $\blacksquare$
 
 commentary: |
   A special case of unique factorisation: the divisors of a prime power. With [[IX.14]] it is as close as

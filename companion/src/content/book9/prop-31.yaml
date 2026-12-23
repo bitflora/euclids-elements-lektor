@@ -120,5 +120,5 @@ reconstruction:
         A common divisor $d$ of $a$ and $2b$ is odd, so it divides $b$ ([[IX.30]]); hence $d = 1$. $\blacksquare$
 
 commentary: |
-  Used in [[IX.32]]. Joyce notes the general form: if $a$ is coprime to both 2 and $b$, it is coprime to
-  $2b$ ([[VII.24]]).
+  Not used again in the *Elements*. Joyce notes the general form: if $a$ is coprime to both 2
+  and $b$, it is coprime to $2b$ ([[VII.24]]).
