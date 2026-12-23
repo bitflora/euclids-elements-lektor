@@ -221,8 +221,8 @@ reconstruction:
     angles at {E} are equal and hence right.
 
 commentary: |
-  The basic theorem of perpendicularity in space, used constantly in Book XI ([[XI.5]], [[XI.6]], [[XI.8]],
-  [[XI.11]] …).
+  The basic theorem of perpendicularity in space, used constantly in Book XI ([[XI.5]], [[XI.8]], [[XI.9]],
+  [[XI.11]], [[XI.15]]).
 
 gaps: |
   - That the line {GH} drawn "at random" through {E} meets {AD} and {CB} at {G} and {H} is taken from the figure.

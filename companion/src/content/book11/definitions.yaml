@@ -75,7 +75,8 @@ items:
       Solid figures are *similar* when they are bounded by the same number of similar plane faces.
     meaning: |
       Too weak as stated: two solids with similar faces in the same number need not be similar (the faces
-      must also be arranged alike). Euclid uses it only for parallelepipeds and prisms, where it works.
+      must also be arranged alike). Euclid uses it only for parallelepipeds ([[XI.27]], [[XII.8]])
+      and pyramids ([[XII.12]]), where it works.
     interpretations: |
       Heath and others (Simson first) criticise Defs 9 and 10. Def. 10 in particular makes "equal and
       similar" a definition, though it ought to be a theorem; and as stated it is false for non-convex solids.

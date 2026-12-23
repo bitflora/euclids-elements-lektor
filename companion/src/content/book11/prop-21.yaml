@@ -83,5 +83,5 @@ reconstruction:
 
 commentary: |
   Euclid proves the case of three faces; for more faces the same argument works with a polygonal base, as
-  Heath remarks, and the result is needed in that generality in [[XIII.18]]. Joyce notes the tacit assumption
-  that the solid angle is convex.
+  Heath remarks, and the result is needed in that generality in [[XIII.18]]. The solid angle is tacitly
+  assumed to be convex.

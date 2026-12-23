@@ -102,7 +102,7 @@ steps:
     text: "First, let the sides which stand up, HK, BE, AG, LM, PQ, DF, CO, RS, be at right angles to the bases AB, CD; let the straight line RT be produced in a straight line with CR; on the straight line RT, and at the point R on it, let the angle TRU be constructed equal to the angle ALB, let RT be made equal to AL, and RU equal to LB, and let the base RW and the solid XU be completed."
     highlight: [A]
     hint: |
-      Case 1, upright edges: build on the second base a solid *XU* matching the first.
+      Case 1, upright edges: beside the second solid, build a solid *XU* matching the first.
 
   - part: proof
     text: "Now, since the two sides TR, RU are equal to the two sides AL, LB, and they contain equal angles, therefore the parallelogram RW is equal and similar to the parallelogram HL."
@@ -235,5 +235,5 @@ reconstruction:
         Volume = base × height. $\blacksquare$
 
 commentary: |
-  The most elaborate proof in Book XI. Case 1 converts the second base into a parallelogram with a side equal to
-  a side of the first, using [[XI.25]] and Book V; case 2 reduces slanting solids to upright ones.
+  The most elaborate proof in Book XI. Case 1 copies the first solid beside the second, shears it into line
+  ([[XI.29]]) and compares both with the solid between them, using [[XI.25]] and Book V; case 2 reduces slanting solids to upright ones.
