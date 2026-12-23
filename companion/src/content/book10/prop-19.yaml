@@ -34,7 +34,7 @@ steps:
     hint: |
       Rational × rational (commensurable in length) is a rational area.
     modern: |
-      $a = r\rho$, $b = s\rho$ with $r, s \in \mathbb{Q}$ $\Rightarrow$ $ab = rs\rho^2$, rational.
+      $a = r\rho\sqrt q$, $b = s\rho\sqrt q$ with $r, s, q \in \mathbb{Q}$ $\Rightarrow$ $ab = rsq\rho^2$, rational.
 
   - part: setting-out
     text: "For let the rectangle AC be contained by the rational straight lines AB, BC commensurable in length;"

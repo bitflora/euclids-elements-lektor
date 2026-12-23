@@ -131,13 +131,13 @@ steps:
     text: "Now, since the rectangle AG, GB is a mean proportional between the squares on AG, GB, and the square on AG is equal to CH, the rectangle AG, GB to NL, and the square on BG to KL, therefore NL is also a mean proportional between CH, KL; therefore, as CH is to NL, so is NL to KL."
     highlight: [CK, KM, NM]
     hint: |
-      rect({CK},{KM}) = sq({NM}).
+      *NL* is the mean between *CH*, *KL* …
 
   - part: proof
     text: "But, as CH is to NL, so is CK to NM, and, as NL is to KL, so is NM to MK; therefore, as CK is to NM, so is NM, so is KM; therefore the rectangle CK, KM is equal to the square on NM, that is, to the fourth part of the square on FM."
     highlight: [CK, KM]
     hint: |
-      {CK}, {KM} commensurable.
+      … so rect({CK},{KM}) = sq({NM}).
 
   - part: proof
     text: "Since the CM, MF are two unequal straight lines, and the rectangle CK, KM equal to the fourth part of the square on MF and deficient by a square figure has been applied to the greater, CM, and divides it into commensurable parts, therefore the square on CM is greater than the square on MF by the square on a straight line commensurable in length with CM."

@@ -156,11 +156,11 @@ steps:
 
 reconstruction:
   lines:
-    - steps: [4, 5, 6, 7, 8, 9]
+    - steps: [4, 5, 6, 7, 8]
       text: |
         $AC^2 = M_1 + M_2$, two medial areas; applied to $\rho$ they give $\rho(h_1 + h_2)$ with $h_1, h_2$
         rational.
-    - steps: [10, 11, 12, 13, 14, 15, 16]
+    - steps: [9, 10, 11, 12, 13, 14, 15, 16]
       text: |
         $h_1/h_2$ is irrational, so $h_1 + h_2$ is a binomial and $AC^2 = \rho(h_1 + h_2)$ is irrational.
         $\blacksquare$

@@ -183,10 +183,10 @@ steps:
 
 reconstruction:
   lines:
-    - steps: [7, 8, 9]
+    - steps: [7, 8]
       text: |
         If $a = m u$, $b = n u$, the algorithm on $a, b$ is the algorithm on $m, n$ scaled by $u$, so it stops.
-    - steps: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+    - steps: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
       text: |
         As in [[VII.2]], the last remainder is a common measure that every common measure measures.
         $\blacksquare$

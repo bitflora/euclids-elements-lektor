@@ -121,4 +121,4 @@ reconstruction:
         $C = \sqrt{AB}$, $D = B^2/C$; then $C/D = A/B$, so $C^2 - D^2 = (A^2 - B^2)\,C^2/A^2$. $\blacksquare$
 
 commentary: |
-  Used in [[X.34]] and [[X.35]].
+  Used in [[X.34]].

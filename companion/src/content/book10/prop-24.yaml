@@ -85,5 +85,5 @@ reconstruction:
         $AC = AD \cdot (BC/AB)$, a rational multiple of a medial area. $\blacksquare$
 
 commentary: |
-  Joyce: "medial rectangle" was never defined; from [[X.23]]'s porism it means an area commensurable with the
-  square on a medial line.
+  Joyce: "medial rectangle" was never defined; from the way it is used it means a rectangle equal to the square
+  on a medial line. By [[X.23]]'s porism, any area commensurable with such a square is medial too.
