@@ -95,7 +95,7 @@ reconstruction:
   lines:
     - steps: [3, 4, 5, 6, 7]
       text: |
-        [[VII.24]] with $b = a$: $\gcd(a \cdot a, c) = 1$. $\blacksquare$
+        [[VII.24]] with $a$ taken for both numbers: $\gcd(a \cdot a, b) = 1$. $\blacksquare$
 
 commentary: |
   A special case of [[VII.24]]. The copy {D} is there because Euclid's [[VII.24]] speaks of "two numbers",

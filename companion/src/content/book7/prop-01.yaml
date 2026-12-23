@@ -39,7 +39,7 @@ diagram:
     - "HA;line;connect;H,A;0;0;0"
   aliases: { BA: AB, DC: CD, AF: FA, CG: GC, AH: HA }
   caption: |
-    Numbers are drawn as lines. {CD} fits once into {AB} with {FA} left over, {FA} once into {CD} leaving
+    Numbers are drawn as lines. {CD} fits once into {AB} with {FA} left over, {FA} twice into {CD} leaving
     {GC}, {GC} once into {FA} leaving the unit {HA}. Drag {A}, {C} or {H} to change the numbers.
 
 steps:
@@ -95,7 +95,7 @@ steps:
       {FH} leaving the unit {HA}.
     explain:
       did: |
-        Names the stages of the subtraction in the figure. In the figure each quotient is 1; Euclid's words
+        Names the stages of the subtraction in the figure. In the figure the quotients are 1, 2 and 1; Euclid's words
         ("measuring {BF}") allow any number of subtractions at each stage.
       implicit: |
         The figure shows three stages. The argument for any number of stages is the same step repeated:

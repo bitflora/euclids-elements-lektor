@@ -33,7 +33,7 @@ diagram:
     - "GF;line;connect;G,F;0;0;0"
   aliases: { BA: AB, DF: FD, CG: GC }
   caption: |
-    {AB} is a third of {CD}, {AE} a third of {CF}. The auxiliary {CG} is made three times {EB}.
+    {AB} is half of {CD}, {AE} half of {CF}. The auxiliary {CG} is made twice {EB}.
 
   equal:
     - [CD, GF]

@@ -166,4 +166,4 @@ commentary: |
 
 gaps: |
   - **Existence of least numbers** is assumed: it is the well-ordering of the numbers.
-  - Step 5 applies alternation to the proportion in the form "same parts", as [[VII.Def.20]] allows.
+  - Step 4 applies alternation to the proportion in the form "same parts", as [[VII.Def.20]] allows.

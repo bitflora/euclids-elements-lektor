@@ -187,12 +187,12 @@ items:
       A number *multiplies* another when the other is added to itself as many times as there are units in
       the first; the result is their product.
     meaning: |
-      Multiplication is repeated addition: "$a$ multiplied by $b$" is $b$ copies of $a$. That the order does
+      Multiplication is repeated addition: "$a$ multiplying $b$" is $a$ copies of $b$. That the order does
       not matter ($ab = ba$) is not assumed; Euclid proves it in [[VII.16]].
     modern: |
-      $a \cdot b = \underbrace{a + a + \dots + a}_{b \text{ times}}$.
+      $a \cdot b = \underbrace{b + b + \dots + b}_{a \text{ times}}$.
     notes: |
-      The phrase "*A* multiplied by *B* makes *C*" is how Euclid writes $C = A\cdot B$ throughout Books VII–IX;
+      The phrase "*A* by multiplying *B* makes *C*" is how Euclid writes $C = A\cdot B$ throughout Books VII–IX;
       in [[VII.17]]–[[VII.19]] it is converted into proportions using [[VII.Def.20]].
 
   - id: VII.Def.16
