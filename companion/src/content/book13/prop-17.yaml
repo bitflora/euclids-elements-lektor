@@ -363,10 +363,10 @@ reconstruction:
     - steps: [11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
       text: |
         Coplanarity and equal angles follow from golden-ratio proportions ([[XIII.4]], [[XIII.7]]).
-    - steps: [27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
+    - steps: [27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
       text: |
         The new vertices are as far from the centre as the cube's corners.
-    - steps: [39, 40, 41, 42, 43, 44, 45, 46]
+    - steps: [40, 41, 42, 43, 44, 45, 46, 47]
       text: |
         The edge is $c/\varphi$, an apotome ([[XIII.6]]). $\blacksquare$
 
