@@ -265,8 +265,8 @@ reconstruction:
         The case $s > c_2$ reduces to the first by inverting. Hence $c_1 : c_2 = d_1^2 : d_2^2$. $\blacksquare$
 
 commentary: |
-  The method of exhaustion, attributed to Eudoxus by Archimedes. It avoids limits: instead of "the polygons
-  tend to the circle", Euclid shows that any other value for the ratio leads to a contradiction. The constant
+  The method of exhaustion, usually credited to Eudoxus because of what Archimedes says of him. It avoids
+  limits: instead of "the polygons tend to the circle", Euclid shows that any other value for the ratio leads to a contradiction. The constant
   (in modern terms $\pi/4$) is not computed; Archimedes found $3\tfrac{10}{71} < \pi < 3\tfrac17$ by the
   same kind of argument.
 
@@ -280,5 +280,5 @@ gaps: |
 
 historical: |
   Archimedes (*On the Sphere and Cylinder*, preface) credits Eudoxus with the first proofs that the pyramid is a
-  third of the prism and the cone a third of the cylinder ([[XII.7]], [[XII.10]]), and attributes the circle
-  theorem to "earlier geometers" — Hippocrates of Chios is said to have known it.
+  third of the prism and the cone a third of the cylinder ([[XII.7]], [[XII.10]]). In the preface to the
+  *Quadrature of the Parabola* he attributes the circle theorem to "earlier geometers" — Hippocrates of Chios is said to have known it.

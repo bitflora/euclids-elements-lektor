@@ -250,7 +250,7 @@ reconstruction:
     - steps: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
       text: |
         If the ratio were cone$_1 : o$ with $o < $ cone$_2$, an inscribed pyramid in cone$_2$ exceeds $o$; the
-        similar pyramid in cone$_1$ gives $o >$ that pyramid: contradiction.
+        pyramid on the similar polygon in cone$_1$ gives $o >$ that pyramid: contradiction.
     - steps: [19, 20, 21, 22, 23, 24, 25]
       text: |
         The other case reduces to it; cylinders follow from [[XII.10]]. $\blacksquare$

@@ -116,7 +116,8 @@ steps:
     text: "But, as the solid BGML is to the solid EHQP, so is the pyramid ABCG to the pyramid DEFH, inasmuch as the pyramid is a sixth part of the solid, because the prism which is half of the parallelepipedal solid is also triple of the pyramid."
     highlight: [B]
     hint: |
-      Each pyramid is a sixth of its parallelepiped (half the prism, [[XI.28]]; a third of that, [[XII.7]]).
+      Each pyramid is a sixth of its parallelepiped (a third of the prism,
+      [[XII.7]], which is half the parallelepiped, [[XI.28]]).
     cites: [XII.7, XI.28]
 
   - part: proof

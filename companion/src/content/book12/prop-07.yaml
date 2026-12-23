@@ -101,7 +101,8 @@ steps:
     text: "And, since the pyramid of which the triangle ABD is the base and the point C the vertex is the same with the pyramid of which the triangle CAB is the base and the point D the vertex, for they are contained by the same planes, while the pyramid of which the triangle ABD is the base and the point C the vertex was proved to be a third of the prism in which the triangle ABC is the base and DEF its opposite, therefore also the pyramid of which the triangle ABC is the base and the point D the vertex is a third of the prism which has the same base, the triangle ABC, and DEF as its opposite."
     highlight: [BAC]
     hint: |
-      And they make up the prism.
+      The pyramid on {ABD} with vertex {C} is the pyramid on {BAC} with vertex {D}: a third of the prism on the
+      same base.
 
 reconstruction:
   lines:
