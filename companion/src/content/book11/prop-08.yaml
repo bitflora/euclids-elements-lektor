@@ -43,8 +43,6 @@ diagram:
   caption: |
     As in [[XI.6]]: {DE} in the plane, perpendicular to {BD} and equal to {AB}.
 
-  equal:
-    - [AB, BD]
 
 steps:
   - part: enunciation

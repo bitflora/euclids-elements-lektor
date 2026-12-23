@@ -61,8 +61,6 @@ diagram:
     proportionals, and {SR} on the arbitrary {QR} is the figure of the converse's reductio. Slide the points along the
     lines.
 
-  equal:
-    - [EF, QR]
   readouts:
     - ["AB : CD", "EF : GH"]
     - ["KAB : LCD", "MF : NH"]

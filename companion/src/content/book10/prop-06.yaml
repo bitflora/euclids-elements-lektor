@@ -42,7 +42,7 @@ diagram:
     {A} is cut into {D} equal parts, one of which is {C}; {F} is {E} copies of {C}.
 
   equal:
-    - [B, D, F]
+    - [B, F]
 
 steps:
   - part: enunciation

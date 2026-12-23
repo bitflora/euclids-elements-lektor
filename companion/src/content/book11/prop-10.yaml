@@ -46,7 +46,8 @@ diagram:
     {BA} = {BC} = {ED} = {EF}; {AD}, {BE}, {CF} are equal and parallel.
 
   equal:
-    - [AB, BC, DE, EF]
+    - [AB, DE]
+    - [BC, EF]
     - [AD, BE, CF]
     - [AC, DF]
 

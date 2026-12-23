@@ -97,8 +97,8 @@ diagram:
 
   equal:
     - [AE, EB]
-    - [FL, FE]
     - [FLM, KH]
+    - [FEN, KG]
   readouts:
     - show: ["AO : C"]
       note: "the applied figure equals C"

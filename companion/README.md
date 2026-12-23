@@ -77,7 +77,8 @@ follow Heath's lettering. All thirteen books are annotated.
 - **Tests** (`tests/corpus.test.ts`) check that every annotated proof covers Heath's text
   completely, that every highlighted or mentioned figure element exists in the figure, that every
   cited item exists and precedes the proposition, and that reconstruction lines point at real
-  steps.
+  steps. `tests/figures.test.ts` draws the figures with geomlib, moves the draggable points, and
+  checks that parts marked `equal` stay equal.
 - **Voices are kept apart**: *Euclid* (serif, rubric rule), *Explanation* (blue), *Modern
   interpretation* (green), plus flagged *gaps by modern standards* and *scholars disagree* notes.
   Heath's bracketed references are shown as his, and his interpolation brackets (I.4) are kept.
@@ -200,6 +201,7 @@ companion/
   src/components/, src/pages/ React UI
   src/content/                this edition's annotations (YAML)
   tests/corpus.test.ts        integrity checks (Euclid)
+  tests/figures.test.ts       figures as drawn: `equal` parts stay equal when dragged
   tests/works.test.ts         integrity checks (Zhou bi, Nine Chapters)
 ```
 
