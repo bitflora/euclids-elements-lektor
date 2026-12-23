@@ -47,7 +47,7 @@ diagram:
   readouts:
     - ["AB : BC", "DE : EF"]
     - show: ["AB : BG"]
-      note: "equals AB : BC only when G reaches C"
+      note: "equals AB : BC when G reaches C; if C is acute, perhaps once more, where AGB is obtuse"
 
 steps:
   - part: enunciation

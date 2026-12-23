@@ -141,7 +141,7 @@ steps:
 
 reconstruction:
   lines:
-    - steps: [1, 2, 3, 4, 5, 6, 7]
+    - steps: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
       text: |
         $a : b = b : c \iff ac = b\cdot b$ ([[VI.16]] with the means both equal to $b$). $\blacksquare$
 

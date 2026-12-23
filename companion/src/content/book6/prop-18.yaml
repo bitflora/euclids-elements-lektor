@@ -204,7 +204,7 @@ reconstruction:
       text: |
         Triangulate {CE} by diagonals from one vertex; copy each triangle in turn onto the new figure, each sharing a
         side with the last, scaled by the ratio $AB : CD$.
-    - steps: [12, 13, 14, 15, 16]
+    - steps: [12, 13, 14, 15, 16, 17]
       text: |
         Corresponding angles add up to equal angles, and all sides are in the ratio $AB : CD$: the figures are
         similar. $\blacksquare$

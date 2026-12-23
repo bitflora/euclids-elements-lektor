@@ -162,12 +162,12 @@ steps:
 
 reconstruction:
   lines:
-    - steps: [1, 2, 3, 4, 5, 6, 7, 8]
+    - steps: [1, 2, 3, 4, 5, 6, 7, 8, 9]
       text: |
         $[BDE] : [ADE] = BD : DA$ and $[CDE] : [ADE] = CE : EA$ (common heights). Triangles {BDE}, {CDE}
         share the base {DE}, so $[BDE] = [CDE]$ exactly when {B} and {C} are equally far from the line {DE},
         i.e. when $DE \parallel BC$.
-    - steps: [9, 10, 11, 12, 13, 14, 15]
+    - steps: [10, 11, 12, 13, 14, 15, 16]
       text: |
         So $BD : DA = CE : EA \iff [BDE] = [CDE] \iff DE \parallel BC$. $\blacksquare$
   closing: |
