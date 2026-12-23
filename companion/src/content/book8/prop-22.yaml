@@ -62,8 +62,9 @@ steps:
     gap: |
       Euclid does not prove that a number similar to a square is a square. It is true: if {A} = $s \cdot s$ and
       {C} = $p q$ with $s : s = p : q$, then $p = q$. But the sides of a plane number are not unique (12 = 2·6
-      = 3·4), so one must check that *some* pair of sides of {C} is proportional to *the* sides of {A}; here
-      the proof of [[VIII.20]] supplies such a pair.
+      = 3·4), so one must check that *some* pair of sides of {C} is proportional to the *equal* sides of {A}.
+      The proof of [[VIII.20]] need not supply one: for 36, 24, 16 it gives 36 = 3·12 and 16 = 2·8, not 6·6
+      and 4·4. The modern reconstruction closes the gap.
 
   - part: conclusion
     text: "Q. E. D."

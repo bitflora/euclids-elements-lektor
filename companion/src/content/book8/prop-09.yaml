@@ -190,11 +190,11 @@ steps:
 
 reconstruction:
   lines:
-    - steps: [4, 5, 6, 7, 8]
+    - steps: [4, 5, 6, 7]
       text: |
         With ratio $f : g$ in lowest terms, the least four-term progression is $f^3, f^2g, fg^2, g^3$; a
         progression with coprime ends is least ([[VIII.1]]), so $a = f^3$, $b = g^3$.
-    - steps: [9, 10, 11, 12, 13, 14, 15, 16, 17]
+    - steps: [8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
       text: |
         And $1, f, f^2, f^3$ and $1, g, g^2, g^3$ are progressions. $\blacksquare$
 

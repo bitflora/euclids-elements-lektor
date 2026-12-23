@@ -62,10 +62,6 @@ diagram:
     {A} = {C}{D}, {B} = {E}{F}. {G}, {H}, {K} are least with {G} : {H} = {C} : {E} and {H} : {K} = {D} :
     {F}; {L} = {D}{E}.
 
-  equal:
-    - [A, G]
-    - [B, K]
-
 steps:
   - part: enunciation
     text: "Plane numbers have to one another the ratio compounded of the ratios of their sides."
@@ -157,4 +153,4 @@ commentary: |
   define it, is regarded as an interpolation. Its meaning is fixed by use, as here.
 
   Joyce discusses compound ratios at length: duplicate and triplicate ratios ([[V.Def.9]], [[V.Def.10]])
-  are the special cases where the two ratios are the same.
+  are the special cases where the ratios compounded are all the same.

@@ -123,7 +123,7 @@ steps:
     dispute: |
       Heath prints a dagger (†) before this clause and the next, marking the text as doubtful. The reasoning
       itself is sound: {F} is the number of times {D} measures {A}, which is also the number of times {E}
-      measures {C} (step 2), so {C} is {E} taken {F} times; the doubt concerns how the manuscripts phrase it.
+      measures {C} (step 4), so {C} is {E} taken {F} times; the doubt concerns how the manuscripts phrase it.
 
   - part: proof
     text: "Again, † since E by multiplying F, G has made C, B respectively, therefore, as F is to G, so is C to B."
@@ -156,11 +156,11 @@ steps:
 
 reconstruction:
   lines:
-    - steps: [4, 5, 6, 7, 8, 9, 10]
+    - steps: [4, 5, 6, 7, 8, 9]
       text: |
         Let $d : e$ be $a : c$ in lowest terms; then $a = fd$, $c = fe$; and since $c : b = d : e$ too, $c = gd$,
         $b = ge$ ([[VII.20]]).
-    - steps: [11, 12, 13, 14, 15]
+    - steps: [10, 11, 12, 13, 14, 15]
       text: |
         So $a = df$, $b = eg$ with $d : f = e : g$ (from $fe = gd$). $\blacksquare$
 

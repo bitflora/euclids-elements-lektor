@@ -234,6 +234,6 @@ reconstruction:
         $n : o = a : c = e : f = h : l$. $\blacksquare$
 
 gaps: |
-  - Step 4 uses the least numbers in the ratio of {A}, {C}, {D}, but then appeals to the same numbers as
-    least in the ratio of {C}, {D}, {B} (step 14); that holds because the ratios are equal.
+  - Step 3 takes the least numbers in the ratio of {A}, {C}, {D}, but step 14 appeals to the same numbers
+    as least in the ratio of {C}, {D}, {B}; that holds because the ratios are equal.
   - [[VIII.20]]'s proof is cited for the ratios of the sides ("manifest from the theorem before this").
