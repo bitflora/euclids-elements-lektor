@@ -370,31 +370,26 @@ steps:
 
   - part: lemma
     text: "Lemma. But that the angle of the equilateral and equiangular pentagon is a right angle and a fifth we must prove thus."
-    highlight: [F]
     hint: |
       Lemma: the angle of the regular pentagon is 1⅕ right angles.
 
   - part: lemma
     text: "Let ABCDE be an equilateral and equiangular pentagon, let the circle ABCDE be circumscribed about it, let its centre F be taken, and let FA, FB, FC, FD, FE be joined."
-    highlight: [F]
     hint: |
-      Circumscribe the circle, centre {F}; join {FA}, {FB}, …
+      Circumscribe the circle, centre *F* (not the {F} of the figure); join *FA*, *FB*, …
 
   - part: lemma
     text: "Therefore they bisect the angles of the pentagon at A, B, C, D, E."
-    highlight: [F]
     hint: |
       These bisect the pentagon's angles.
 
   - part: lemma
     text: "And, since the angles at F are equal to four right angles and are equal, therefore one of them, as the angle AFB, is one right angle less a fifth; therefore the remaining angles FAB, ABF consist of one right angle and a fifth."
-    highlight: [F]
     hint: |
-      The five angles at {F} make four right angles, so each is ⅘ of a right angle, and ∠*FAB* + ∠*ABF* = 1⅕ right angles.
+      The five angles at *F* make four right angles, so each is ⅘ of a right angle, and ∠*FAB* + ∠*ABF* = 1⅕ right angles.
 
   - part: lemma
     text: "But the angle FAB is equal to the angle FBC; therefore the whole angle ABC of the pentagon consists of one right angle and a fifth."
-    highlight: [F]
     hint: |
       So the whole angle *ABC* is 1⅕ right angles.
 
@@ -411,7 +406,7 @@ reconstruction:
     - steps: [15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
       text: |
         The icosahedron and dodecahedron edges from [[XIII.16]], [[XIII.17]].
-    - steps: [41, 42, 43, 44, 45, 46, 47, 48]
+    - steps: [42, 43, 44, 45, 46, 47, 48, 49]
       text: |
         At a vertex, $k$ regular $n$-gons need $k(1 - 2/n)\cdot 180^\circ < 360^\circ$ with $k \ge 3$: only
         $(n, k) = (3,3), (3,4), (3,5), (4,3), (5,3)$. $\blacksquare$
@@ -419,8 +414,9 @@ reconstruction:
 commentary: |
   The *Elements* ends here, with the classification of the regular solids — which Proclus took to be the
   purpose of the whole work. The final argument rests on [[XI.21]]: the face angles at a vertex must total less
-  than four right angles. (Euclid shows only that no other *vertex* configuration is possible; that each
-  configuration gives exactly one solid is taken from the constructions.)
+  than four right angles. Euclid does not say that the same number of faces must meet at every
+  vertex, but the claim needs it: two regular tetrahedra joined face to face are also bounded by equal regular
+  polygons. Nor does he show that each arrangement at a vertex gives only one solid.
 
 historical: |
   The regular solids are often called "Platonic" after Plato's *Timaeus*, which assigns four of them to the
