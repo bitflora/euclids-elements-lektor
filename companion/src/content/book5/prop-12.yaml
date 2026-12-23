@@ -66,8 +66,6 @@ diagram:
     {D} and {F} are constructed so that the three ratios agree. {G}, {H}, {K} are twice {A}, {C}, {E}; {L}, {M}, {N}
     three times {B}, {D}, {F}.
 
-  equal:
-    - [L, H]
 
 steps:
   - part: enunciation

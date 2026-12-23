@@ -30,8 +30,6 @@ diagram:
     {D} is constructed so that $A : B = C : D$. Drag the ends of {A}, {B}, {C}: whenever {A} is longer than {C}, {B} is
     longer than {D}.
 
-  equal:
-    - [C, B]
 
 steps:
   - part: enunciation

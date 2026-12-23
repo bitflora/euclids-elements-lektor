@@ -70,7 +70,7 @@ diagram:
     points to tilt the view.
 
   equal:
-    - [EF, GE, EH]
+    - [GE, EH]
     - [AD, CB]
     - [AE, EB]
     - [CE, ED]

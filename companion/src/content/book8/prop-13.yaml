@@ -75,8 +75,6 @@ diagram:
     {D}, {E}, {F} are the squares and {G}, {H}, {K} the cubes of {A}, {B}, {C}; {L}, {M}, {N}, {O}, {P}, {Q}
     are the intermediate products.
 
-  equal:
-    - [F, G]
 
 steps:
   - part: enunciation
