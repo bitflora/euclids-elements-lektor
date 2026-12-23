@@ -49,8 +49,8 @@ diagram:
     - "NH;line;connect;N,H;0;0;0"
   aliases: { BA: AB, HG: GH, DF: FD, HK: KH, EL: LE }
   caption: |
-    {AB} is two thirds of {CD}; {GH} is a copy of {AB}, cut into thirds {GK}, {KH} of {CD}, while {AL},
-    {LE} are thirds of {CF}.
+    {AB} is the same parts of {CD} as {AE} is of {CF}, two pieces each. {GH} is a copy of {AB}, cut into {GK}, {KH};
+    {AL}, {LE} are the matching pieces of {AE}. The pieces are not drawn as exact parts of {CD} and {CF}.
 
   equal:
     - [AL, LE, GM, KN]
@@ -177,7 +177,7 @@ reconstruction:
         Summing $m$ pieces: $EB = AB - AE = m \cdot \tfrac1n FD$. $\blacksquare$
 
 commentary: |
-  Euclid's figure takes two thirds. With [[VII.5]]–[[VII.7]] this completes the distributive laws for
+  Euclid's figure takes two parts. With [[VII.5]]–[[VII.7]] this completes the distributive laws for
   fractions; they are combined in [[VII.11]].
 
 gaps: |

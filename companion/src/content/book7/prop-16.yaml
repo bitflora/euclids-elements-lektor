@@ -35,7 +35,7 @@ diagram:
     - "D2;point;cutoff;D1,D3,C1,C2;0"
     - "D;line;connect;D1,D2;black"
   caption: |
-    {C} is {A} multiplied by {B}; {D} is {B} multiplied by {A}. {E} is the unit.
+    {A} by multiplying {B} makes {C}; {B} by multiplying {A} makes {D}. {E} is the unit.
 
   equal:
     - [C, D]

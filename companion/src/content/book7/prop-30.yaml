@@ -142,8 +142,8 @@ reconstruction:
 
 commentary: |
   *Euclid's lemma*, the key to the uniqueness of prime factorisation. Euclid does not state unique
-  factorisation; the closest he comes is [[IX.14]] (a number measured by primes is measured by no other
-  prime). Gauss gave the first full statement and proof, in the *Disquisitiones Arithmeticae* (1801).
+  factorisation; the closest he comes is [[IX.14]] (the least number measured by given primes is
+  measured by no other prime). Gauss gave the first full statement and proof, in the *Disquisitiones Arithmeticae* (1801).
 
   Joyce notes that the property characterises primes: a composite $c = ab$ divides $ab$ but neither factor.
 
