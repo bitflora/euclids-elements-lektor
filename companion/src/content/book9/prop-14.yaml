@@ -121,5 +121,6 @@ commentary: |
   their product, though Euclid does not say so.
 
 historical: |
-  Heath regards this as "the nearest" Euclid comes to unique factorisation. The full theorem was first
-  stated and proved by Gauss (*Disquisitiones Arithmeticae*, 1801, §16).
+  Heath calls this "the equivalent" of the theorem that a number can be resolved into prime factors in only
+  one way, which is more than the proposition says. The full theorem was first stated
+  and proved by Gauss (*Disquisitiones Arithmeticae*, 1801, §16).

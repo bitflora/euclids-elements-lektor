@@ -187,6 +187,6 @@ reconstruction:
         ([[IX.6]]). $\blacksquare$
 
 gaps: |
-  - Only {C} (for squares) and {D} (for cubes) are treated; "similarly" covers the rest. For cubes, the
-    terms $a^5$, $a^8$, … need a slightly different reduction (to $a^2$ rather than $a$), which is where
-    [[IX.6]] comes in.
+  - Only {C} (for squares) and {D} (for cubes) are treated; "similarly" covers the rest. The same argument
+    does serve: any other term stands next to a square (or a cube) of [[IX.8]], in the ratio of {A} to {B}
+    (or {B} to {C}).

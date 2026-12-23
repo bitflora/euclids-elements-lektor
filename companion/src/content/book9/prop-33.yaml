@@ -74,4 +74,4 @@ reconstruction:
         $a = (2x)(2y) \Rightarrow a/2 = 2xy$, even. $\blacksquare$
 
 gaps: |
-  - Step 6 uses, without comment, that half of (even × even) is measured by an even number.
+  - Step 5 uses, without comment, that half of (even × even) is measured by an even number.

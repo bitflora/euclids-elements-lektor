@@ -142,4 +142,4 @@ reconstruction:
 
 commentary: |
   The formula for the sum of a geometric series, in ratio form. It is the key to the perfect numbers of
-  [[IX.36]], where it shows $1 + 2 + \dots + 2^{n-1} = 2^n - 1$.
+  [[IX.36]], where it sums the second row of divisors: $p + 2p + \dots + 2^{n-2}p = (2^{n-1} - 1)p$.

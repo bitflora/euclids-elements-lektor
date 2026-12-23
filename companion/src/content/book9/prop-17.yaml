@@ -45,7 +45,7 @@ steps:
     hint: |
       A least progression cannot be continued in whole numbers.
     modern: |
-      $a, ar, \dots, ar^{n-1}$ with $\gcd$ of extremes $1$ $\Rightarrow$ $ar^n$ is not whole.
+      $a, ar, \dots, ar^{n-1}$ with $a \ge 2$ and $\gcd$ of extremes $1$ $\Rightarrow$ $ar^n$ is not whole.
 
   - part: setting-out
     text: "For let there be as many numbers as we please, A, B, C, D, in continued proportion, and let the extremes of them, A, D, be prime to one another;"

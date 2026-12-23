@@ -178,8 +178,7 @@ reconstruction:
 
 commentary: |
   "Separando" is borrowed from Book V ([[V.Def.15]]), here meaning "subtracting": [[VII.28]] says that $x$
-  coprime to $y$ implies $x - y$ coprime to $y$. The proposition is used in [[IX.16]]-style arguments about
-  which proportions can be continued.
+  coprime to $y$ implies $x - y$ coprime to $y$. The proposition is not used again in the *Elements*.
 
 gaps: |
   - [[II.3]] and [[II.4]] (geometric identities about rectangles) are applied to numbers.

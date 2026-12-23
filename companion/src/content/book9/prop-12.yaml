@@ -224,6 +224,6 @@ reconstruction:
     Euclid avoids [[VII.30]] and descends the progression with [[VII.20]] instead, reaching a contradiction.
 
 commentary: |
-  Joyce calls the proof "both elegant and inelegant": the descent is neat, but the final steps (19–23) take a
+  Joyce calls the proof "both elegant and inelegant": the descent is neat, but the final steps (20–23) take a
   detour — having shown that {E} measures {A}, which already contradicts the assumption, Euclid goes on to
   argue it again through "composite to one another".
