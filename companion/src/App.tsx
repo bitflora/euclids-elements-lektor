@@ -1,9 +1,10 @@
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
 import { getItem } from "./lib/corpus";
 import { diagramBus } from "./lib/diagramBus";
 import { peek } from "./lib/peek";
-import { navigate, useRoute, type Route } from "./lib/router";
-import { lastPosition, loadScroll, savePosition, saveScroll, useSettings } from "./lib/store";
+import { isReadable } from "./lib/resume";
+import { useRoute, type Route } from "./lib/router";
+import { loadScroll, savePosition, saveScroll, useSettings } from "./lib/store";
 import { TopBar, Toc } from "./components/Layout";
 import { PrinciplesPage } from "./pages/PrinciplesPage";
 import { PropositionsPage } from "./pages/PropositionsPage";
@@ -24,17 +25,6 @@ export default function App() {
   const route = useRoute();
   const settings = useSettings();
   const [toc, setToc] = useState(false);
-  const restored = useRef(false);
-
-  // First visit of the session with no address: return to where the reader left off.
-  useLayoutEffect(() => {
-    if (restored.current) return;
-    restored.current = true;
-    if (!location.hash || location.hash === "#/") {
-      const pos = lastPosition();
-      if (pos && pos.hash !== "#/" && !location.hash) navigate(pos.hash, true);
-    }
-  }, []);
 
   // Theme
   useEffect(() => {
@@ -58,6 +48,7 @@ export default function App() {
   // Remember the reading position, and the scroll offset of each page.
   const key = pageKey(route);
   useEffect(() => {
+    if (!isReadable(route)) return;
     if (route.page === "work") {
       const s = getSection(route.select);
       const w = workByKey(route.work);
