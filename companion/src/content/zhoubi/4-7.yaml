@@ -66,6 +66,12 @@ steps:
         Between the two sightings the sky has turned by the distance from Qianniu's star to Xunü's leading
         star, which is the width of Qianniu. The angle at {O} between the meridian and the rod measures it,
         read off as arc length on the rim.
+      implicit: |
+        That an angle on level ground is an angle of the sky's turning. It is not. The width of a lodge is
+        measured along the celestial equator, but the rod on the rim measures azimuth, and near the meridian
+        a southern star's azimuth changes faster than the sky turns. For the date of the text, the width of
+        Qianniu was about 7.9 *du*, close to the text's 8, while the procedure described here would have
+        read about 9.
   - zhao: |
       When Xunü is on the meridian and Qianniu is sighted, the rod is at 8 *chi*; so Qianniu has 8 degrees.
   - classic: |
@@ -92,3 +98,9 @@ steps:
       degrees one lodge has, pull the cords like spokes converging on the hub to make it true. Sighting stars
       and fixing degrees all take the [meridian] square as true south. When it is known how many degrees each
       of the twenty-eight lodges has, they are laid out round the circle.
+
+commentary: |
+  The 8 degrees of Qianniu is the standard value of early Chinese star lists, and it is a good one. It
+  cannot have come from this procedure, which gives a larger number. The passage is better read as an
+  explanation of what the known widths mean, in terms of the instrument of the Zhou bi, than as a record of
+  how they were found.

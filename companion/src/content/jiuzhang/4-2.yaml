@@ -26,8 +26,9 @@ steps:
       *bu*, and also multiply it by 120, for the dividend. Divide the dividend by the divisor to get the
       length in *bu*.
     hint: |
-      The rule's procedure, multiplying successively by 6 and then by 5, gives 120 rather than the least
-      common multiple 60. The answer reduces to the same fraction.
+      The text multiplies by 6, 5 and 4 in turn, which gives 120. After the first step the quarter has
+      become $\tfrac64$; reduced to $\tfrac32$, it would need only a 2 at the end, and the multiple would be
+      60, the least. The answer reduces to the same fraction.
     modern: |
       $\dfrac{240 \cdot 120}{294} = 97\tfrac{47}{49}$.
   - classic: |
@@ -83,8 +84,11 @@ steps:
       gives 258,063, for the divisor. Set out the field, 240 *bu*, and also multiply it by 83,160, for the
       dividend. Divide the dividend by the divisor to get the length in *bu*.
     hint: |
-      Multiplying 27,720 by 12 and cancelling where possible gives 83,160, three times what is needed.
-      The answer's denominator, 86,021, is 258,063 divided by 3.
+      83,160 is $12 \cdot 11 \cdot 10 \cdot 9 \cdot 7$: each denominator that still leaves a fraction is
+      multiplied in whole. After $12 \cdot 11 \cdot 10$ the ninth is $\tfrac{1320}{9} = \tfrac{440}{3}$ and
+      needs only a 3, but the text multiplies by 9. The result is three times what is needed. In the
+      problems for sevenths, eighths, tenths and elevenths the text does reduce, and gets the least
+      multiple. The answer's denominator, 86,021, is 258,063 divided by 3.
   - li: |
       We respectfully note: in general the intention of a rule is that economy is best. It should say:
       below there are twelfths; take 1 as 27,720, the half as 13,860, the third as 9240, the quarter as

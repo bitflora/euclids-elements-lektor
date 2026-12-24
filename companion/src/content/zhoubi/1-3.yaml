@@ -28,8 +28,9 @@ parallels:
   - id: I.48
     relation: related
     note: |
-      Read the other way: a triangle with sides 3, 4, 5 has a right angle. Builders used the
-      3-4-5 rope to set out right angles. Euclid proves the general converse.
+      Read the other way: a triangle with sides 3, 4, 5 has a right angle. The often-told story that
+      Egyptian builders set out right angles with a 3-4-5 rope is a modern conjecture (see [[I.48]]). Euclid
+      proves the general converse.
   - id: II.7
     relation: same
     note: |
@@ -275,7 +276,7 @@ steps:
       2. **Dissection**: draw the square on the hypotenuse, and cut it into four half-rectangles
          ($\tfrac12 \cdot 3 \cdot 4 = 6$ each) and a central unit square: $4 \cdot 6 + 1 = 25$. This is
          the figure Zhao draws in his essay below.
-      3. **Cullen's**: the "one trysquare" is the L-shaped region left when the square on the *gu* is
+      3. **Gnomon**: the "one trysquare" is the L-shaped region left when the square on the *gu* is
          taken from the square on the hypotenuse; its area is the square on the *gou*.
 
       The translation here follows the words as closely as possible and leaves the choice open.

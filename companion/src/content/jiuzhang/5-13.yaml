@@ -10,7 +10,7 @@ paraphrase: |
 
   The standard capacities follow: a *hu* of millet is 2.7 cubic *chi*, of hulled rice 1.62, of beans or
   wheat 2.43. Liu Hui adds a survey of standard measures from the Zhou to his own day. It includes Wang
-  Mang's bronze *hu* of 9 CE, which he had examined in the Jin arsenal.
+  Mang's bronze *hu* of 9 CE, then kept in the arsenal ([[JZ.5.14]]).
 
 parallels:
   - id: XII.10
@@ -164,8 +164,10 @@ steps:
       present *hu*.
     zh: 王莽銅斛於今尺爲深九寸五分五釐徑一尺三寸六分八釐二毫以徽術計之於今斛爲容九斗七升四合有奇
     hint: |
-      The Jin *chi* was longer than Wang Mang's, so his measure, re-measured, has smaller numbers. A *hu* is 10
-      *dou*, a *dou* 10 *sheng*, a *sheng* 10 *ge*.
+      Liu's own *chi*, that of the Wei, was longer than Wang Mang's, so the old measure has smaller numbers
+      when re-measured. The *hu* was made exactly 1 *chi* deep, and Liu finds 0.955. With Wang Mang's *chi*
+      at 23.1 cm, that makes the Wei *chi* about 24.2 cm. This sentence is one of the main pieces of
+      evidence for its length. A *hu* is 10 *dou*, a *dou* 10 *sheng*, a *sheng* 10 *ge*.
   - liu: |
       The *Kaogong ji* of the *Offices of Zhou* says: "The Li clan made the measure: 1 *chi* deep, a square of 1
       *chi* inside, rounded outside; its content is one *fu*." By Hui's method this circle's volume is 1576 *cun*.
@@ -190,3 +192,7 @@ steps:
       7 *hao*; its area is 156 1/4 *cun*, its depth 1 *chi*, its volume 1562 1/2 *cun*, and it holds 10 *dou*.
       Wang Mang's bronze *hu* is the same as the *hu* discussed in the Treatise on Pitch-pipes and the Calendar
       of the *Han shu*.
+    modern: |
+      With π = 3.14, a circle of area $156\tfrac14$ has radius $\sqrt{156.25/3.14} = 7.054$ *cun*. Half the
+      diagonal of the 10-*cun* square is 7.071. The difference is 0.017 *cun*, the text's 1 *li* 7 *hao*.
+      But the circle is the smaller: here the "margin" has to be taken off, not added.

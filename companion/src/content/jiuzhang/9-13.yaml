@@ -20,9 +20,9 @@ parallels:
   - id: I.43
     relation: related
     note: |
-      The dissection proof rests on the complements about the diagonal of a rectangle being equal. In the
-      rectangle $a \times b$ cut by its diagonal, the square at the corner and the rectangle opposite are such
-      complements, the figure of I.43.
+      A third route to the same answer, which Liu does not use. In the rectangle $a \times b$ cut by its
+      diagonal, the square at the right angle and the rectangle in the opposite corner are the complements
+      of I.43, so they are equal: $s^2 = (a - s)(b - s)$. Multiplied out, that is $s\,(a + b) = ab$.
 
 diagram:
   width: 200

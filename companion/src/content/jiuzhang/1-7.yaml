@@ -47,8 +47,8 @@ steps:
       Multiply each of the unadded [numerators] by the number of terms, each as its term dividend. Also
       multiply the divisor by the number of terms.
     hint: |
-      With three terms, each numerator and the divisor are tripled. The sum, the "level dividend", is
-      then three times the average on the same denominator.
+      With three terms, each numerator and the divisor are tripled. The sum of the original numerators is
+      then the "level dividend": over the tripled divisor, it is the average.
   - liu: |
       Here one should divide the sum by the number of terms to get the level dividend. But then there
       would be fractions upon fractions; so instead the [others] are multiplied by the number of terms,

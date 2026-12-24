@@ -7,8 +7,9 @@ paraphrase: |
   water is the difference $c - b = 1$. By the gnomon of [[JZ.9.3]], $b = \dfrac{a^2 - (c - b)^2}{2(c-b)} =
   \dfrac{25 - 1}{2} = 12$, and the reed is 13.
 
-  The problem travelled: it appears in India (Bhāskara II, 12th century) and in medieval European
-  arithmetic books, with a lotus in place of the reed.
+  Similar problems appear in India, with a lotus in place of the reed (Bhāskara I, 7th century; Bhāskara II,
+  12th century), and later in Europe. Whether the problem travelled or was invented more than once is not
+  known.
 
 parallels:
   - id: II.6

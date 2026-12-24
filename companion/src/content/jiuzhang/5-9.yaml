@@ -1,8 +1,8 @@
 id: JZ.5.9
 title: The bienao — a sixth of the box
 paraphrase: |
-  A *bienao* 鱉臑 is a tetrahedron with three right angles: its four faces are right triangles. The classic:
-  width × length × height ÷ 6. Liu Hui: it is half a *yangma*, so a sixth of its box.
+  A *bienao* 鱉臑 is a tetrahedron whose four faces are all right triangles. The classic: width × length ×
+  height ÷ 6. Liu Hui: it is half a *yangma*, so a sixth of its box.
 
 parallels:
   - id: XII.7

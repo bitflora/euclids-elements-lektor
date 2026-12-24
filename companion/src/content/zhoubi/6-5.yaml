@@ -50,8 +50,8 @@ steps:
         fractions $\tfrac{a}{b} \div \tfrac{c}{d} = \tfrac{ad}{bc}$, set out as the *Nine Chapters* teach it.
 
 commentary: |
-  The Zhou bi ends with arithmetic, not cosmology. The constants of the calendar are tied together by
-  one cycle: 76 years, 940 months, 27,759 days. This is the "quarter-remainder" (四分) calendar,
-  official in China from 85 CE. Its year of $365\tfrac14$ days is the same as Julius Caesar's,
-  adopted in Rome in 46 BCE. Its 76-year cycle is the same as that of Callippus in Athens (about 330
-  BCE), a generation before Euclid.
+  The Zhou bi ends with arithmetic, not cosmology. The constants of the calendar are tied together by one
+  cycle: 76 years, 940 months, 27,759 days. This is the "quarter-remainder" (四分) calendar, official in China
+  from 85 CE. Its year of $365\tfrac14$ days is the same as Julius Caesar's, decreed in 46 BCE and in force
+  from 45 BCE. Its 76-year cycle is the same as that of Callippus in Athens (about 330 BCE), a generation
+  before Euclid.

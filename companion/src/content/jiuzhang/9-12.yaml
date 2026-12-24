@@ -14,10 +14,11 @@ parallels:
   - id: X.29
     relation: related
     note: |
-      In the first lemma before X.29, Euclid finds two square numbers whose sum is a square. Take two numbers
-      both even or both odd; their product, and the square on half their difference, together make the square
-      on half their sum. With $m$, $n$ in place of his numbers: $(mn)^2 + \left(\tfrac{m^2 - n^2}{2}\right)^2 =
-      \left(\tfrac{m^2 + n^2}{2}\right)^2$, the rates of this rule.
+      In the first lemma before X.29, Euclid finds two square numbers whose sum is a square. Take two
+      numbers, both even or both odd, whose product is a square ("similar plane numbers"). That product, and
+      the square on half their difference, together make the square on half their sum. With $m^2$ and $n^2$
+      as his two numbers: $(mn)^2 + \left(\tfrac{m^2 - n^2}{2}\right)^2 = \left(\tfrac{m^2 +
+      n^2}{2}\right)^2$, the rates of this rule.
   - id: VI.4
     relation: related
     note: |

@@ -226,3 +226,10 @@ commentary: |
   and repeat with $a + b$ in place of $a$. It is the long-division method for square roots taught in
   schools until recently, and it rests on $(a + b)^2 = a^2 + (2a + b)\,b$. Euclid's II.4 is that identity as
   geometry. Liu's coloured figure shows why each step subtracts exactly the next gnomon.
+
+  Approximations of the kind Liu rejects were already old. The *Suan shu shu* 算數書, a set of bamboo slips
+  from a tomb closed about 186 BCE, asks for the side of a square field of 1 *mu*, 240 square *bu*. A side
+  of 15 is 15 square *bu* short and a side of 16 is 16 too many; by "excess and deficit" (interpolating
+  between the two) it answers $15\tfrac{15}{31}$. That is exactly $a + \tfrac{r}{2a+1}$, with $a = 15$ and
+  $r = 15$. The slips have no digit-by-digit method, so the algorithm here seems to belong to the two
+  centuries after them.

@@ -142,13 +142,20 @@ steps:
       All the numbers come from circles (the sun's paths) and right-angled triangles (the "square"),
       as Shang Gao promised in [[ZB.1.2]].
   - zhao: |
+      This […]
+    hint: The rest of this short note, about forty characters, is illegible in the scan.
+  - classic: |
       This [is how] the myriad things go round and the circle and square are used; the master craftsman
       sets up the compass and the trysquare for his work. Sometimes one cuts down the square to make a
       circle, sometimes breaks up a circle to make a square. A circle within a square is called a
       "circle-square"; a square within a circle is called a "square-circle".
     hint: |
-      The first characters of this note are illegible in the scan. The terms "circle-square" (圓方) and
-      "square-circle" (方圓) recur in later Chinese geometry for inscribed and circumscribed figures.
+      Shang Gao's theme again: circle and square, compass and trysquare, each made from the other. The terms
+      "circle-square" (圓方) and "square-circle" (方圓) recur in later Chinese geometry for inscribed and
+      circumscribed figures.
+    dispute: |
+      Gutenberg omits these sentences. The Sibu Congkan prints them at the full height of the classic, and
+      they are followed here as part of the classic.
   - zhao: |
       Zhao Junqing says: the blue painted [circle] is where heaven and earth meet, the limit of human sight.
       Heaven is supremely high and earth supremely low; they do not really meet. But the human eye, looking
@@ -206,6 +213,7 @@ steps:
       quarter of the sky apart. Their distances from the pole are computed in [[ZB.5.1]].
 
 historical: |
-  Zhao's chart has not survived, though the text of Part 3 gives its scale. This description is
-  the earliest account of a two-layered planisphere in China. The figure here draws the classic's
-  numbers to scale: the observer's circle of sight overlaps the pole and passes beyond it.
+  Zhao's original chart has not survived; the 1213 printing has a later version of it, and the text of Part
+  3 gives its scale. This description is one of the earliest accounts of a two-layered planisphere in China.
+  The figure here draws the classic's numbers to scale: the observer's circle of sight overlaps the pole and
+  passes beyond it.

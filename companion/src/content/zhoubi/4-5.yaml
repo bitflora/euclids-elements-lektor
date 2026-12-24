@@ -1,11 +1,12 @@
 id: ZB.4.5
 title: Finding true north; no life beneath the pole
 paraphrase: |
-  A summary of the distances, then the polar region. The pole star's circle, the *xuanji*, is 23,000
-  *li* across, and nothing grows there. Because the summer sun is as far from the pole as the winter
-  sun is from Zhou, it is always winter at the pole, and there is ice in summer. Near the middle orbit
-  it is always summer, and grain ripens twice a year. Along the way the classic gives the standard
-  way to find north: mark the tips of the shadow at sunrise and sunset, join them, and bisect.
+  A summary of the distances, then the polar region. The pole star's circle, the *xuanji*, is 23,000 *li*
+  across, and nothing grows there. Even the summer sun is 119,000 *li* from the pole, and at Zhou it is a
+  retreat of the sun by that same distance that brings winter. So it is always winter at the pole, and there
+  is ice in summer. Near the middle orbit it is always summer, and grain ripens twice a year. Along the way
+  the classic gives the standard way to find north: mark the tips of the shadow at sunrise and sunset, join
+  them, and bisect.
 
 parallels:
   - id: I.10
@@ -90,13 +91,21 @@ steps:
       summer. The pole is 119,000 *li* from even the summer sun, so it is always in winter.
     dispute: |
       Gutenberg breaks off at 不釋之, lacking the last character 冰 (氷), "ice", which the Sibu Congkan has.
+    explain:
+      implicit: |
+        The two 119,000s measure different things. One is how far the winter sun has moved from its summer
+        place; the other is a distance from the sun to the pole. Compared like with like, the winter sun is
+        135,000 *li* from Zhou, so the pole in summer is nearer the sun than Zhou is in winter. The
+        conclusion is true, but this argument does not establish it.
   - zhao: |
       [Ice] that is frozen and does not thaw. Inferring from this: at the summer solstice, beneath the outer
       orbit it is winter, and things should die. This makes winter and summer depend on distance from the
       sun, not on the qi of yin and yang. I, Shuang, have my doubts about it.
     hint: |
-      Zhao questions the classic. On the Zhou bi's own geometry, places beneath the outer orbit would
-      have winter at the summer solstice, which contradicts experience.
+      Zhao questions the classic. On its own geometry, places beneath the outer orbit would have winter when
+      Zhou has summer, and he will not believe it. In fact this is what happens: the seasons are reversed
+      south of the equator, which nobody in China then knew. Here the model was better than its critic
+      supposed.
   - classic: |
       At the spring and autumn equinoxes the sun is on the middle orbit. From the spring equinox on, the sun
       goes daily further north, 59,500 *li*, to the summer solstice; from the autumn equinox on, daily

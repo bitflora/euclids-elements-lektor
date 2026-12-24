@@ -65,7 +65,7 @@ steps:
       *zhang* 8 *chi* deep, and 51,824 *chi* long. Question: what is its volume? Answer: 10,074,585 *chi* 6
       *cun*.
     hint: |
-      About 16 km of canal.
+      About 12 km of canal, with a Han *chi* of about 23 cm.
   - classic: |
       The autumn quota of work is 300 *chi* per person. Question: how many workers are used?
   - classic: |
@@ -85,4 +85,4 @@ steps:
   - classic: |
       Divide the dividend by the divisor to get the length in *chi*.
     modern: |
-      $\dfrac{1000 \cdot 300}{\tfrac12(18 + 3.6) \cdot 18} = \dfrac{300{,}000}{194.4} = 1543.2\tfrac{8}{81}\ldots$ *chi*.
+      $\dfrac{1000 \cdot 300}{\tfrac12(18 + 3.6) \cdot 18} = \dfrac{300{,}000}{194.4} = 1543\tfrac{17}{81}$ *chi*, which is 154 *zhang* 3 *chi* $2\tfrac{8}{81}$ *cun*.

@@ -1,11 +1,11 @@
 id: ZB.5.3
 title: The method for the shadow table — and Zhao's objection
 paraphrase: |
-  The method behind the table: subtract the summer-solstice shadow from the winter-solstice shadow
-  and divide by 12. The result, $9\tfrac{11}{12}$ *cun*, is the step from term to term. Zhao Shuang
-  adds a long note criticising the "old method". The equinox shadows are not in fact equal, the steps
-  near the solstices do not match the days, and the arithmetic uses the wrong length of a term. He
-  says he has made a new method.
+  The method behind the table: subtract the summer-solstice shadow from the winter-solstice shadow and
+  divide by 12. The result, $9\tfrac{11}{12}$ *cun*, is the step from term to term. Zhao Shuang adds a long
+  note criticising an "old method", which reckoned the shadow day by day. It rounded the terms to whole or
+  half days, so its two equinox shadows came out unequal; and it took half a year as $182\tfrac12$ days
+  instead of $182\tfrac58$. He says he has made a new method, with the *qi* as the unit.
 
 steps:
   - classic: |
@@ -50,29 +50,51 @@ steps:
       7 *chi* 5 *cun* 5 *fen*, and so that the middle orbit is 75,500 *li* from Zhou. But the spring-equinox
       shadow is 7 *chi* 5 *cun* and 723 parts, and the autumn-equinox shadow 7 *chi* 4 *cun* and 262 parts:
       they differ by 1 *cun* and 461 parts. Reasoning from this, they are not equal. From the winter
-      solstice to Lesser cold [the shadow changes by] more than half a day's [worth]; from the summer solstice
-      to Lesser heat by less than half a day's; from Grain in ear to the summer solstice by two days' more;
-      from Greater snow to the winter solstice by three days' more. Again, half a year is $182\tfrac58$ days,
-      yet here a rate based on $\tfrac24$ of a day is used, so one day gets $\tfrac{476}{730}$ of a *cun*,
-      which is wrong. The nodes do not fit the seasons: [a term is] 15 days and 7/22 of a day, but taking
-      the rate per day with 15 days as a node makes the errors and confusions worse still. The *Changes*
-      says, "At an old well there are no birds; the time has abandoned it." That is, when a method has
-      [failed] for thirty days it should truly be changed and abandoned. So I, Shuang, have made a new method
-      instead, taking one *qi* as the rate, so that the statement is brief and the method easy, the upper and
-      lower [halves of the year] connect, and it goes round and begins again, removing the errors.
+      solstice to Lesser cold there is half a day's shadow too much; from the summer solstice to Lesser
+      heat, half a day's shadow too little; from Grain in ear to the summer solstice, two days' shadow too
+      much; from Greater snow to the winter solstice, three days' shadow too much. Again, half a year is
+      $182\tfrac58$ days, yet here a rate based on $\tfrac24$ of a day is used, so one day gets
+      $\tfrac{476}{730}$ of a *cun*, which is wrong. The nodes do not fit the seasons: [a term is] 15 days
+      and 7/22 of a day, but taking the rate per day with 15 days as a node makes the errors and confusions
+      worse still. The *Changes* says, "At an old well there are no birds; the time has abandoned it." That
+      is, when a method has [failed] for thirty days it should truly be changed and abandoned. So I, Shuang,
+      have made a new method instead, taking one *qi* as the rate, so that the statement is brief and the
+      method easy, the upper and lower [halves of the year] connect, and it goes round and begins again,
+      removing the errors.
     hint: |
-      Zhao attacks the classic. Observed shadows do not change evenly, and the equinox shadows are not
-      equal. His remedy is to compute per solar term rather than per day.
+      Zhao attacks an older version of the table, now lost, but his figures are enough to rebuild it (see
+      the commentary). His remedy is to reckon per solar term rather than per day.
     explain:
       did: |
-        "Halve both" reduces $\tfrac{2}{12}$ to $\tfrac{1}{6}$. The rest is a separate critique. Zhao cites
-        measured equinox shadows that differ by more than a *cun* (the units of the "parts" are not
-        stated), and complains that the table's rate per day is computed from the wrong length of a
-        term.
+        "Halve both" reduces $\tfrac{2}{12}$ to $\tfrac{1}{6}$. The rest is a separate critique. The equinox
+        shadows Zhao cites are computed by the old method, not observed. The "parts" are 730ths of a *cun*.
+        The two shadows differ because the old method put the equinoxes at unequal distances from the
+        solstices: $90\tfrac12$ days after the winter solstice, but $89\tfrac12$ after the summer solstice.
       fact: |
-        A solar term is $365\tfrac14 \div 24 = 15\tfrac{7}{32}$ days. The step per day, $9\tfrac{11}{12}$ *cun*
-        over $15\tfrac{7}{32}$ days, is about 0.652 *cun*; $\tfrac{476}{730} = 0.652$.
+        The old daily rate is $119 \div 182\tfrac24 = \tfrac{476}{730}$ *cun*. With the correct half-year it
+        would be $119 \div 182\tfrac58 = \tfrac{952}{1461}$ *cun*. A solar term is $365\tfrac14 \div 24 =
+        15\tfrac{7}{32}$ days.
     dispute: |
-      The text has "15 days and 7/22 of a day"; the length of a term is $15\tfrac{7}{32}$ days, and 二十二
-      may be a corruption of 三十二. The meaning of several phrases of the critique ("half a day's shadow",
-      "parts") is uncertain, and some modern scholars doubt that all of it is Zhao's.
+      The text has "15 days and 7/22 of a day"; the length of a term is $15\tfrac{7}{32}$ days, and 二十二 is
+      probably a corruption of 三十二.
+
+      The recomputation gives 722 parts at the spring equinox where the text has 723, and so a difference of
+      1 *cun* and 460 parts, not 461. The autumn figure, 262 parts, comes out exactly.
+    modern: |
+      Spring: $135 - 90\tfrac12 \cdot \tfrac{476}{730} = 75\tfrac{722}{730}$ *cun*. Autumn: $16 + 89\tfrac12
+      \cdot \tfrac{476}{730} = 74\tfrac{262}{730}$ *cun*.
+
+commentary: |
+  Zhao's complaints describe the old method exactly. It gave most terms 15 days. The first term after the
+  winter solstice had half a day more, $15\tfrac12$, and the first after the summer solstice half a day
+  less, $14\tfrac12$. The last term before the summer solstice had two days more, 17, and the last before
+  the winter solstice three days more, 18. Each half-year then has $182\tfrac12$ days:
+
+  $$15\tfrac12 + 10 \cdot 15 + 17 = 182\tfrac12,$$
+
+  $$14\tfrac12 + 10 \cdot 15 + 18 = 182\tfrac12.$$
+
+  Multiply the days by $\tfrac{476}{730}$ *cun* and the two equinox shadows that Zhao quotes appear, the
+  second of them to the last part. (This reconstruction is worked out here from his numbers; the old table
+  itself is lost.) His own table spreads the 119 *cun* evenly over the twelve *qi*. That makes the halves of
+  the year symmetrical, but it is still a straight line where the real shadow follows a curve ([[ZB.5.2]]).

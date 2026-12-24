@@ -93,6 +93,12 @@ steps:
 
 commentary: |
   The table is a linear interpolation. The real noon shadow does not change by equal steps: it changes
-  slowly near the solstices and fast near the equinoxes, following the sun's declination. At Luoyang
-  the true equinox shadow of an 8-*chi* gnomon is about 5.5 *chi*, not 7.55: the shadow halfway between
-  the solstices in time is not halfway between them in length. Zhao, in the next section, says the old table is not right.
+  slowly near the solstices and fast near the equinoxes, following the sun's declination. At Luoyang the
+  true equinox shadow of an 8-*chi* gnomon is about 5.5 *chi*, not 7.55: the shadow halfway between the
+  solstices in time is not halfway between them in length.
+
+  Although it is printed as the classic, this table may well be Zhao Shuang's. In the next section he
+  criticises an "old method" that worked from day to day, and says that he has replaced it by a "new method"
+  with the *qi* as the unit. That describes this table. The numbers he quotes from the old one, such as 75
+  *cun* and 723 parts at the spring equinox, are not found here. The endpoints, 135 and 16 *cun*, are the
+  classic's own ([[ZB.2.8]]).

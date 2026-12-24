@@ -132,3 +132,13 @@ steps:
         smaller segments; each of those is a triangle plus two smaller segments, and so on. The sum of
         the triangles converges to the segment.
     cites: [X.1]
+
+commentary: |
+  How bad is the old rule? For a semicircle it is about 4.5% too small, the error of π = 3. The shallower
+  the segment, the worse it gets. A shallow segment is nearly $\tfrac23 cs$, and the rule gives little more
+  than $\tfrac12 cs$, so the shortfall approaches 25%.
+
+  The same rule was known elsewhere. Heron of Alexandria (*Metrica* I.30) reports it as the method of "the
+  ancients" and connects it with taking the circumference as three diameters, and it is found in Egypt in
+  the Ptolemaic period. Whether these cases are connected is not known. The rule is an easy one to arrive
+  at: it treats the segment as a trapezium with parallel sides $c$ and $s$ and height $s$.

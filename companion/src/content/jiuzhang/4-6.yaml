@@ -312,8 +312,10 @@ steps:
       the top: then the height multiplied by itself equals the area of the section too.
     zh: 按陽馬方高數參等者列而立之横截去上則高自乘與斷上冪數亦等焉
     hint: |
-      A pyramid with a square base of side $r$, height $r$, apex over one corner, stood on its apex: at height
-      $h$ its section is a square of side $h$.
+      A pyramid with a square base of side $r$, height $r$, apex over one corner, stood on its apex: at
+      height $h$ its section is a square of side $h$. The pyramid has to be upside down for this to work.
+      The text has 列而立之, "set it out and stand it up"; 倒而立之, "stand it upside down", would say what is
+      needed.
   - li: |
       Now, when blocks are stacked to make volumes, if the areas at every height are the same, the volumes
       cannot differ.
@@ -377,6 +379,9 @@ commentary: |
   balancing slices on a lever), then proved it by exhaustion. Euclid's Book XII stops at the ratio (XII.18).
 
 historical: |
-  Liu Hui's "leave the doubt open, to wait for one who can explain it" (闕疑以俟能言者) has become proverbial
-  for intellectual honesty. The *mouhe fanggai* was rediscovered in the West as the Steinmetz solid. Zu
-  Geng's principle (祖暅原理) is taught in Chinese schools under his name.
+  Liu Hui's "leave the doubt open, to wait for one who can explain it" (闕疑以俟能言者) has become proverbial for
+  intellectual honesty. The *mouhe fanggai* had been measured before, though nobody in China could have
+  known it. In the preface to the *Method* Archimedes states that the solid common to two such cylinders is
+  two thirds of the cube, the very result that Liu lacked and Zu Geng found. The *Method* was lost until
+  1906, and the solid now carries the name of the engineer Charles Steinmetz (1865–1923). Zu Geng's
+  principle (祖暅原理) is taught in Chinese schools under his name.

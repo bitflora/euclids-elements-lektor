@@ -150,8 +150,9 @@ steps:
       divisor, extract the square root: that is the *gou*.
     modern: |
       $a^2 + (b - a)\,a = ab = \tfrac12\left[c^2 - (b - a)^2\right]$, a quadratic in $a$ with "following divisor"
-      (linear coefficient) $b - a$: $a^2 + 68a = 2704$, so $a = 28$.
+      (linear coefficient) $b - a$: $a^2 + 68a = 2688$, so $a = 28$.
     dispute: |
       The first two sentences are corrupt and the translation is a guess. The last sentence gives a second
-      method: solve a quadratic by the root-extraction with a "following divisor" (*cong fa* 從法), the earliest
-      use in the book of that technique for an equation with a linear term.
+      method: solve a quadratic by the root-extraction with a "following divisor" (*cong fa* 從法), for an
+      equation with a linear term. The classic itself uses that technique in only one problem, the second of
+      [[JZ.9.16]].

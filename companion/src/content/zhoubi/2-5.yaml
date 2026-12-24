@@ -91,8 +91,8 @@ steps:
       extract the square root: that is the slant [distance] to the sun's position.
 
 commentary: |
-  Chenzi's procedure is a piece of real mathematics built on a false premise. Given a flat earth, the
-  "one *cun* per thousand *li*" rule, and a measured shadow, the sun's height and distance follow by
-  similar triangles and the *gou-gu* rule. The data imply a sun 80,000 *li* (about 35,000 km) above a flat
-  earth. Greek astronomers, with a spherical earth, used the same kind of reasoning on
-  shadows to measure the size of the earth instead (Eratosthenes, about 240 BCE).
+  Chenzi's procedure is a piece of real mathematics built on a false premise. Given a flat earth, the "one
+  *cun* per thousand *li*" rule, and a measured shadow, the sun's height and distance follow by similar
+  triangles and the *gou-gu* rule. The data imply a sun 80,000 *li* (about 33,000 km) above a flat earth.
+  Greek astronomers, with a spherical earth, used the same kind of reasoning on shadows to measure the size
+  of the earth instead (Eratosthenes, about 240 BCE).

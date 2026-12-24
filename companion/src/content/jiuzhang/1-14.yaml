@@ -3,8 +3,10 @@ title: Circular fields — Liu Hui cuts the circle; π = 3.14
 paraphrase: |
   The classic gives four rules for the area of a circle: half the circumference times half the diameter;
   circumference times diameter over 4; three quarters of the square on the diameter; the square of the
-  circumference over 12. The first is exact. The others take the circumference as three times the
-  diameter ("circumference 3, diameter 1"), so with them the problems' answers come out too large.
+  circumference over 12. The first two are exact. The last two take the circumference as three times the
+  diameter ("circumference 3, diameter 1"): the third then gives an area about 4.5% too small, the fourth
+  one about 4.7% too large. The problems' own data have the same fault. For a circumference of 30 and a
+  diameter of 10 they answer 75; the true area is 71.6 by the circumference and 78.5 by the diameter.
 
   Liu Hui's commentary on the first rule is the most famous passage in the book. He proves the rule by
   inscribing regular polygons in the circle, doubling the sides again and again: "the finer one
@@ -464,7 +466,8 @@ steps:
       1536-gon to get the area of the 3072-gon, and cut off the minute fractions; the number should
       come out the same, to confirm it again.
     hint: |
-      Continuing the doublings five more times confirms 3.1416. For practical use, 157/50 serves.
+      Four more doublings, from the 96-gon to the 1536-gon, confirm 3.1416. For practical use, 157/50
+      serves.
   - li: |
       We respectfully note: the old rules for circles all take "circumference 3, diameter 1" as the rates.
       Used to find the circumference, it makes the circumference too small and the diameter too large.
@@ -600,6 +603,8 @@ commentary: |
 
 historical: |
   "Circumference 3, diameter 1" was standard in China, as in Babylon and in the Hebrew Bible (1 Kings 7:23).
-  Liu Hui's 3.14 was the first value derived by proof in China. Zu Chongzhi's 355/113, correct to seven
-  places, was not equalled in Europe until the sixteenth century. Li Chunfeng's team chose to print Zu's
-  simpler 22/7 in their notes.
+  Better values had been used before Liu Hui, without a derivation that survives: the dimensions of Wang
+  Mang's bronze measure of 9 CE imply about 3.155 ([[JZ.5.14]]), and Zhang Heng took $\sqrt{10}$
+  ([[JZ.4.6]]). Liu's 3.14 was the first value derived by proof in China. Zu Chongzhi (5th century) placed π
+  between 3.1415926 and 3.1415927. His fraction 355/113, correct to six decimal places, was not equalled in
+  Europe until the sixteenth century. Li Chunfeng's team chose to print Zu's simpler 22/7 in their notes.

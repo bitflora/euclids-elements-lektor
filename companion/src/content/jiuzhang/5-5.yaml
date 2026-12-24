@@ -135,3 +135,10 @@ steps:
       $V = \dfrac{25\,(C_1C_2 + C_1^2 + C_2^2)\, h}{942}$, $\;942 = 3 \cdot 314$.
   - li: |
       We respectfully note: by the precise rate, multiply by 7 and divide by 264.
+
+commentary: |
+  The frustum rule is much older in Egypt. Problem 14 of the Moscow papyrus (about 1850 BCE) finds the
+  volume of a frustum with sides 4 and 2 and height 6: square the 4, multiply 4 by 2, square the 2, add, and
+  multiply by a third of 6, giving 56. That is $\tfrac13(a^2 + ab + b^2)\,h$, the same rule. The papyrus
+  gives no reason for it. Heron of Alexandria (1st century) proves it by cutting up the solid, and so,
+  independently as far as we know, does Liu Hui here with his blocks.

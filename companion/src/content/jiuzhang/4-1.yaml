@@ -107,3 +107,9 @@ steps:
     modern: |
       $\dfrac{240 \cdot 60}{137} = 105\tfrac{15}{137}$.
     cites: [VII.36]
+
+commentary: |
+  The widths are the sums $1 + \tfrac12 + \cdots + \tfrac1n$, now called harmonic numbers. They grow without
+  limit, but very slowly. The twelfth, the last in this chapter, is just over 3.1; to pass 10 would take
+  more than 12,000 terms. The problems are not practical: nobody measures a field as $1 + \tfrac12 +
+  \tfrac13 + \tfrac14$ *bu* wide. They are graded exercises in handling many denominators at once.

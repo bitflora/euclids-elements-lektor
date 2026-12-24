@@ -73,13 +73,15 @@ steps:
       hope of breaking down the many-fathomed wall and laying open the inner rooms. May learned
       gentlemen sometimes turn their thoughts to it.
     hint: |
-      Zhao says that he drew diagrams (依經為圖). Some survive, redrawn, in the 1213 printing: the
-      hypotenuse diagram (ZB 1.4) and the chart of the seven orbits (ZB 3.1–3.4). The figures in this
-      edition are redrawn from those.
+      Zhao says that he drew diagrams (依經為圖). The 1213 printing has versions of them, not necessarily
+      faithful: the hypotenuse diagram ([[ZB.1.3]]), the sun-height diagram ([[ZB.2.6]]) and the chart of
+      the seven orbits ([[ZB.3.1]]). The figures in this edition are drawn afresh from the text.
 
 historical: |
   Nothing is known of Zhao Shuang beyond this preface and his commentary. His mention of the *Ling xian*
-  (about 120 CE) dates him after Zhang Heng; a Song editor, Bao Hanzhi, placed him "between the Wei and
-  the Jin", i.e. in the 3rd century. His commentary was itself annotated by Zhen Luan (甄鸞, 6th century)
-  and by a team under Li Chunfeng (李淳風, 7th century), when the Zhou bi became the first of the *Ten
-  Mathematical Classics* (算經十書) set for the state examinations.
+  (about 120 CE) dates him after Zhang Heng. He also cites the *Qianxiang* calendar of Liu Hong (乾象曆, 206
+  CE; [[ZB.6.3]], [[ZB.6.5]]), which was official only in the southern state of Wu (223–280). A Song editor,
+  Bao Huanzhi 鮑澣之, guessed from the *Ling xian* that he lived "between the Wei and the Jin", i.e. in the 3rd
+  century. His commentary was itself annotated by Zhen Luan (甄鸞, 6th century) and by a team under Li
+  Chunfeng (李淳風, 7th century), when the Zhou bi became the first of the *Ten Mathematical Classics* (算經十書)
+  set for the state examinations.

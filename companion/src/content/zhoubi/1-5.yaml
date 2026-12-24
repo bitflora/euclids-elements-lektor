@@ -1,11 +1,11 @@
 id: ZB.1.5
 title: Round heaven, square earth — the circle from the square
 paraphrase: |
-  Heaven is round and earth is square. Zhao Shuang warns that this is symbolic, not the real shape
-  of the world, and he gives the Zhou bi's actual cosmology: heaven and earth are parallel, each
-  bulging up in the middle. He then shows how the "circle comes from the square" by four rules for
-  the area of a circle, all with $\pi = 3$. A circle inscribed in a square covers three quarters of
-  it.
+  Heaven is round and earth is square. Zhao Shuang warns that this is symbolic, not the real shape of the
+  world, and he gives the Zhou bi's actual cosmology: heaven and earth are parallel, each bulging up in the
+  middle. He then shows how the "circle comes from the square" by four rules for the area of a circle. The
+  first two are exact; the last two take $\pi = 3$, so that a circle inscribed in a square covers three
+  quarters of it.
 
 parallels:
   - id: XII.2
@@ -81,8 +81,9 @@ steps:
       diameter by itself, take three times this, and divide by four; or multiply the circumference by
       itself and divide by twelve. So the circle comes from the square.
     hint: |
-      Four rules for the area of a circle. The first is exact; the other three take the circumference
-      to be three times the diameter.
+      Four rules for the area of a circle. The first two are exact, and are the same rule. The last two use
+      only the diameter or only the circumference, and take the circumference to be three times the
+      diameter.
     adds: [hex]
     highlight: [circ, diam, hex]
     explain:
@@ -91,11 +92,12 @@ steps:
         $A = \tfrac12 C \cdot \tfrac12 d = \pi r^2$. It is the rule of the *Nine Chapters*. With $C = 3d$
         it becomes $\tfrac34 d^2$ or $\tfrac1{12} C^2$.
       implicit: |
-        Three diameters is the perimeter of the inscribed regular hexagon, not of the circle. The error,
-        about 4.5%, is the same in every rule except the first. Liu Hui (263 CE) used this hexagon as the
+        Three diameters is the perimeter of the inscribed regular hexagon, not of the circle. The first two
+        rules do not depend on it. The third, from the diameter, gives an area about 4.5% too small; the
+        fourth, from the circumference, one about 4.7% too large. Liu Hui (263 CE) used this hexagon as the
         starting point for his much better approximation of $\pi$.
     modern: |
-      $$A = \frac C2 \cdot \frac d2 = \frac{Cd}{4} = \frac{3d^2}{4} = \frac{C^2}{12}\quad (C = 3d).$$
+      $$A = \frac C2 \cdot \frac d2 = \frac{Cd}{4} \;\text{ (exact)}, \qquad A \approx \frac{3d^2}{4}, \quad A \approx \frac{C^2}{12} \;\text{ (taking } C = 3d).$$
     cites: [XII.2]
   - classic: |
       The hat represents heaven.

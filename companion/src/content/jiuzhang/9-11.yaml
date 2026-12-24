@@ -5,8 +5,8 @@ paraphrase: |
   The distance (3) is the *gou*; the standing part is the *gu*; the broken part, the hypotenuse. Their sum is
   the height, 10. So $c - b = 9/10$ and $b = \tfrac12(10 - 0.9) = 4\tfrac{11}{20}$.
 
-  The problem, like the reed, travelled widely: it is in Brahmagupta (7th century) and in European arithmetics
-  from the 15th century on.
+  The problem, like the reed, is found far afield: in India in Bhāskara I (7th century) and Mahāvīra (9th
+  century), and in Italy in Filippo Calandri's printed arithmetic of 1491, where it is a broken tree.
 
 parallels:
   - id: II.6

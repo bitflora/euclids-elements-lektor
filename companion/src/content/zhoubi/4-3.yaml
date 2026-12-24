@@ -37,6 +37,12 @@ steps:
       then at midnight at the summer solstice [observe] the extreme of the north pole [star]'s southern
       excursion;
     highlight: [S]
+    explain:
+      implicit: |
+        The three winter observations are possible because the winter night is long: at 6 p.m. and at 6 a.m.
+        it is already, or still, dark. The fourth, opposite the midnight one, would fall at winter noon,
+        when no star can be seen. So the classic waits half a year, until the star reaches the same place at
+        midnight.
   - zhao: |
       The furthest it goes south of the pivot.
   - classic: |
@@ -79,3 +85,13 @@ steps:
       note.
   - zhao: |
       The pole is in the middle of the *xuanji*, at the true centre of heaven; so it is called *xuanji*.
+
+commentary: |
+  The four times fit only one kind of star. To be lowest at midnight at the winter solstice, a star must
+  have a right ascension near 18 hours. The "great star" is usually taken to be Kochab (β Ursae Minoris),
+  the brightest star near the pole at the time. Because of precession its right ascension was close to 18
+  hours about 1100 BCE, but only about 16 hours by 100 BCE. So either the scheme is old, or its times are
+  idealised; the text alone does not decide.
+
+  The size of the circle fits less well. The two sightings of [[ZB.4.4]] put the star about 3° from the
+  pole. Kochab was never closer than about 6½° in those centuries.

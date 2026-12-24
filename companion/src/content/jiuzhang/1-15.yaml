@@ -4,13 +4,12 @@ paraphrase: |
   A *wan tian* 宛田 is a domed field, like an upturned bowl. The classic gives its area as the
   circumference of its base times its "diameter" (measured over the dome) divided by 4.
 
-  Liu Hui says plainly that "this rule does not check out". To show why, he works out the lateral
-  surface of a cone, by way of a square pyramid around it. The pyramid's four faces are triangles
-  whose total area is half the base perimeter times the slant height. The cone's surface stands to the
-  pyramid's as the circle stands to the square, so it too is half the base circumference times the
-  slant height. The classic's rule treats the dome as such a cone, so it gives too little, since a dome
-  bulges beyond the cone on the same rim and apex. The correct rule is too hard, so the classic gives an
-  estimate.
+  Liu Hui says plainly that "this rule does not check out". To show why, he works out the lateral surface of
+  a cone, by way of a square pyramid around it. The pyramid's four faces are triangles whose total area is
+  half the base perimeter times the slant height. The cone's surface stands to the pyramid's as the circle
+  stands to the square, so it too is half the base circumference times the slant height. The classic's rule
+  treats the dome as such a cone, so it gives too little: the dome has more surface than a cone with the
+  same rim and the same length over the top. The correct rule is too hard, so the classic gives an estimate.
 
 parallels:
   - id: XII.2
@@ -77,8 +76,10 @@ steps:
     zh: 今宛田上徑圓穹而與圓錐同術則冪失之於少矣然其術難用故略舉大較施之大廣田也
     hint: |
       A dome over the same rim, with the same length over the top, has more surface than the cone. A
-      spherical cap of base radius $a$ and height $h$ has area $\pi(a^2 + h^2)$, a result of
-      Archimedes, which needs more than circles and squares.
+      spherical cap of base radius $a$ and height $h$ has area $\pi(a^2 + h^2)$, a result of Archimedes,
+      which needs more than circles and squares. If the arc over the top subtends an angle $2\theta$ at the
+      sphere's centre, the cap is $\dfrac{2\tan(\theta/2)}{\theta}$ times the cone. That is always more than
+      1; for a hemisphere it is $\tfrac{4}{\pi} \approx 1.27$.
   - liu: |
       Finding the area of the round cone is like finding the area of a circular field. Here two wholes
       are multiplied, so 4 is the divisor, again as for the circular field. The explanation of the rule

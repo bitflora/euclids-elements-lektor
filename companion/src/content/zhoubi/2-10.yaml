@@ -113,3 +113,14 @@ steps:
   - zhao: |
       Double the sun's illumination and subtract it from the winter-solstice path diameter: the remainder
       is the gap. Halve it: [the amount] each falls short of beneath the pole.
+
+commentary: |
+  The model can be tested by working out how long the sun stays within 167,000 *li* of Zhou as it goes round
+  each circle. The day comes out at about 13.0 hours at the summer solstice, 8.9 at the equinoxes and 4.9 at
+  the winter solstice. But day and night are equal at the equinoxes. The directions are off as well: at the
+  equinox the model's sun rises about 11° north of east, not due east.
+
+  So the single radius of 167,000 *li* cannot be right for all seasons. The objection is an old one. Yang
+  Xiong 揚雄 (53 BCE – 18 CE) put it among his eight arguments against the *gaitian*: at the equinoxes, he
+  said, the night ought to be twice as long as the day. The rival *huntian* theory, with the sun going under
+  the earth on a sphere, has no such difficulty.

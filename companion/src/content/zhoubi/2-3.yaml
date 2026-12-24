@@ -62,8 +62,10 @@ steps:
       Zhao is reconciling the classic with the *Rites of Zhou* (周禮), which ties the founding of the
       capital to a measured shadow.
     dispute: |
-      The received *Rites of Zhou* gives 1 *chi* 5 *cun*, not 1 *chi* 6 *cun*. Zhao's quotation may be
-      from a different text, or garbled.
+      The received *Rites of Zhou* gives 1 *chi* 5 *cun*, not 1 *chi* 6 *cun*. The 六 (6) here is probably a
+      slip for 五 (5). In the next step but one the classic gives 1 *chi* 5 *cun* for the place 1,000 *li*
+      south of Zhou, and 1 *chi* 6 *cun* is Zhou's own shadow, so a quotation that agreed with the classic
+      would leave Zhao nothing to reconcile.
   - classic: |
       The gnomon is the *gu*; the true shadow is the *gou*.
     hint: The gnomon and its shadow are the two legs of a right triangle; the sun's ray is its hypotenuse.

@@ -124,5 +124,5 @@ steps:
 historical: |
   The theorem appears in the Zhou bi ([[ZB.1.3]]) as the 3-4-5 case and in Zhao Shuang's commentary in
   general. Here it is a rule, applied to 24 problems. Liu Hui and Zhao Shuang, both of the third century,
-  prove it by dissection; Euclid's proof, six centuries earlier, is by congruence and parallelograms. In
-  China it is still called the *gou-gu* theorem (勾股定理).
+  prove it by dissection; Euclid's proof, more than five centuries earlier, is by congruence and
+  parallelograms. In China it is still called the *gou-gu* theorem (勾股定理).

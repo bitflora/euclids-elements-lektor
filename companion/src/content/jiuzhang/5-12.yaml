@@ -156,3 +156,10 @@ steps:
       this note are uncertain.
   - classic: |
       Divide the total volume by what each delivers: that is the number of workers.
+
+commentary: |
+  Heron of Alexandria (*Metrica* II.8) treats the same solid under the name *bomiskos*, "little altar". His
+  rule is the mean rectangle times the height, plus a small correction: $$V = \left[\tfrac{a+a'}{2} \cdot
+  \tfrac{b+b'}{2} + \tfrac13 \cdot \tfrac{a-a'}{2} \cdot \tfrac{b-b'}{2}\right] h.$$ It is equal to the
+  classic's rule. With square ends both reduce to the frustum rule of [[JZ.5.5]]; with a top of no width,
+  the classic's gives the wedge of [[JZ.5.11]].

@@ -102,7 +102,13 @@ steps:
     zh: 晉武庫中有漢時王莽所作銅斛其篆書字題斛旁云律嘉量斛方一尺而圓其外庣旁九釐五毫冪一百六十二寸深一尺積一千六百二十寸容十斗及斛底云律嘉量斗方尺而圜其外庣旁九釐五毫冪一尺六寸二分深一寸積一百六十二寸容一斗
     hint: |
       The measure combines several in one bronze: the large cylinder is the *hu*, its base turned up is the
-      *dou*, and the small cups on the side and ears are the *sheng*, *ge* and *yue*.
+      *dou*, and the small cups on the side and ears are the *sheng*, *ge* and *yue*. An example survives,
+      in the National Palace Museum in Taipei. The inscription implies a value of π. The circle has radius
+      $\sqrt{50} + 0.095 = 7.166$ *cun* and area 162, so $\pi \approx 3.155$.
+    dispute: |
+      Liu Hui wrote his commentary in 263, under the Wei; the Jin dynasty began at the end of 265. So either
+      he was still adding to it under the Jin, or this note is by a later hand. The next note raises the
+      same doubt.
   - liu: |
       The *ge* and *yue* all have inscriptions. The *sheng* is on the side of the *hu*, and the *ge* and *yue*
       on its ears. After them is an inscription of praise, the same as in the present Treatise on Pitch-pipes

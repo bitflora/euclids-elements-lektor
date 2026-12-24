@@ -78,7 +78,13 @@ steps:
   - zhao: |
       When the south has day, the north has night.
   - classic: |
-      in step with the four seasons.
+      as [the sun] comes to the four times [of day] in turn.
+    hint: |
+      Each quarter has its noon, sunset, midnight and sunrise as the sun comes round to it.
+    dispute: |
+      加四時相及. The "four times" (四時) are usually the four seasons, and the phrase could be read "in step with
+      the four seasons". Zhao's note, however, explains it by noon and midnight, and 加 is the usual word for
+      the sun standing at a given hour. So it is taken here as the four cardinal times of day.
   - zhao: |
       [When it is] noon in the south, it is midnight in the north.
     dispute: |

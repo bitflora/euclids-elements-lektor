@@ -56,8 +56,9 @@ steps:
       Now there is a field 15 *bu* wide and 16 *bu* long. Question: how much field does it make?
       Answer: 1 *mu*.
     hint: |
-      *Bu* 步, a "pace", was about 1.4 m in the Han. The width (*guang* 廣) is the shorter side, the
-      length (*zong* 從) the longer. The answer is given in *mu*: 240 square *bu*.
+      *Bu* 步, a "pace", was about 1.4 m in the Han. The width (*guang* 廣) is the east–west side, the length
+      (*zong* 從) the north–south one. The length is usually the longer, but not always: in [[JZ.1.9]] one
+      field is wider than it is long. The answer is given in *mu*: 240 square *bu*.
     highlight: [AB, AD]
   - classic: |
       Again there is a field 12 *bu* wide and 14 *bu* long. Question: how much field does it make?

@@ -108,9 +108,7 @@ steps:
       general reading that Liu is stating the claim to be proved.
   - liu: |
       Let there be a *bienao* 2 *chi* in width, length and height; use two each of *qiandu* and *bienao*
-      blocks, all red. Again let there be a *yangma* 2 *chi* in width, length and height; use one cube block
-      and two each of *qiandu* and *yangma* blocks, all black. The red and black blocks join to make a *qiandu*
-      2 *chi* in width, length and height.
+      blocks, all red. Again let there be a *yangma* 2 *chi* in width, length and height;
     zh: 其使鼈臑廣袤各高二尺用壍堵鼈臑之棊各二皆用赤棊又使陽馬之廣袤高各二尺
     hint: |
       Each large piece is built from half-size blocks. The large *bienao* is two small *qiandu* and two small
@@ -122,9 +120,11 @@ steps:
         *yangma* gives a cube, two *qiandu* and two *yangma*. Halving the *bienao* gives two *qiandu* and two
         *bienao*.
   - liu: |
-      Then bisect its width, and bisect its height. The red and black *qiandu* each exactly fit into a box 2
-      *chi* high and 2 *chi* square; for every two parts of *bienao* there is one *yangma*. The two remaining
-      ends each gather their own bodies, and together form a box.
+      use one cube block and two each of *qiandu* and *yangma* blocks, all black. The red and black blocks
+      join to make a *qiandu* 2 *chi* in width, length and height. Then bisect its width, and bisect its
+      height. The red and black *qiandu* each exactly fit into a box 2 *chi* high and 2 *chi* square; for
+      every two parts of *bienao* there is one *yangma*. The two remaining ends each gather their own
+      bodies, and together form a box.
     zh: 用立方之棊一壍堵陽馬之棊各二皆用黑棊棊之赤黑接爲壍堵廣袤高各二尺於是中效其廣又中分其高令赤黑壍堵各自適當一方高二尺方二尺每二分鼈臑則一陽馬也其餘兩端各積本體合成一方焉
     explain:
       fact: |
@@ -185,6 +185,8 @@ commentary: |
   original pair. Writing $D = Y - 2B$, each copy has difference $\tfrac18 D$, so $D = \tfrac14 D$ and $D = 0$.
   (Liu reaches it by repeated halving and a limit.)
 
-  Max Dehn showed in 1900 (Hilbert's third problem) that the tetrahedron cannot be cut into finitely many
-  pieces and reassembled into a cube. Some infinite process, Euclid's or Liu's, is unavoidable for the
-  volume of a pyramid.
+  Could a cleverer dissection have avoided the limit? In 1900 Max Dehn answered Hilbert's third problem: the
+  regular tetrahedron cannot be cut into finitely many pieces and reassembled into a cube. So for pyramids
+  in general some infinite process, Euclid's or Liu's, is unavoidable. A few special tetrahedra can be
+  reassembled, and the *bienao* of a cube is one of them. That is why Liu's blocks settle the case of the
+  cube at sight, and why "it is hard to deal with" when the box is oblong.

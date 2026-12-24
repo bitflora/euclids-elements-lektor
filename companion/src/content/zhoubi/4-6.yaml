@@ -68,8 +68,8 @@ steps:
         the diameter must be $365\tfrac14 \div 3 = 121\tfrac{3}{4}$ *chi*.
       implicit: |
         With the true $\pi$ the circumference would be about 382.5 *chi*, so each "degree" on the rim would
-        really be about 1.05 *chi*. Since every degree is equally long, the error does not affect the
-        measurements.
+        really be about 1.05 *chi*. This does no harm if the whole rim is divided into $365\tfrac14$ equal
+        parts. If one stepped off true *chi* along it, there would be about 17 *chi* left over at the end.
   - zhao: |
       Diameter 121 *chi* 7 *cun* 5 *fen*, circumference 365 *chi* 2 *cun* 5 *fen*, i.e. the quarter. Some
       say 120 *chi*, giving the round number.

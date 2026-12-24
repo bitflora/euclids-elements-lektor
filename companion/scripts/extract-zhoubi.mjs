@@ -203,8 +203,9 @@ function locate(L, F, expect, continuation = false) {
 }
 
 // SBCK lines that are classic text although automatic classification says otherwise:
-// a heavily variant reading, and a sentence Gutenberg lacks altogether.
-const FORCE_CLASSIC = new Set(["旣方之外半其一矩", "即以三百六十五度四分度之一而各置二十", "八宿"]);
+// a heavily variant reading, and sentences Gutenberg lacks altogether (two of them).
+const FORCE_CLASSIC = new Set(["旣方之外半其一矩", "即以三百六十五度四分度之一而各置二十", "八宿",
+  "萬物周事而圓方用焉大匠造制而䂓矩設焉", "或毁方而爲圓或破圓而爲方方中爲圓者謂", "之圓方圓中爲方者謂之方圓也"]);
 // …and SBCK lines that are commentary although they match Gutenberg, "page:text": Gutenberg prints
 // the end of Zhao's gloss 此除極至周十萬三千里 as if it were a line of the classic (南十萬三千里).
 const FORCE_COMMENTARY = new Set(["100:周十萬三千里", "5:南方日中北方夜半"]);
