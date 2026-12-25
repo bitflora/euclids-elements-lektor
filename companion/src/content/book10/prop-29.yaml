@@ -20,7 +20,7 @@ diagram:
     - "C;point;lineSlider;C0,C3,40,0"
     - "D;point;lineSlider;C0,C3,200,0"
     - "CD;line;connect;C,D;0;0;blue"
-    - "E;point;lineSlider;C0,C3,130,0"
+    - "E;point;lineSlider;C0,C3,110,0"
     - "M;point;midpoint;A,B;0;0"
     - "ABF;circle;radius;M,A;0;0;0;0"
     - "G;point;meanProportional;D,C,C,E,C,D;0;0"

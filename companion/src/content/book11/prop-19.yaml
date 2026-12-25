@@ -98,6 +98,5 @@ reconstruction:
         The normal at *D* lies in both planes, so it is their intersection. $\blacksquare$
 
 commentary: |
-  The proof is weak as written: the lines *DE*, *DF* constructed under "suppose not" might simply
-  coincide with *DB*; the argument should start from the perpendicular at *D* ([[XI.12]]) and show it lies in
-  both planes.
+  The proof leaves one thing unsaid: *DE* and *DF* are different lines. The only line in both planes is *DB*,
+  and *DB* is supposed not to be perpendicular, while *DE* and *DF* both are.

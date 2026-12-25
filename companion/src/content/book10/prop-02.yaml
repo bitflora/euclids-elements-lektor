@@ -14,7 +14,7 @@ diagram:
     - "A3;point;free;1000,30;0;0"
     - "C0;point;free;-1000,70;0;0"
     - "C3;point;free;1000,70;0;0"
-    - "A;point;lineSlider;A0,A3,160,0"
+    - "A;point;lineSlider;A0,A3,163,0"
     - "B;point;lineSlider;A0,A3,260,0"
     - "AB;line;connect;A,B"
     - "C;point;lineSlider;C0,C3,30,0"
@@ -139,5 +139,6 @@ commentary: |
   so the process never ends.
 
 historical: |
-  Many historians (Zeuthen, Fowler, Knorr) think incommensurability was first discovered through this
-  process (*anthyphairesis*), perhaps on the pentagon, rather than through the arithmetic of $\sqrt2$.
+  Kurt von Fritz (1945) argued that incommensurability was first discovered through this process
+  (*anthyphairesis*), on the side and diagonal of the pentagon. Heath, and later Wilbur Knorr, put the discovery
+  in the study of the side and diagonal of the square.

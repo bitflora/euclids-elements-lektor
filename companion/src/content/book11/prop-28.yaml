@@ -67,5 +67,5 @@ reconstruction:
 
 commentary: |
   The two halves are mirror images, and in general no motion brings one onto the other (in a rectangular box one
-  does); [[XI.Def.10]] treats them as "equal and similar",
-  which is exactly the weakness of that definition that Simson pointed out.
+  does); [[XI.Def.10]] treats them as "equal and similar". Heath says that Simson did not notice this
+  difficulty; Legendre met it by proving that the two halves have equal volumes.

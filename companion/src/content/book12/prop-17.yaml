@@ -116,6 +116,7 @@ steps:
     highlight: [BK, KL, LM, ME]
     hint: |
       In the great circle, inscribe a polygon (sides {BK}, {KL}, …) missing the small circle ([[XII.16]]); draw {AO} perpendicular to the circle's plane.
+    cites: [XII.16]
 
   - part: construction
     text: "Let them make such, and in them let BOD, KON be the semicircles on BD, KN."

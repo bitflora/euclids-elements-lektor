@@ -55,7 +55,8 @@ steps:
     text: "If there be two prisms of equal height, and one have a parallelogram as base and the other a triangle, and if the parallelogram be double of the triangle, the prisms will be equal."
     highlight: [A, B]
     hint: |
-      Volume = base × height for triangular prisms.
+      A triangular prism lying on a parallelogram is half of base × height; one standing on a triangle is the
+      whole of it.
 
   - part: setting-out
     text: "Let ABCDEF, GHKLMN be two prisms of equal height, let one have the parallelogram AF as base, and the other the triangle GHK, and let the parallelogram AF be double of the triangle GHK; I say that the prism ABCDEF is equal to the prism GHKLMN."

@@ -62,6 +62,7 @@ steps:
     highlight: [AB]
     hint: |
       Copy the solid angle at *C* at {A} ([[XI.26]]) with edges in the same ratios as at *C*.
+    cites: [XI.26]
 
   - part: proof
     text: "Therefore also, ex aequali, as EC is to CF, so is BA to AH."

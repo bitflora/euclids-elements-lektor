@@ -18,7 +18,7 @@ diagram:
     - "F3;point;free;1000,100;0;0"
     - "A;point;lineSlider;K0,K3,180,0"
     - "B;point;lineSlider;K0,K3,324,0"
-    - "C;point;lineSlider;K0,K3,280,0"
+    - "C;point;lineSlider;K0,K3,224,0"
     - "AB;line;connect;A,B;0;0;blue"
     - "D1;point;lineSlider;E0,E3,200,0;0"
     - "D2;point;lineSlider;E0,E3,290,0;0"
@@ -166,7 +166,7 @@ reconstruction:
   lines:
     - steps: [1, 2, 3, 4, 5, 6, 7, 8, 9]
       text: |
-        $FG = \rho\sqrt{d/m}$ (irrational in length), $GH = FG\sqrt{1 - k^2}$.
+        $FG = \rho\sqrt{AB/D}$ (irrational in length), $GH = FG\sqrt{1 - k^2}$ with $k^2 = BC/AB$.
     - steps: [10, 11, 12, 13, 14, 15, 16, 17, 18]
       text: |
         $\sqrt{FG^2 - GH^2} = k\,FG$; neither term is a rational multiple of $\rho$. $\blacksquare$

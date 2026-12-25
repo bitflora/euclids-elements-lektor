@@ -131,7 +131,7 @@ steps:
     text: "But, as AG is to GK, so is the solid AB to the solid EO, as GK is to KL, so is the solid OE to the solid QL, and, as QE is to KM, so is the solid QL to the solid KP; therefore also, as the solid AB is to EO, so is EO to QL, and QL to KP."
     highlight: [C, F]
     hint: |
-      … and so are the solids *AB*, *EO*, *QL*, *KP* ([[XI.25]]).
+      … and so are the solids *AB*, *EO*, *QL*, *KP* ([[XI.32]]).
 
   - part: proof
     text: "But, if four magnitudes be continuously proportional, the first has to the fourth the ratio triplicate of that which it has to the second; therefore the solid AB has to KP the ratio triplicate of that which AB has to EO."

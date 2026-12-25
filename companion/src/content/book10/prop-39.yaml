@@ -58,7 +58,8 @@ steps:
   - part: proof
     text: "And let it be called major."
     hint: |
-      The name: "major" (μείζων), because its square is a rational area *plus* a medial one.
+      The name: "major" (μείζων). A note in the manuscripts explains it: the sum of the squares, which is
+      rational, is greater than twice the rectangle, which is medial, and the name goes by the rational part.
 
   - part: conclusion
     text: "Q. E. D."

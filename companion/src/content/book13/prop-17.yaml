@@ -161,7 +161,7 @@ steps:
     text: "And HP is parallel to TW, for each of them is at right angles to the plane BD; and TH is parallel to PX, for each of them is at right angles to the plane BF. [id.]"
     highlight: [XW]
     hint: |
-      *HP* ∥ *TW* ([[XI.6]]) and *TH* ∥ *PX* ([[XI.9]]).
+      *HP* ∥ *TW* and *TH* ∥ *PX*, each pair at right angles to one plane ([[XI.6]]).
 
   - part: proof
     text: "But if two triangles, as XPH, HTW, which have two sides proportional to two sides be placed together at one angle so that their corresponding sides are also parallel, the remaining straight lines will be in a straight line; therefore XH is in a straight line with HW."

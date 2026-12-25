@@ -42,7 +42,7 @@ diagram:
     - "GHcirc;circle;radius;G,H;0;0;0;0"
     - "bich;line;bichord;FGcirc,GHcirc;0;0;0"
     - "K2';point;first;bich;0;0"
-    - "K2;point;cutoff;K1,K3,G,K2';0"
+    - "K2;point;cutoff;K1,K3,F,K2';0"
     - "K;line;connect;K1,K2;black"
     - "FH;line;connect;F,H;0;0;0"
   aliases: { CB: BC, GF: FG, HF: FH }

@@ -34,7 +34,7 @@ diagram:
     - "bich;line;bichord;EFcirc,FGcirc;0;0;0"
     - "H';point;first;bich;0;0"
     - "H1;point;lineSlider;D0,D3,0,150;0"
-    - "H2;point;cutoff;H1,D3,G,H';0"
+    - "H2;point;cutoff;H1,D3,E,H';0"
     - "H;line;connect;H1,H2;black"
     - "EF;line;connect;E,F;0;0;0"
     - "FG;line;connect;F,G;0;0;0"
@@ -133,5 +133,5 @@ reconstruction:
   lines:
     - steps: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
       text: |
-        $EF = \rho$, $FG = \rho\sqrt{c/(b)}$ with $(b - c)/b$ not a square: the excess $\rho\sqrt{(b-c)/b}$ is
-        incommensurable with $\rho$. $\blacksquare$
+        $EF = \rho$, $FG = \rho\sqrt{AC/AB}$, where neither $AC/AB$ nor $BC/AB$ is the square of a rational
+        number: the excess $\rho\sqrt{BC/AB}$ is incommensurable with $\rho$. $\blacksquare$

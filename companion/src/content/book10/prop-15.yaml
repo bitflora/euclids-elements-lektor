@@ -15,9 +15,9 @@ diagram:
     - "D0;point;free;-1000,65;0;0"
     - "D3;point;free;1000,65;0;0"
     - "A;point;lineSlider;A0,A3,30,0"
-    - "C;point;lineSlider;A0,A3,200,0"
+    - "C;point;lineSlider;A0,A3,210,0"
     - "AC;line;connect;A,C"
-    - "B;point;lineSlider;A0,A3,140,0"
+    - "B;point;lineSlider;A0,A3,150,0"
     - "D1;point;lineSlider;D0,D3,30,0;0"
     - "D2;point;lineSlider;D0,D3,60,0;0"
     - "D;line;connect;D1,D2;black"
@@ -109,7 +109,7 @@ steps:
 
 reconstruction:
   lines:
-    - steps: [3, 4, 5, 6]
+    - steps: [3, 4, 5, 6, 8, 9, 10, 11]
       text: |
         A common measure of $a, b$ measures $a + b$; one of $a + b, a$ measures $b$. $\blacksquare$
 

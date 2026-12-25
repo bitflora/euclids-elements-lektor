@@ -186,13 +186,13 @@ reconstruction:
   preamble: |
     $x = DC$, $b = BC$.
   lines:
-    - steps: [3, 4, 5, 6, 7, 8, 9]
+    - steps: [4, 5, 6, 7, 8, 9, 10]
       text: |
         $x(b - x) = a^2/4 \Rightarrow (b - 2x)^2 = b^2 - a^2$, and $DF = b - 2x$.
-    - steps: [10, 11, 12, 13]
+    - steps: [11, 12, 13, 14]
       text: |
         $x/(b - x) \in \mathbb{Q} \iff x/b \in \mathbb{Q} \iff (b - 2x)/b \in \mathbb{Q}$.
-    - steps: [14, 15, 16, 17, 18, 19]
+    - steps: [15, 16, 17, 18, 19, 20]
       text: |
         The same chain read backwards. $\blacksquare$
 
