@@ -186,10 +186,10 @@ steps:
 
 reconstruction:
   lines:
-    - steps: [1, 2, 3, 4, 5]
+    - steps: [1, 2, 3, 4, 5, 6]
       text: |
         Build {GEF} on {EF} with the angles of {ABC}; by [[VI.4]] its sides are proportional to those of {ABC}.
-    - steps: [6, 7, 8, 9, 10]
+    - steps: [7, 8, 9, 10]
       text: |
         So $GE : EF = AB : BC = DE : EF$, whence $GE = DE$; likewise $GF = DF$.
     - steps: [11, 12, 13, 14, 15, 16]

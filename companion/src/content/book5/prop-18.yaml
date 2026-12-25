@@ -71,9 +71,9 @@ steps:
     gap: |
       **The existence of a fourth proportional** is assumed. For straight lines it can be constructed
       ([[VI.12]], later); for magnitudes in general it is an unstated postulate. Joyce points out that some
-      fourth proportionals cannot be constructed at all with ruler and compass — doubling the cube asks for
-      one — so "exists" here cannot mean "can be constructed". Book XII uses the same assumption (e.g. in
-      [[XII.2]]).
+      fourth proportionals cannot be constructed at all with ruler and compass — trisecting an angle asks for
+      one (as three equal lines are to one of them, so is the angle to its third) — so "exists" here cannot
+      mean "can be constructed". Book XII uses the same assumption (e.g. in [[XII.2]]).
 
   - part: setting-out
     text: "First, let it be in that ratio to a less magnitude DG."

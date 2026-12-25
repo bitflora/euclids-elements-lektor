@@ -119,7 +119,8 @@ steps:
         [[V.Def.4]] read as an axiom: magnitudes that have a ratio can each, multiplied, exceed the other.
       implicit: |
         This is where the theory needs the Archimedean property. If {AE} were infinitely small compared with
-        {D}, no multiple of {AB} and {C} could be told apart by multiples of {D}, and the theorem would fail.
+        {D}, there might be no multiple of {D} that tells a multiple of {AB} from the same multiple of {C},
+        and then the theorem would fail.
     gap: |
       [[V.Def.4]] is phrased as a definition, but here it is used as an axiom — that the excess {AE} *does*
       have a ratio to {D}.

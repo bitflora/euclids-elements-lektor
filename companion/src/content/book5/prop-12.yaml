@@ -121,7 +121,7 @@ steps:
     text: "Now G and G, H, K are equimultiples of A and A, C, E, since, if any number of magnitudes whatever are respectively equimultiples of any magnitudes equal in multitude, whatever multiple one of the magnitudes is of one, that multiple also will all be of all."
     highlight: [G, H, K, A, C, E]
     hint: |
-      {G} + {H} + {K} = $m$({A} + {C} + {E}), by [[V.1]], which Heath quotes in full.
+      {G} + {H} + {K} = $m$({A} + {C} + {E}), by [[V.1]], which Euclid quotes in full.
 
   - part: proof
     text: "For the same reason L and L, M, N are also equimultiples of B and B, D, F;"
@@ -147,15 +147,15 @@ steps:
 
 reconstruction:
   lines:
-    - steps: [1, 2, 3, 4, 5]
+    - steps: [1, 2, 3, 4, 5, 6, 7]
       text: |
         Fix $m, n$. If $mA > nB$ then $mC > nD$ and $mE > nF$; adding, $m(A + C + E) > n(B + D + F)$
         ([[V.1]]). Likewise for $=$ and $<$.
-    - steps: [6, 7, 8]
+    - steps: [8]
       text: |
         So $A : B = (A + C + E) : (B + D + F)$ by [[V.Def.5]]. $\blacksquare$
 
 commentary: |
   The "adding fractions the wrong way" rule that is right for *equal* fractions: if
-  $\frac{a}{b} = \frac{c}{d}$ then both equal $\frac{a + c}{b + d}$. It is used in [[V.15]] and,
-  repeatedly, in Book VI ([[VI.20]]) and in Book XII.
+  $\frac{a}{b} = \frac{c}{d}$ then both equal $\frac{a + c}{b + d}$. It is used in [[V.15]], in
+  [[VI.20]] and several times each in Books X and XII.

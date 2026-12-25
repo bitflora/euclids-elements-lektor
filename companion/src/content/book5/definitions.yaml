@@ -93,8 +93,9 @@ items:
       The coloured staircase in each grid is the cut that separates the fractions $n/m$ below the ratio
       from those above it.
     interpretations: |
-      Richard Dedekind (1872) said that his definition of the real numbers by cuts was inspired by this
-      definition; Heath, in his long note, sets the two side by side. The difference is one of aim: Euclid
+      Richard Dedekind, who defined the real numbers by cuts in 1872, later traced the idea to this definition
+      (in the preface to *Was sind und was sollen die Zahlen?*, 1888). Heath, in his long note, sets the two
+      side by side. The difference is one of aim: Euclid
       compares ratios that are given by magnitudes, while Dedekind's cuts *create* the numbers. Euclid never
       asserts that for every cut there is a ratio of magnitudes realising it (that would be a completeness
       axiom), and [[V.18]] has been criticised because its proof tacitly assumes a fourth proportional exists.

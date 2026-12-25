@@ -132,6 +132,38 @@ it.each(Object.entries(measures))("%s: the figure keeps the measures its proof u
     for (const [got, want] of measure(place(draw(spec, shift)))) expect(Math.abs(got / want - 1), `${id}: ${got} should be ${want}`).toBeLessThan(1e-4);
 });
 
+// Book V's proofs take multiples, and the figures draw them: "N=3B" says that N is three times B.
+const multiples: Record<string, string> = {
+  "V.1": "AB=2E CD=2F",
+  "V.2": "AB=3C BG=2C DE=3F EH=2F",
+  "V.3": "A=3B C=3D EF=2A GH=2C",
+  "V.4": "E=2A F=2C G=3B H=3D K=2E L=2F M=3G N=3H",
+  "V.5": "AE=3CF EB=3CG",
+  "V.6": "AB=4E AG=3E CD=4F CH=3F",
+  "V.7": "D=3A E=3B F=3C",
+  "V.8": "FG=2AE GH=2EB K=2C L=2D M=3D N=4D",
+  "V.11": "G=2A H=2C K=2E L=3B M=3D N=3F",
+  "V.12": "G=2A H=2C K=2E L=3B M=3D N=3F",
+  "V.13": "G=2C H=2E M=2A K=3D L=3F N=3B",
+  "V.15": "AB=3C DE=3F",
+  "V.16": "E=3A F=3B G=2C H=2D",
+  "V.17": "GH=2AE HK=2EB LM=2CF MN=2FD KO=3EB NP=3FD",
+  "V.22": "G=2A H=2D K=3B L=3E M=2C N=2F",
+  "V.23": "G=3A H=3B K=3D L=2C M=2E N=2F",
+};
+
+it.each(Object.entries(multiples))("%s: the multiples are drawn as many times their parts as the proof takes", (id, rows) => {
+  const spec = items.get(id)!.prop!.annotation!.diagram;
+  const shift = shifts();
+  for (let k = 0; k < 5; k++) {
+    const slate = draw(spec, shift);
+    for (const [, whole, times, part] of rows.matchAll(/(\w+)=(\d)(\w+)/g)) {
+      const got = sizes(slate, spec, whole)[0] / sizes(slate, spec, part)[0];
+      expect(Math.abs(got / Number(times) - 1), `${id}: ${whole} is ${got.toFixed(2)} times ${part}, not ${times}`).toBeLessThan(1e-4);
+    }
+  }
+});
+
 it("XII.3: the pyramid is solid, not flat", () => {
   const at = place(draw(items.get("XII.3")!.prop!.annotation!.diagram, () => 0));
   const [a, b, c] = ["A", "B", "C"].map((n) => sub(at(n), at("D")));

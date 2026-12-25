@@ -154,7 +154,7 @@ export function ApplicationGraph({ mode }: { mode: "greatest" | "defect" | "exce
       <p className="wg-status" aria-live="polite">
         {mode === "greatest" ? (
           <>
-            Applied figure <I>A{cut}</I>: {fmt(f(x))}. On the half: {fmt(greatest)}. It falls short by {fmt(greatest - f(x))} ={" "}
+            Applied figure on <I>A{cut}</I>: {fmt(f(x))}. On the half: {fmt(greatest)}. It falls short by {fmt(greatest - f(x))} ={" "}
             <I>k</I>(½ − <I>x</I>)², the small figure the gnomon leaves out{near(x, 0.5) ? " — here nothing: this is the greatest." : "."}
           </>
         ) : excess ? (
