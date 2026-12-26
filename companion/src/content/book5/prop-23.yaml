@@ -66,6 +66,15 @@ diagram:
     {E} and {F} are constructed so that $B : C = D : E$ and $A : B = E : F$. {G}, {H}, {K} are three times {A}, {B}, {D};
     {L}, {M}, {N} twice {C}, {E}, {F}.
 
+explore:
+  - type: ratio-chain
+    order: perturbed
+    title: Two ratios, chained crosswise
+    intro: |
+      Equal ratios are joined and share a colour: here the joins cross, which is what "perturbed" means
+      ([[V.Def.18]]). The table gives the modern reason, multiplying the ratios; Euclid compares multiples instead
+      ([[V.21]]). Drag {A}, {B}, {C}, {D} in the figure, and compare the arrangement of [[V.22]].
+
 steps:
   - part: enunciation
     text: "If there be three magnitudes, and others equal to them in multitude, which taken two and two together are in the same ratio, and the proportion of them be perturbed, they will also be in the same ratio ex aequali."
@@ -199,6 +208,6 @@ reconstruction:
 
 commentary: |
   Joyce finds Euclid's proof clumsy: it uses [[V.15]] and [[V.11]] where [[V.4]] would do, as in
-  [[V.22]], and its use of alternation restricts it to magnitudes all of one kind. He conjectures that the
+  [[V.22]] (it would for the second proportion, though not the first), and its use of alternation restricts it to magnitudes all of one kind. He conjectures that the
   proof is older than the polished one of [[V.22]] and was never revised. Joyce also notes that V.23 is
   not used later in the *Elements*.

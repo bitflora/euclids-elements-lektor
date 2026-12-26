@@ -3,12 +3,17 @@
 import type { Exploration, WidgetName } from "../types";
 import { ApplicationGraph, CompoundRatio, DuplicateRatio, GoldenSection, SimilarFigures } from "./Explorations";
 import { MultiplesGrid } from "./MultiplesGrid";
+import { Alternation, RatioChain } from "./Proportions";
 import { Rich } from "./Rich";
 
 function Widget({ x }: { x: Exploration }) {
   switch (x.type) {
     case "multiples-grid":
       return <MultiplesGrid live={{ exprs: x.values, names: x.names }} />;
+    case "alternation":
+      return <Alternation />;
+    case "ratio-chain":
+      return <RatioChain order={x.order} />;
     case "application":
       return <ApplicationGraph mode={x.mode} />;
     case "duplicate-ratio":

@@ -3,8 +3,8 @@
 // compares mA with nB; the right grid compares mC with nD. Two ratios are the
 // same exactly when the two grids agree in every cell, for every m and n; a
 // cell where they disagree is the witness Def. 7 asks for.
-import { useEffect, useMemo, useState } from "react";
-import { evaluate, figureBus } from "../lib/measure";
+import { useMemo, useState } from "react";
+import { useFigureValues } from "./useFigureValues";
 
 export type GridPreset = { label: string; a: number; b: number; c: number; d: number };
 
@@ -38,7 +38,7 @@ function cmp(x: number, y: number) {
 type Witness = { m: number; n: number; first: boolean }; // first: A : B is the greater
 
 /** The witness pair of Def. 7 with the least m (then least n), or null if the ratios are the same. */
-function findWitness(a: number, b: number, c: number, d: number): Witness | null {
+export function findWitness(a: number, b: number, c: number, d: number): Witness | null {
   if (cmp(a * d, b * c) === 0) return null;
   for (let m = 1; m <= 1_000_000; m++) {
     const lo = Math.max(1, Math.floor(Math.min((m * a) / b, (m * c) / d)));
@@ -62,31 +62,25 @@ const fmt = (x: number) => (Number.isInteger(x) ? String(x) : x.toFixed(3).repla
 /**
  * `live`: instead of sliders, take A, B, C, D from the figure on screen — four
  * expressions in its letters (lib/measure.ts) — and follow it as it is dragged.
+ * `given`: take them from the component around it.
  */
 export function MultiplesGrid({
   mode = "same",
   live,
+  given,
 }: {
   mode?: "same" | "greater";
   live?: { exprs: [string, string, string, string]; names: [string, string, string, string] };
+  given?: { values: [number, number, number, number]; names: [string, string, string, string] };
 }) {
   const presets = GRID_PRESETS[mode];
   const [v, setV] = useState(presets[0]);
-  const N = (live?.names ?? ["A", "B", "C", "D"]) as [string, string, string, string];
-  const liveKey = live?.exprs.join("|");
-  useEffect(() => {
-    if (!live) return;
-    return figureBus.subscribe((f) => {
-      if (!f) return;
-      const [a, b, c, d] = live.exprs.map((e) => evaluate(f, e));
-      if ([a, b, c, d].every((x) => Number.isFinite(x) && x > 0)) setV({ label: "", a, b, c, d });
-    });
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [liveKey]);
+  const N = (given ?? live)?.names ?? (["A", "B", "C", "D"] as const);
+  const followed = useFigureValues(live?.exprs);
   const [win, setWin] = useState({ m0: 0, n0: 0 }); // the grid shows m0+1 … m0+G, n0+1 … n0+G
   const [hover, setHover] = useState<{ m: number; n: number } | null>(null);
 
-  const { a, b, c, d } = v;
+  const [a, b, c, d] = given?.values ?? followed ?? [v.a, v.b, v.c, v.d];
   const witness = useMemo(() => findWitness(a, b, c, d), [a, b, c, d]);
   const same = cmp(a * d, b * c) === 0;
   const inView = (m: number, n: number) => m > win.m0 && m <= win.m0 + G && n > win.n0 && n <= win.n0 + G;
@@ -165,6 +159,9 @@ export function MultiplesGrid({
     );
   };
 
+  const pairs = [N.slice(0, 2), N.slice(2)];
+  const [more, less] = witness?.first ? pairs : pairs.reverse(); // the greater ratio's terms, then the other's
+
   const h = hover;
   const hs = h && [cmp(h.m * a, h.n * b), cmp(h.m * c, h.n * d)];
 
@@ -177,7 +174,7 @@ export function MultiplesGrid({
       <svg
         viewBox={`0 0 ${2 * GRID_W + GAP} ${AXIS + G * CELL + 20}`}
         role="img"
-        aria-label="Comparisons of multiples: mA with nB on the left, mC with nD on the right"
+        aria-label={`Comparisons of multiples: ${times("m", N[0])} with ${times("n", N[1])} on the left, ${times("m", N[2])} with ${times("n", N[3])} on the right`}
       >
         {grid(a, b, [c, d], 0, [N[0], N[1]])}
         {grid(c, d, [a, b], GRID_W + GAP, [N[2], N[3]])}
@@ -197,17 +194,13 @@ export function MultiplesGrid({
         ) : same ? (
           <>
             <b>Same ratio.</b> Every comparison agrees, for every m and n, not only those shown.
-            {!live && !hasEqualCell(a, b) ?" No cell is ever “equal”: the magnitudes are incommensurable." : ""}
+            {!live && !given && !hasEqualCell(a, b) ? " No cell is ever “equal”: the magnitudes are incommensurable." : ""}
           </>
         ) : witness ? (
           <>
-            <b>Not the same ratio.</b> At m = {witness.m}, n = {witness.n}: {witness.m}
-            {witness.first ? "A > " : "C > "}
-            {witness.n}
-            {witness.first ? "B" : "D"} but {witness.m}
-            {witness.first ? "C ≤ " : "A ≤ "}
-            {witness.n}
-            {witness.first ? "D" : "B"}, so {witness.first ? "A : B" : "C : D"} is the greater ratio (Def. 7).
+            <b>Not the same ratio.</b> At m = {witness.m}, n = {witness.n}: {times(witness.m, more[0])} &gt;{" "}
+            {times(witness.n, more[1])} but {times(witness.m, less[0])} ≤ {times(witness.n, less[1])}, so {more[0]} : {more[1]} is
+            the greater ratio (Def. 7).
             {!inView(witness.m, witness.n) && " That pair is off the grid: every comparison shown agrees."}
           </>
         ) : (
@@ -232,7 +225,7 @@ export function MultiplesGrid({
         )}
       </div>
 
-      {!live && (
+      {!live && !given && (
       <>
       <div className="mg-sliders">
         {(["a", "b", "c", "d"] as const).map((k) => (

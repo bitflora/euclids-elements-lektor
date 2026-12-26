@@ -749,6 +749,13 @@ blockquote.quote { margin: 0 0 0.8rem; }
 .wg-now { stroke: var(--euclid); stroke-width: 1; stroke-dasharray: 2 2; }
 .wg-pt { fill: var(--euclid); }
 .wg-l { font-family: var(--serif); }
+.wg-head { margin: 0.7rem 0 0.3rem; font: 600 0.82rem var(--sans); }
+.rc-1 { --tone: var(--euclid); }
+.rc-2 { --tone: var(--note); }
+.rc-link, .rc-wire { fill: none; stroke: var(--tone); stroke-width: 1.6; }
+.rc-wire { stroke-dasharray: 4 3; }
+.svg-figure .rc-text { fill: var(--tone); font-weight: 600; }
+.rc-val { color: var(--tone); font-weight: 600; }
 .wg-status { font: 0.82rem/1.45 var(--sans); margin: 0.45rem 0 0.3rem; }
 .wg-status .ok { color: var(--modern); }
 .wg-status .no { color: var(--gap); }

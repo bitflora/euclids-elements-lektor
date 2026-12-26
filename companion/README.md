@@ -53,8 +53,9 @@ follow Heath's lettering. All thirteen books are annotated.
 - **Click a reference** (`Post. 3`, `I.4`) to see it in the side panel without leaving your
   place; ⌘/Ctrl-click to go there.
 - **Live numbers**: in Book VI the figure shows the ratios each proposition is about (*BD* : *DA* = *CE* : *EA* …),
-  recomputed as you drag, with a tick when they agree. Some propositions add an **Explore** tab beside the notes: the
-  grid of multiples run on the figure (VI.1, VI.33), the application of areas as a graph (VI.27–29), the duplicate
+  recomputed as you drag, with a tick when they agree. Some propositions, in Books V and VI, add an **Explore** tab
+  beside the notes: the grid of multiples run on the figure (VI.1, VI.33) and on a proportion and its alternate (V.16),
+  two ratios chained in order or crosswise (V.22, V.23), the application of areas as a graph (VI.27–29), the duplicate
   ratio (VI.19–20), compound ratio (VI.23), and extreme and mean ratio (VI.30).
 - **Depth**: *Hint* (level 1, the default), *Explain* (level 2: what Euclid does, the fact used,
   its justification, why it follows, what is left implicit), *Modern* (level 3: the relevant lines

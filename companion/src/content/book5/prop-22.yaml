@@ -66,6 +66,15 @@ diagram:
     {E} and {F} are constructed from {A}, {B}, {C}, {D}. {G}, {H} are twice {A}, {D}; {K}, {L} three times {B}, {E};
     {M}, {N} twice {C}, {F}. Drag the ends of the top lines.
 
+explore:
+  - type: ratio-chain
+    order: ordered
+    title: Two ratios, chained
+    intro: |
+      Equal ratios are joined and share a colour. The table gives the modern reason, multiplying the ratios;
+      Euclid compares multiples instead ([[V.20]]). Drag {A}, {B}, {C}, {D} in the figure, and compare the crosswise
+      arrangement of [[V.23]].
+
 steps:
   - part: enunciation
     text: "If there be any number of magnitudes whatever, and others equal to them in multitude, which taken two and two together are in the same ratio, they will also be in the same ratio ex aequali."

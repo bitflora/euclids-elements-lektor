@@ -182,6 +182,9 @@ export type Exploration = { title: string; intro?: Rich } & (
       /** How to name them in the grid. */
       names: [string, string, string, string];
     }
+  /** The two below follow the figure's A, B, C, D. */
+  | { type: "alternation" }
+  | { type: "ratio-chain"; order: "ordered" | "perturbed" }
   | { type: "application"; mode: "greatest" | "defect" | "excess" }
   | { type: "duplicate-ratio" }
   | { type: "compound-ratio" }

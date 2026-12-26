@@ -54,6 +54,14 @@ diagram:
     {D} is constructed so that $A : B = C : D$. {E}, {F} are three times {A}, {B}; {G}, {H} twice {C}, {D}. Drag the
     ends of {A}, {B}, {C}: {E} and {G} compare as {F} and {H} do.
 
+explore:
+  - type: alternation
+    title: Both proportions, tested by V.Def.5
+    intro: |
+      The upper grids test the given proportion and the lower ones the alternate, each by every comparison
+      [[V.Def.5]] asks for. Drag the ends of {A}, {B}, {C} in the figure: the patterns change, but each pair stays
+      alike. Then change {D}: when $A : B = C : D$ fails, $A : C = B : D$ fails with it.
+
 steps:
   - part: enunciation
     text: "If four magnitudes be proportional, they will also be proportional alternately."
