@@ -1,11 +1,12 @@
 id: XI.35
 kind: theorem
-title: Equally inclined lines on equal angles have equal heights
+title: Lines set up alike on equal angles are equally inclined to the planes
 
 paraphrase: |
-  If two equal plane angles have lines set up at their vertices making equal angles with the arms, then the
-  perpendiculars from points at equal distances on those lines to the planes are equal, and the lines make equal
-  angles with the perpendiculars' feet. (The porism: equal heights.)
+  If two equal plane angles have lines set up at their vertices making equal angles with the arms, then the two
+  lines are equally inclined to the planes of the angles: each makes the same angle with the line from the vertex
+  to the foot of a perpendicular dropped from it. (The porism: points at equal distances along the two lines are
+  at equal heights.)
 
 diagram:
   width: 440
@@ -68,7 +69,7 @@ steps:
     text: "If there be two equal plane angles, and on their vertices there be set up elevated straight lines containing equal angles with the original straight lines respectively, if on the elevated straight lines points be taken at random and perpendiculars be drawn from them to the planes in which the original angles are, and if from the points so arising in the planes straight lines be joined to the vertices of the original angles, they will contain, with the elevated straight lines, equal angles."
     highlight: [A]
     hint: |
-      Equal angles with equally inclined "elevated" lines have equal heights.
+      Lines set up alike on equal angles are equally inclined to the planes ([[XI.Def.5]]).
 
   - part: setting-out
     text: "Let the angles BAC, EDF be two equal rectilineal angles, and from the points A, D let the elevated straight lines AG, DM be set up containing, with the original straight lines, equal angles respectively, namely, the angle MDE to the angle GAB and the angle MDF to the angle GAC, let points G, M be taken at random on AG, DM, let GL, MN be drawn from the points G, M perpendicular to the planes through BA, AC and ED, DF, and let them meet the planes at L, N, and let LA, ND be joined; I say that the angle GAL is equal to the angle MDN."

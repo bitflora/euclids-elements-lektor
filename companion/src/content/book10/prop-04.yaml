@@ -34,7 +34,7 @@ diagram:
     - "E2;point;lineSlider;D0,D3,150,0;0"
     - "E;line;connect;E1,E2;black"
     - "F1;point;lineSlider;D0,D3,180,0;0"
-    - "F2;point;lineSlider;D0,D3,195,0;0"
+    - "F2;point;lineSlider;D0,D3,205,0;0"
     - "F;line;connect;F1,F2;black"
   caption: |
     {D} is the greatest common measure of {A}, {B}; {E} that of {D}, {C}; {F} the supposed greater one.

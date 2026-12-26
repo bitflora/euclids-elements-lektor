@@ -116,7 +116,7 @@ steps:
 
 reconstruction:
   lines:
-    - steps: [3, 4, 5, 6]
+    - steps: [4, 5, 6, 7]
       text: |
         With $c = ka$, $d = kb$: $\sqrt{c^2 - d^2} = k\sqrt{a^2 - b^2}$, so $f/c = e/a$. $\blacksquare$
 

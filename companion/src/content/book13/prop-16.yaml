@@ -127,7 +127,7 @@ steps:
 
   - part: proof
     text: "Therefore the pentagon LMNOP is also equilateral, and the straight line EP belongs to a decagon."
-    highlight: [LMpent, LP]
+    highlight: [LMpent, EP]
     hint: |
       *LMNOP* is equilateral; {EP} is a decagon side.
 

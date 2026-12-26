@@ -17,19 +17,19 @@ diagram:
     - "C0;point;free;-1000,100;0;0"
     - "C3;point;free;1000,100;0;0"
     - "A1;point;lineSlider;A0,A3,30,0;0"
-    - "A2;point;lineSlider;A0,A3,120,0;0"
+    - "A2;point;lineSlider;A0,A3,160,0;0"
     - "A;line;connect;A1,A2;black"
     - "B1;point;lineSlider;B0,B3,30,0;0"
-    - "B2;point;lineSlider;B0,B3,160,0;0"
+    - "B2;point;lineSlider;B0,B3,140,0;0"
     - "B;line;connect;B1,B2;black"
     - "C1;point;lineSlider;C0,C3,30,0;0"
-    - "C2;point;lineSlider;C0,C3,220,0;0"
+    - "C2;point;lineSlider;C0,C3,120,0;0"
     - "C;line;connect;C1,C2;black"
     - "D1;point;lineSlider;A0,A3,180,0;0"
     - "D2;point;meanProportional;A1,A2,B1,B2,D1,A3;0"
     - "D;line;connect;D1,D2;black"
     - "E1;point;lineSlider;B0,B3,180,0;0"
-    - "E2;point;proportion;B1,B2,C1,C2,D1,D2,E1,B3;0"
+    - "E2;point;proportion;A1,A2,C1,C2,D1,D2,E1,B3;0"
     - "E;line;connect;E1,E2;black"
   caption: |
     {A}, {B}, {C} rational, commensurable in square only; sq({D}) = rect({A},{B}); rect({D},{E}) = rect({B},{C}).
@@ -177,4 +177,4 @@ reconstruction:
         $DE = BC$, a medial area. $\blacksquare$
 
 commentary: |
-  Used in [[X.35]] (Joyce's guide says it is not used later). The lemma is used in [[X.33]].
+  Used in [[X.35]] (Joyce's guide says it is not used later). The lemma is used in [[X.33]]–[[X.35]].

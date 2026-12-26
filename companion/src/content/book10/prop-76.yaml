@@ -57,7 +57,8 @@ steps:
   - part: proof
     text: "And let it be called minor."
     hint: |
-      The name: "minor" (ἐλάσσων), its square being rational *minus* medial.
+      The name: "minor" (ἐλάσσων), the counterpart of the major ([[X.39]]): two lines of the same kind, one
+      taken from the other instead of added to it.
 
 reconstruction:
   lines:

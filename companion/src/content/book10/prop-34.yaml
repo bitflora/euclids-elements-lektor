@@ -12,15 +12,20 @@ diagram:
   elements:
     - "A;point;free;40,160"
     - "B;point;free;220,160"
-    - "C;point;lineSlider;A,B,320,160"
-    - "BC;line;connect;B,C"
     - "M;point;midpoint;A,B;0;0"
+    - "N;point;midpoint;M,B;0;0"
+    - "C';point;extend;A,B,A,N;0;0"
+    - "C;point;lineSegmentSlider;B,C',340,160"
+    - "BC;line;connect;B,C"
     - "ADB;circle;radius;M,B;0;0;0;0"
     - "E;point;midpoint;B,C"
-    - "F;point;lineSlider;A,B,190,160"
-    - "FD';line;perpendicular;F,A;0;0;0"
-    - "DD';line;chord;FD',ADB;0;0;0"
-    - "D;point;last;DD'"
+    - "T;point;perpendicular;B,C;0;0"
+    - "U;point;midpoint;B,T;0;0"
+    - "V;point;parallelogram;U,B,A;0;0"
+    - "UV;line;connect;U,V;0;0;0"
+    - "DD';line;chord;UV,ADB;0;0;0"
+    - "D;point;first;DD'"
+    - "F;point;foot;D,A,B"
     - "semi;sector;arc;B,D,A;0;0;black;random"
     - "tri;polygon;triangle;A,D,B;0;0;black;random"
     - "FD;line;connect;F,D"
@@ -89,6 +94,7 @@ steps:
     highlight: [AD, DB]
     hint: |
       = rect({AD},{DB}) (lemma): rational.
+    cites: [X.32]
 
   - part: proof
     text: "Therefore two straight lines AD, DB incommensurable in square have been found which make the sum of the squares on them medial, but the rectangle contained by them rational."
@@ -111,4 +117,4 @@ reconstruction:
         $AD \cdot DB = AB \cdot FD = \tfrac12 AB\cdot BC$, rational. $\blacksquare$
 
 commentary: |
-  Used in [[X.40]].
+  Used in [[X.40]] and [[X.77]].

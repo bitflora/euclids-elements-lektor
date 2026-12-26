@@ -13,7 +13,7 @@ diagram:
     - "A0;point;free;-1000,40;0;0"
     - "A3;point;free;1000,40;0;0"
     - "A;point;lineSlider;A0,A3,40,0"
-    - "C;point;lineSlider;A0,A3,90,0"
+    - "C;point;lineSlider;A0,A3,100,0"
     - "CB';line;perpendicular;C,A;0;0;0"
     - "B;point;lineSlider;CB',0,190"
     - "AB;polygon;parallelogram;A,C,B;0;0;black;180,70,100"

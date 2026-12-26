@@ -174,11 +174,11 @@ steps:
 
 reconstruction:
   lines:
-    - steps: [3, 4, 5, 6, 7, 8, 9, 10]
+    - steps: [3, 4, 5, 6, 7, 8, 9, 10, 13, 14, 15, 16, 17, 18]
       text: |
         If $a + b$ and $a$ were commensurable, their difference $b$ would be too. Conversely. $\blacksquare$
 
 commentary: |
-  The lemma explains the language of [[X.17]] and later propositions: "to apply to {BC} a parallelogram
+  The lemma explains the language of [[X.17]] and later propositions: "to apply to *BC* a parallelogram
   deficient by a square" means finding $x$ with $x(b - x)$ equal to a given area — solving a quadratic
   ([[VI.28]]). Its figure (Joyce's first figure for [[X.17]]) is not drawn here.

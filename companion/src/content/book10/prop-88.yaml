@@ -32,7 +32,7 @@ diagram:
     - "CGcirc;circle;radius;G,C;0;0;0;0"
     - "bich;line;bichord;BGcirc,CGcirc;0;0;0"
     - "H2';point;first;bich;0;0"
-    - "H2;point;cutoff;H1,H3,G,H2';0"
+    - "H2;point;cutoff;H1,H3,B,H2';0"
     - "H;line;connect;H1,H2;black"
     - "BC;line;connect;B,C;0;0;0"
     - "GC;line;connect;G,C;0;0;0"

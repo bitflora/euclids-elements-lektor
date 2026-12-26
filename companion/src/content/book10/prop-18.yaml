@@ -144,7 +144,7 @@ steps:
 
 reconstruction:
   lines:
-    - steps: [3, 4, 5, 6, 7, 8]
+    - steps: [4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
       text: |
         $(b - 2x)/b \notin \mathbb{Q} \iff x/b \notin \mathbb{Q} \iff x/(b - x) \notin \mathbb{Q}$. $\blacksquare$
 

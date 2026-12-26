@@ -274,10 +274,10 @@ steps:
 
 reconstruction:
   lines:
-    - steps: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+    - steps: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
       text: |
         The two corner pyramids are copies of the whole scaled by ½: each has $\tfrac18$ of the volume.
-    - steps: [22, 23, 24, 25, 26, 27, 28, 29]
+    - steps: [23, 24, 25, 26, 27, 28, 29]
       text: |
         The two prisms fill the remaining $\tfrac34$, which is more than half. $\blacksquare$
 

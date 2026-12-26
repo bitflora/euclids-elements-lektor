@@ -129,7 +129,7 @@ reconstruction:
     - steps: [3, 4, 5]
       text: |
         If $b/c \in \mathbb{Q}$ then $a/c = (a/b)(b/c) \in \mathbb{Q}$. $\blacksquare$
-    - steps: [7, 8, 9, 10]
+    - steps: [7, 8, 9, 10, 11]
       text: |
         Lemma: $\sqrt{a^2 - c^2}$ is the other leg of a right triangle with hypotenuse $a$ and leg $c$.
 

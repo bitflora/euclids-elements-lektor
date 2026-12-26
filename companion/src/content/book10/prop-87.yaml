@@ -27,7 +27,7 @@ diagram:
     - "E2;point;lineSlider;E0,E3,175,0;0"
     - "E;line;connect;E1,E2;black;0;blue"
     - "B;point;lineSlider;B0,B3,90,0"
-    - "C;point;lineSlider;B0,B3,190,0"
+    - "C;point;lineSlider;B0,B3,180,0"
     - "D;point;lineSlider;B0,B3,130,0"
     - "BC;line;connect;B,C;0;0;blue"
     - "F;point;lineSlider;F0,F3,30,0"
@@ -42,7 +42,7 @@ diagram:
     - "GHcirc;circle;radius;G,H;0;0;0;0"
     - "bich;line;bichord;FGcirc,GHcirc;0;0;0"
     - "K2';point;first;bich;0;0"
-    - "K2;point;cutoff;K1,K3,G,K2';0"
+    - "K2;point;cutoff;K1,K3,F,K2';0"
     - "K;line;connect;K1,K2;black"
     - "FH;line;connect;F,H;0;0;0"
   aliases: { CB: BC, GF: FG, HF: FH }

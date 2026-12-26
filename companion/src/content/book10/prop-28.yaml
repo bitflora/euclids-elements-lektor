@@ -167,7 +167,8 @@ steps:
   - part: lemma
     text: "But when they are not similar plane numbers, two square numbers, the square on BD and the square on DC, have been found such that their difference, the product of AB, BC, is not square. Q. E. D."
     hint: |
-      … and not a square when they are not similar. That gives the two cases needed in [[X.29]] and [[X.30]].
+      … and not a square when they are not similar, which is the case needed in [[X.29]]. ([[X.30]] uses
+      Lemma 2.)
 
   - part: lemma
     text: "LEMMA 2. To find two square numbers such that their sum is not square."
