@@ -185,7 +185,7 @@ reconstruction:
       text: |
         If $e$ divides $r_{k-1}$ and $r_k$, it divides $r_{k+1} = r_{k-1} - q_{k+1} r_k$. By induction $e$
         divides every remainder, in particular $r_n = 1$.
-    - steps: [10, 11]
+    - steps: [11, 12]
       text: |
         But no $e \ge 2$ divides $1$. So $\gcd(a, b) = 1$. $\blacksquare$
   closing: |

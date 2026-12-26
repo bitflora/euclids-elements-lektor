@@ -18,7 +18,7 @@ items:
     examples:
       - 'any two squares'
       - 'any two equilateral triangles'
-      - 'the two triangles cut off by a parallel to a side ([[VI.2]])'
+      - 'a triangle and the smaller one cut off from it by a parallel to a side ([[VI.2]])'
     nonExamples:
       - 'a square and a rhombus that is not a square (sides proportional, angles not equal)'
       - 'a square and a non-square rectangle (angles equal, sides not proportional)'

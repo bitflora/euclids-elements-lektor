@@ -181,7 +181,8 @@ reconstruction:
     $x - \tfrac a2$, as in [[II.5]].
 
 commentary: |
-  The earliest extant maximum theorem. It is the condition under which [[VI.28]] is solvable: the given area
+  The first theorem in the *Elements* about a greatest *area* ([[III.7]], [[III.8]] and [[III.15]] are about
+  greatest lines). It is the condition under which [[VI.28]] is solvable: the given area
   cannot exceed the parallelogram on half the line. Joyce notes that, when [[VI.28]] is used, the defect is
   usually a square, and both propositions are much easier to follow in that case.
 

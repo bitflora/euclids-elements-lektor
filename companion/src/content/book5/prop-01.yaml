@@ -163,11 +163,11 @@ reconstruction:
       text: |
         So $AB + CD = m(E + F)$. $\blacksquare$
   closing: |
-    A full proof is an induction on $m$ (and on the number of magnitudes); Euclid, here and throughout
-    Book V, shows the case $m = 2$ and trusts the reader to see that it is general.
+    A full proof is an induction on $m$ (and on the number of magnitudes); Euclid, here as elsewhere in
+    Book V, shows one small case (here $m = 2$) and trusts the reader to see that it is general.
 
 commentary: |
-  Book V opens with six propositions about *multiples* ([[V.1]]–[[V.6]]) before ratios appear. They are
+  Of Book V's first six propositions only [[V.4]] is about ratios; the others are about *multiples*. They are
   the arithmetic that the definition of proportion ([[V.Def.5]]) needs: that definition compares
   multiples, so facts about multiples are the raw material of every proof that follows.
 

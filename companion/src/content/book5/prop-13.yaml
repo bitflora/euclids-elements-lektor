@@ -60,8 +60,9 @@ diagram:
     - "K;line;connect;K0,K3;black;0;blue"
     - "N0;point;lineSlider;X0,X1,30,60;0"
     - "N1;point;cutoff;N0,X1,B0,B1;0;lightGray"
-    - "N2;point;cutoff;N1,X1,B0,B1;0"
-    - "N;line;connect;N0,N2;black;0;magenta"
+    - "N2;point;cutoff;N1,X1,B0,B1;0;lightGray"
+    - "N3;point;cutoff;N2,X1,B0,B1;0"
+    - "N;line;connect;N0,N3;black;0;magenta"
   caption: |
     {D} is constructed so that $A : B = C : D$, and {F} a little longer than would make $E : F$ the same, so
     that $E : F$ is less. {G}, {H} are twice {C}, {E}; {K}, {L} three times {D}, {F}; {M} is twice {A} and {N} three

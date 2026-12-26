@@ -146,6 +146,7 @@ reconstruction:
 
 commentary: |
   Proclus says that this generalisation is Euclid's own. Joyce describes the use of the idea, for curved
-  figures, a century before Euclid by Hippocrates of Chios in his quadrature of lunes: the semicircle on the
-  hypotenuse of a right isosceles triangle equals the semicircles on the legs, and subtracting the common
-  segments leaves a crescent equal to a triangle.
+  figures, a century before Euclid by Hippocrates of Chios in his quadrature of lunes. In a semicircle on the
+  hypotenuse of a right isosceles triangle, the two segments cut off by the legs together equal the similar
+  segment drawn on the hypotenuse; so the lune between the semicircle and that segment's arc equals the
+  triangle.

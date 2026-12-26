@@ -208,16 +208,16 @@ reconstruction:
     Write $a = AE$, $b = EB$, $c = CF$, $d = FD$; the
     hypothesis is $(a + b) : b = (c + d) : d$.
   lines:
-    - steps: [1, 2, 3, 4, 5, 6, 7, 8]
+    - steps: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
       text: |
         Fix $m, n$. Then $m(a + b) = ma + mb$ and $(m + n)b = mb + nb$, and likewise for $c, d$.
-    - steps: [9]
+    - steps: [11]
       text: |
         By hypothesis, $m(a + b) \gtreqless (m + n)b \Rightarrow m(c + d) \gtreqless (m + n)d$.
-    - steps: [10, 11, 12, 13]
+    - steps: [12, 13, 14, 15]
       text: |
         Cancelling $mb$ and $md$: $ma \gtreqless nb \Rightarrow mc \gtreqless nd$.
-    - steps: [14, 15]
+    - steps: [16, 17]
       text: |
         So $a : b = c : d$ by [[V.Def.5]]. $\blacksquare$
 

@@ -66,8 +66,8 @@ items:
     paraphrase: |
       Planes that do not meet are *parallel*.
     meaning: |
-      As [[I.Def.23]] for lines, though for planes no "produced indefinitely" is needed: planes are already
-      unbounded in Euclid's usage.
+      As [[I.Def.23]] for lines, but without the words "being produced indefinitely". Euclid supplies the idea
+      in use: [[XI.14]] and [[XI.16]] speak of planes that do or do not meet "when produced".
 
   - id: XI.Def.9
     title: Similar solid figures
@@ -87,8 +87,9 @@ items:
       Solid figures are *equal and similar* when they are bounded by similar and equal faces, the same in
       number.
     meaning: |
-      Intended to mean congruent. Simson observed that a solid and its mirror image, or two solids made by
-      pushing a face in or out, can satisfy the definition without being congruent.
+      Intended to mean congruent. Simson showed that the definition allows too much: add a small pyramid to a
+      face of a solid, or cut the same pyramid out of it, and the two results satisfy it without being equal.
+      A solid and its mirror image satisfy it too, though one cannot always be moved onto the other.
 
   - id: XI.Def.11
     title: Solid angle
@@ -205,5 +206,5 @@ items:
     meaning: |
       Constructed in [[XIII.17]]. The regular tetrahedron ("pyramid", [[XIII.13]]) has no definition of its own.
     notes: |
-      Book XIII ends ([[XIII.18]], addendum) by proving that these five, with the pyramid, are the only regular
+      Book XIII ends ([[XIII.18]], addendum) by proving that these four, with the pyramid, are the only regular
       solids.

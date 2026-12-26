@@ -104,6 +104,6 @@ reconstruction:
         The divisors of $2^n$ are $2^k$ ([[IX.13]]), all even except $1$. $\blacksquare$
 
 commentary: |
-  "Even-times even *only*" means not also even-times odd: the powers of 2. The proposition reads
-  [[VII.Def.8]] in this narrower sense (see the note there). Joyce gives an alternative proof by [[IX.30]]:
+  "Even-times even *only*" means not also even-times odd: the powers of 2. [[VII.Def.8]] alone does not
+  exclude that: 24 is both ([[IX.34]]). Joyce gives an alternative proof by [[IX.30]]:
   an odd divisor of 16 would divide 8, 4, 2 in turn.

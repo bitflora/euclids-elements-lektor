@@ -58,8 +58,9 @@ items:
     interpretations: |
       Heath translates ῥητός as "rational" and ἄλογος as "irrational", but warns that the words do not
       match modern usage. Some translators prefer "expressible" for ῥητός. Book X's whole classification —
-      medials, binomials, apotomes and their kinds — is a classification of lines whose squares involve
-      nested square roots, all relative to the chosen rational line.
+      medials, binomials, apotomes and their kinds — is a classification of lines whose squares are a square
+      root, or a sum or difference of two, relative to the chosen rational line; the lines themselves are
+      nested roots such as $\sqrt{\sqrt p \pm \sqrt q}$.
 
   - id: X.Def.4
     title: Rational and irrational areas

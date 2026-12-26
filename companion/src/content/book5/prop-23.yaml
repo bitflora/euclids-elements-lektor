@@ -180,8 +180,9 @@ steps:
 
 reconstruction:
   preamble: |
-    A streamlined version using [[V.4]], as [[V.22]] does. Joyce observes that [[V.4]] could replace
-    [[V.15]] and [[V.11]] for the first proportion; using it for the second as well removes the alternation.
+    A streamlined version using [[V.4]], as [[V.22]] does: it gives the second proportion at once, which
+    removes the alternation. (It cannot give the first, $mA : mB = nE : nF$, since [[V.4]] multiplies both
+    antecedents by one number and both consequents by another; that still takes [[V.15]] and [[V.11]].)
   lines:
     - steps: [1, 2, 3, 4, 5, 6]
       text: |

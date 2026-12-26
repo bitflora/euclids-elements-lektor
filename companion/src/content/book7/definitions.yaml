@@ -61,8 +61,8 @@ items:
       A smaller number that does not measure a larger one is said to be *parts* of it.
     meaning: |
       8 does not measure 12, but it is two of the thirds of 12 (each third is 4): 8 is "parts" of 12. Any
-      smaller number is parts of a larger one, since the unit measures both; "parts" corresponds to a proper
-      fraction $m/n$ not of the form $1/n$.
+      smaller number is either a part or parts of a larger one ([[VII.4]]), since the unit measures both;
+      "parts" corresponds to a proper fraction $m/n$ not of the form $1/n$.
     modern: |
       $a$ is parts of $b$ when $a < b$ and $a \nmid b$; then $a = \tfrac{m}{n}\,b$ for whole numbers
       $1 < m < n$.
@@ -106,24 +106,25 @@ items:
     paraphrase: |
       An *even-times even* number is measured by an even number an even number of times.
     meaning: |
-      The definition as Heath translates it makes every multiple of 4 even-times even (24 = 6 × 4). But
-      [[IX.32]]–[[IX.34]] use the term as if it meant "only even-times even", that is, a power of 2.
+      Every multiple of 4 is even-times even (24 = 6 × 4), and such a number can be even-times odd as well
+      (24 = 8 × 3, by Def. 9). Euclid uses the term in just this sense: [[IX.34]] proves that numbers like 24
+      are both, and [[IX.32]] has to add a word to say that the powers of 2 are even-times even *only*.
     modern: |
-      Literally: $n = (2a)(2b)$, i.e. $4 \mid n$. In use (IX.32): $n = 2^k$.
+      $n = (2a)(2b)$, i.e. $4 \mid n$. Even-times even *only* ([[IX.32]]): $n = 2^k$, $k \ge 2$.
     examples:
       - '8 = 2 × 4; 16'
     interpretations: |
-      The mismatch between Def. 8 and [[IX.32]]–[[IX.34]] has been noticed since antiquity. Iamblichus and
-      Nicomachus use "even-times even" for powers of 2 only; Heath thinks Euclid's definition is looser than
-      his use, and that the difficulty is real rather than a corruption of the text.
+      Nicomachus, Theon of Smyrna and Iamblichus use "even-times even" for the powers of 2 only, and Iamblichus
+      calls Euclid's definition mistaken. Heath answers that Euclid meant what he wrote: otherwise [[IX.32]]
+      would merely repeat the definition, and [[IX.34]] shows that he let one number be both.
 
   - id: VII.Def.9
     title: Even-times odd number
     paraphrase: |
       An *even-times odd* number is measured by an even number an odd number of times.
     modern: |
-      $n = (2a)(2b + 1)$ — for example $6 \cdot 3 = 18$. Again [[IX.33]] reads it more narrowly: twice an
-      odd number.
+      $n = (2a)(2b + 1)$ — for example $6 \cdot 3 = 18$, or $8 \cdot 3 = 24$, which is even-times even too.
+      Twice an odd number is even-times odd *only* ([[IX.33]]).
     examples:
       - '6 = 2 × 3; 18 = 6 × 3'
 
@@ -270,7 +271,8 @@ items:
       The name comes from similar rectangles ([[VI.Def.1]]).
     modern: |
       $ab$ and $cd$ are similar when $a : b = c : d$ (for suitable choices of the sides); for plane numbers
-      this holds exactly when their ratio is the ratio of two squares ([[VIII.18]], [[VIII.26]]).
+      this holds exactly when their ratio is the ratio of two squares ([[VIII.26]]; conversely [[VIII.8]] and
+      [[VIII.20]], as in [[IX.2]]).
     examples:
       - '6 and 24; any two square numbers'
 
