@@ -201,7 +201,7 @@ export function MultiplesGrid({
             <b>Not the same ratio.</b> At m = {witness.m}, n = {witness.n}: {times(witness.m, more[0])} &gt;{" "}
             {times(witness.n, more[1])} but {times(witness.m, less[0])} ≤ {times(witness.n, less[1])}, so {more[0]} : {more[1]} is
             the greater ratio (Def. 7).
-            {!inView(witness.m, witness.n) && " That pair is off the grid: every comparison shown agrees."}
+            {!inView(witness.m, witness.n) && " That witness is outside the visible grid."}
           </>
         ) : (
           <>The ratios differ, but only for very large multiples.</>
