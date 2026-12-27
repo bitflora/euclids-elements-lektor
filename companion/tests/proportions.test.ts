@@ -1,6 +1,8 @@
 // The arithmetic behind Book V's Explore tabs (V.16, V.22, V.23).
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { expect, it } from "vitest";
-import { findWitness } from "../src/components/MultiplesGrid";
+import { findWitness, MultiplesGrid } from "../src/components/MultiplesGrid";
 import { chain, type ChainOrder } from "../src/components/Proportions";
 import { items } from "../src/lib/corpus";
 
@@ -32,6 +34,17 @@ it("alternation: A : B = C : D and A : C = B : D hold together and fail together
       // A smaller D makes C : D and B : D the greater ratios.
       if (given && alternate) expect([given.first, alternate.first]).toEqual([percent > 100, percent > 100]);
     }
+});
+
+it("V.16: a visible comparison can differ even when the Def. 7 witness is outside the grid", () => {
+  // At 102% D, 11A = 12C but 11B < 12D. The strict witness is (12, 13).
+  const html = renderToStaticMarkup(
+    createElement(MultiplesGrid, { given: { values: [60, 55, 50, 46.75], names: ["A", "C", "B", "D"] } }),
+  );
+  expect(html).toContain("mg-eq mg-diff");
+  expect(html).toContain("Show m = 12, n = 13");
+  expect(html).not.toContain("every comparison shown agrees");
+  expect(html).toContain("That witness is outside the visible grid.");
 });
 
 it("the Explore tabs are where the notes say", () => {
