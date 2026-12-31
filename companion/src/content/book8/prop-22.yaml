@@ -75,7 +75,7 @@ reconstruction:
   lines:
     - steps: [3, 4]
       text: |
-        $c = b^2 / a = (b/s)^2$, and $b/s$ is rational with rational square $c$, so it is whole. $\blacksquare$
+        $c = b^2 / a = (b/s)^2$, and $b/s$ is rational with integer square $c$, so it is whole. $\blacksquare$
 
 commentary: |
   Used in [[VIII.24]] and in Book IX. [[VIII.23]] is the version for cubes.

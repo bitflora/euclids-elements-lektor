@@ -309,7 +309,9 @@ steps:
     text: "And the angles ZVE, EVX are right; therefore, if we join the straight line EZ, the angle XEZ will be right because of the similarity of the triangles XEZ, VEZ."
     highlight: [XZ]
     hint: |
-      … so ∠*XEZ* is right ([[VI.8]]), and the semicircle on {XZ} passes through {E}.
+      … so triangles *ZVE* and *EVX* are similar by [[VI.6]].
+      Hence ∠*ZEV* = ∠*EXV*, so ∠*XEZ* = ∠*EXV* + ∠*VEX* = 90°.
+      The semicircle on {XZ} therefore passes through {E}.
 
   - part: proof
     text: "For the same reason, since, as ZV is to VW, so is VW to WZ, and ZV is equal to XW, and VW to WQ, therefore, as XW is to WQ, so is QW to WZ."
@@ -321,13 +323,14 @@ steps:
     text: "And for this reason again, if we join QX, the angle at Q will be right; therefore the semicircle described on XZ will also pass through Q."
     highlight: [XZ]
     hint: |
-      … and through every vertex.
+      … is right. Since {QE} is parallel to {XZ}, {E} and {Q} lie in the same half-plane bounded by
+      {XZ}. So the same semicircle passes through {Q}.
 
   - part: proof
     text: "And if, XZ remaining fixed, the semicircle be carried round and restored to the same position from which it began to be moved, it will also pass through Q and the remaining angular points of the icosahedron, and the icosahedron will have been comprehended in a sphere."
     highlight: [XZ]
     hint: |
-      Rotating gives the sphere.
+      Rotating the semicircle about {XZ} carries it through every vertex and gives the sphere.
 
   - part: specification
     text: "I say next that it is also comprehended in the given sphere."

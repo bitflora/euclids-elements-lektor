@@ -90,8 +90,8 @@ commentary: |
   | [[X.37]] | first bimedial | medial, commensurable in square only, rational rectangle |
   | [[X.38]] | second bimedial | medial, commensurable in square only, medial rectangle |
   | [[X.39]] | major | incommensurable in square; sum of squares rational, rectangle medial |
-  | [[X.40]] | side of a rational plus a medial | sum of squares medial, rectangle rational |
-  | [[X.41]] | side of the sum of two medials | both medial and incommensurable |
+  | [[X.40]] | side of a rational plus a medial | incommensurable in square, sum of squares medial, rectangle rational |
+  | [[X.41]] | side of the sum of two medials | incommensurable in square, sum of squares and rectangle both medial and mutually incommensurable |
 
   [[X.42]]–[[X.47]] then show each divides into its parts in only one way, and [[X.73]]–[[X.78]] give the
   six corresponding "subtractive" irrationals.

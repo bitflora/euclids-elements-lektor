@@ -1,6 +1,6 @@
 id: X.114
 kind: theorem
-title: An apotome times a binomial with proportional terms has a rational side
+title: An apotome times a binomial with proportional and correspondingly commensurable terms has a rational side
 
 paraphrase: |
   If an area is contained by an apotome *AB* and a binomial {CD} whose terms are commensurable with the apotome's

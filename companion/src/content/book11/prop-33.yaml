@@ -125,7 +125,8 @@ steps:
     text: "But, as AE is to EK, so is AG to the parallelogram GK, as GE is to EL, so is GK to KL, and, as HE is to EM, so is QE to KM; therefore also, as the parallelogram AG is to GK, so is GK to KL, and QE to KM."
     highlight: [C, F]
     hint: |
-      So the faces are in continued proportion ([[VI.1]]) …
+      By [[VI.1]], *AG* : *GK* = *GK* : *KL* = *QE* : *KM*.
+      So the faces *AG*, *GK*, *KL* are in continued proportion …
 
   - part: proof
     text: "But, as AG is to GK, so is the solid AB to the solid EO, as GK is to KL, so is the solid OE to the solid QL, and, as QE is to KM, so is the solid QL to the solid KP; therefore also, as the solid AB is to EO, so is EO to QL, and QL to KP."

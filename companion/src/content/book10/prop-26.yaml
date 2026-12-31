@@ -3,7 +3,7 @@ kind: theorem
 title: A medial area does not exceed a medial area by a rational area
 
 paraphrase: |
-  The difference of two medial areas is never rational.
+  The difference of two unequal medial areas is never rational.
 
 diagram:
   width: 250
@@ -40,9 +40,10 @@ steps:
     text: "A medial area does not exceed a medial area by a rational area."
     highlight: [AC, BD]
     hint: |
-      medial − medial ≠ rational.
+      For unequal areas, medial − medial ≠ rational.
     modern: |
-      $\sqrt{a} - \sqrt{b} \ne r$ for rational $a, b, r$ with $\sqrt a, \sqrt b$ irrational (as areas over $\rho^2$).
+      $\sqrt a - \sqrt b \notin \mathbb Q$ for distinct positive rational $a,b$ with
+      $\sqrt a,\sqrt b$ irrational (as areas over $\rho^2$).
 
   - part: setting-out
     text: "For, if possible, let the medial area AB exceed the medial area AC by the rational area DB,"

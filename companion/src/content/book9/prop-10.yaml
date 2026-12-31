@@ -48,7 +48,8 @@ steps:
     text: "If as many numbers as we please beginning from an unit be in continued proportion, and the number after the unit be not square, neither will any other be square except the third from the unit and all those which leave out one. And, if the number after the unit be not cube, neither will any other be cube except the fourth from the unit and all those which leave out two."
     highlight: [A, B, C, D, E, F]
     hint: |
-      The converse of [[IX.9]]: if $a$ is not a square, $a^k$ is a square only for even $k$.
+      If $a$ is not a square, $a^k$ is a square only for even $k$.
+      If $a$ is not a cube, $a^k$ is a cube only for $k$ divisible by 3.
     modern: |
       $a$ not a square $\Rightarrow$ $a^k$ square iff $k$ even; $a$ not a cube $\Rightarrow$ $a^k$ cube iff
       $3 \mid k$.

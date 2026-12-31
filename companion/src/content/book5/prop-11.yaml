@@ -75,7 +75,7 @@ steps:
       Transitivity: $A : B = C : D$ and $C : D = E : F$ give $A : B = E : F$.
     explain:
       implicit: |
-        Because a ratio is not an object but a relation defined by [[V.Def.5]], even this has to be proved.
+        We must show that sameness of ratio, as defined by [[V.Def.5]], is transitive.
         With V.11, "the same ratio" behaves like an equality: reflexive and symmetric by the form of the
         definition, transitive by this proposition.
     modern: |

@@ -45,8 +45,8 @@ steps:
     hint: |
       √(rational + medial) is one of four kinds, depending on which is larger and on the excess.
     modern: |
-      $\sqrt{r + \sqrt s}$ (with $r$, $s$ rational) is one of: binomial, first bimedial, major, side of a rational
-      plus a medial area.
+      $\sqrt{r + \sqrt s}$ (with $r$, $s$ positive rational and $\sqrt s$ irrational) is a binomial,
+      a first bimedial, a major or a side of a rational plus a medial area.
 
   - part: setting-out
     text: "Let AB be rational, and CD medial; I say that the “side” of the area AD is a binomial or a first bimedial or a major or a side of a rational plus a medial area."

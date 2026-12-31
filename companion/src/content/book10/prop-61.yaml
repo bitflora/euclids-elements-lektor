@@ -123,7 +123,7 @@ steps:
     text: "And the rectangle DK, KM is equal to the square on MN; therefore the square on DM is greater than the square on MG by the square on a straight line commensurable with DM."
     highlight: [DM, MG]
     hint: |
-      So the excess is commensurable with {DM} ([[X.17]]).
+      So the side of the square equal to the excess is commensurable with {DM} ([[X.17]]).
 
   - part: proof
     text: "And MG is commensurable in length with DE."

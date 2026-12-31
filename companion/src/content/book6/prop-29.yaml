@@ -108,8 +108,10 @@ explore:
     mode: excess
     title: Application with an excess as an equation
     intro: |
-      With $AB = 1$ and an excess of the shape of {D} (sides as $1 : k$) on the overshoot $BP = x$, the applied
-      figure has area $k\,x(1 + x)$. The curve rises without bound, so $k\,x(1 + x) = C$ always has a solution.
+      For this graph, take {D} to be a rectangle with base and height in the ratio $1 : k$.
+      With $AB = 1$ and an overshoot $BP = x$, the applied rectangle has height $kx$ and area
+      $k\,x(1 + x)$.
+      The curve rises without bound, so $k\,x(1 + x) = C$ always has a solution.
 
 steps:
   - part: enunciation

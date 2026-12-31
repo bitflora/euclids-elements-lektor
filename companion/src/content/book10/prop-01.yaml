@@ -99,8 +99,8 @@ steps:
     text: "from AB let there be subtracted BH greater than its half, and, from AH, HK greater than its half, and let this process be repeated continually until the divisions in AB are equal in multitude with the divisions in DE."
     highlight: [HB, KH]
     hint: |
-      Remove {BH} (more than half of {AB}), then {HK} (more than half of {AH}), as many times as {DE} has
-      parts.
+      Remove {BH} (more than half of {AB}), then {HK} (more than half of {AH}).
+      Stop when {AB} has as many parts as {DE}, counting the remainder as one part.
 
   - part: proof
     text: "Let, then, AK, KH, HB be divisions which are equal in multitude with DF, FG, GE."

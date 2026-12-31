@@ -3,8 +3,9 @@ kind: theorem
 title: The greatest parallelogram applied with a similar defect
 
 paraphrase: |
-  Of all parallelograms applied to a line {AB} and falling short of it by a parallelogram of a fixed shape (similar to
-  {DB}), the greatest is the one applied to the half {AC}. In the square case: $x(a - x)$ is greatest when $x = a/2$.
+  Of all parallelograms applied to a line {AB} and falling short of it by a parallelogram similar and
+  similarly situated to {DB}, the greatest is the one applied to the half {AC}. For a square defect,
+  $x(a - x)$ is greatest when $x = a/2$.
 
 diagram:
   width: 350
@@ -178,7 +179,7 @@ reconstruction:
         $x(a - x) = \left(\tfrac a2\right)^2 - \left(x - \tfrac a2\right)^2 \le \left(\tfrac a2\right)^2$. $\blacksquare$
   closing: |
     The gnomon argument is a geometric "completing the square": the missing piece at {D} is the square on
-    $x - \tfrac a2$, as in [[II.5]].
+    $\left|x - \tfrac a2\right|$, as in [[II.5]].
 
 commentary: |
   The first theorem in the *Elements* about a greatest *area* ([[III.7]], [[III.8]] and [[III.15]] are about

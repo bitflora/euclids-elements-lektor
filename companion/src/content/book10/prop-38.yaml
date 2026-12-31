@@ -45,8 +45,8 @@ steps:
     hint: |
       Medial + medial with medial product: the second bimedial.
     modern: |
-      $a, b$ medial, $a^2/b^2 \in \mathbb Q$, $ab$ medial; e.g. $\sqrt[4]{2} + \sqrt[4]{18}$, with $ab =
-      \sqrt6$.
+      $a, b$ medial, $a^2/b^2 \in \mathbb Q$, $a/b \notin \mathbb Q$, $ab$ medial.
+      For example, $\sqrt[4]{2} + \sqrt[4]{18}$, with $ab = \sqrt6$.
 
   - part: setting-out
     text: "For let two medial straight lines AB, BC commensurable in square only and containing a medial rectangle be added together;"

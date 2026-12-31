@@ -27,9 +27,11 @@ steps:
     text: "If two straight lines incommensurable in square which make the sum of the squares on them rational, but the rectangle contained by them medial, be added together, the whole straight line is irrational: and let it be called major."
     highlight: [AC]
     hint: |
-      Rational sum of squares, medial rectangle: the major.
+      For a major, the parts are incommensurable in square. The sum of their squares is rational
+      and their rectangle is medial.
     modern: |
-      $x + y$ with $x^2 + y^2$ rational, $xy$ medial; e.g. $x, y = \sqrt{\tfrac12(1 \pm 1/\sqrt2)}$.
+      $x + y$ with $x^2/y^2 \notin \mathbb{Q}$, $x^2 + y^2$ rational, $xy$ medial.
+      For example, $x, y = \sqrt{\tfrac12(1 \pm 1/\sqrt2)}$.
 
   - part: setting-out
     text: "For let two straight lines AB, BC incommensurable in square, and fulfilling the given conditions, be added together;"

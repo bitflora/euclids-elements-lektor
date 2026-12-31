@@ -142,7 +142,7 @@ steps:
     text: "Therefore the square on FG is greater than the square on GH by the square on a straight line commensurable with FG."
     highlight: [FG, GH]
     hint: |
-      The excess is commensurable with {FG}.
+      The side *K* of the excess square is commensurable in length with {FG}.
 
   - part: proof
     text: "And FG, GH are rational straight lines commensurable in square only, and neither of them is commensurable in length with E."

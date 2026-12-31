@@ -115,7 +115,7 @@ steps:
     text: "And the square on BG is greater than the square on GC by the square on H; therefore the square on BG is greater than the square on GC by the square on a straight line commensurable in length with BG."
     highlight: [BG]
     hint: |
-      … so the excess is commensurable with {BG}.
+      … so *H*, the side of the excess square, is commensurable in length with {BG}.
 
   - part: proof
     text: "And CG, the annex, is commensurable with the rational straight line A set out."

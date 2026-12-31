@@ -3,8 +3,9 @@ kind: theorem
 title: Adding the greater part to a golden-cut line gives a golden-cut line
 
 paraphrase: |
-  If {AB} is cut in extreme and mean ratio at {C} and {AD} = {AC} is added, then {DB} is cut in extreme and mean ratio
-  at {A}, with {AB} the greater segment.
+  If {AB} is cut in extreme and mean ratio at {C}, with {AC} the greater segment,
+  and {AD} = {AC} is added, then {DB} is cut in extreme and mean ratio at {A},
+  with {AB} the greater segment.
 
 diagram:
   width: 270

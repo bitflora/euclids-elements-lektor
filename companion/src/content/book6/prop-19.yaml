@@ -151,8 +151,8 @@ reconstruction:
       text: |
         $[ABC] = \tfrac12\cdot BC\cdot h = \tfrac12\cdot kEF\cdot kh' = k^2[DEF]$. $\blacksquare$
   closing: |
-    The porism: if $a : b = b : c$, then $a : c$ equals the ratio of the figure on $a$ to the similar figure on
-    $b$. Joyce notes it is used in [[VI.22]] and [[VI.31]].
+    The porism: if $a : b = b : c$, then $a : c$ equals the ratio of the figure on $a$ to the
+    similar and similarly described figure on $b$. Joyce notes it is used in [[VI.22]] and [[VI.31]].
 
 commentary: |
   Euclid cannot square a ratio, so he squares a line instead: the third proportional {BG} makes $BC : BG$ the

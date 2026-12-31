@@ -161,7 +161,8 @@ steps:
     text: "But, if there be two unequal straight lines, and to the greater there be applied a parallelogram equal to the fourth part of the square on the less and deficient by a square figure, and if it divide it into commensurable parts, the square on the greater is greater than the square on the less by the square on a straight line commensurable with the greater; therefore the square on DM is greater than the square on MG by the square on a straight line commensurable with DM."
     highlight: [DM, MG]
     hint: |
-      … hence the excess is commensurable with {DM} ([[X.17]]).
+      … hence sq({DM}) − sq({MG}) is a square whose side is commensurable in length
+      with {DM} ([[X.17]]).
 
   - part: proof
     text: "And DM, MG are rational, and DM, which is the greater term, is commensurable in length with the rational straight line DE set out."

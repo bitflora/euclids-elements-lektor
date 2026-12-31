@@ -112,7 +112,7 @@ steps:
     text: "But, if there be two unequal straight lines, and to the greater there be applied a parallelogram equal to the fourth part of the square on the less and deficient by a square figure, and if it divide it into incommensurable parts, then the square on the greater will be greater than the square on the less by the square on a straight line incommensurable in length with the greater; therefore the square on DM is greater than the square on MG by the square on a straight line incommensurable with DM."
     highlight: [DM, MG]
     hint: |
-      So the excess is incommensurable with {DM} ([[X.18]]).
+      So the side of the excess square is incommensurable in length with {DM} ([[X.18]]).
 
   - part: proof
     text: "And DM, MG are rational straight lines commensurable in square only, and DM is commensurable with the rational straight line DE set out."

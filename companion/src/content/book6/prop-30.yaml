@@ -112,7 +112,8 @@ steps:
     text: "But FE is equal to AB, and ED to AE."
     highlight: [FE, AB, ED, AE]
     hint: |
-      Sides of the squares.
+      Opposite sides of rectangle {CE} give {FE} = {AC}.
+      The squares give {AC} = {AB} and {ED} = {AE}.
 
   - part: proof
     text: "Therefore, as BA is to AE, so is AE to EB."

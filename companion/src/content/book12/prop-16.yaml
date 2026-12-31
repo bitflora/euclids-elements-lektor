@@ -93,7 +93,9 @@ steps:
 reconstruction:
   lines:
     - text: |
-        Choose $n$ with $\cos(\pi/n) > r/R$; the $2^k$-gon's sides stay outside the inner circle. $\blacksquare$
+        Let $r < R$ be the radii. Choose a power of two $n \ge 4$ with $\cos(\pi/n) > r/R$.
+        Inscribe a regular $n$-gon in the outer circle. Each side is at distance
+        $R\cos(\pi/n) > r$ from the centre, so it misses the inner circle. $\blacksquare$
 
 commentary: |
   A lemma for [[XII.17]] and, through it, [[XII.18]].

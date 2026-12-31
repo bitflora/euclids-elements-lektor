@@ -1,6 +1,6 @@
 id: VI.14
 kind: theorem
-title: Equal parallelograms have reciprocally proportional sides
+title: Equal and equiangular parallelograms have reciprocally proportional sides
 
 paraphrase: |
   Two equiangular parallelograms {AB}, {BC} are equal exactly when the sides about the equal angles are
@@ -158,6 +158,7 @@ reconstruction:
         The same equivalence read backwards. $\blacksquare$
 
 commentary: |
-  VI.14 and its triangle version [[VI.15]] say, in Euclid's language, that the area of a parallelogram is
-  proportional to the product of its sides. The special case of rectangles is [[VI.16]]; Joyce notes VI.14
+  VI.14 says, in Euclid's language, that for a fixed included angle the area of a parallelogram is
+  proportional to the product of its adjacent sides. The triangle version is [[VI.15]].
+  The special case of rectangles is [[VI.16]]; Joyce notes VI.14
   is used in [[VI.16]] and [[VI.30]], and in Book X.

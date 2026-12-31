@@ -26,9 +26,10 @@ items:
       The larger is a *multiple* of the smaller when the smaller measures it.
     meaning: |
       The converse of Def. 1. Book V works constantly with *equimultiples*: "the same multiple" of two
-      different magnitudes, $m\,a$ and $m\,b$ with the same whole number $m$.
+      different magnitudes, $m\,a$ and $m\,b$ with the same integer $m\ge 2$.
     modern: |
-      $b$ is a multiple of $a$ when $b = n\,a$ for a whole number $n$. Equimultiples of $a, b$: $m a, m b$.
+      $b$ is a multiple of $a$ when $b = n\,a$ for an integer $n\ge 2$.
+      Equimultiples of $a, b$ are $m a, m b$ for the same integer $m\ge 2$.
     notes: |
       Euclid has no symbol for the number $m$; he says "the same multiple … that …", and proves facts about
       all multiples by drawing a case with two or three copies ([[V.1]]–[[V.6]]).

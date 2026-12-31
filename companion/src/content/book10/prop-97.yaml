@@ -167,7 +167,8 @@ steps:
     text: "Since then CM, MF are two unequal straight lines, and to CM there has been applied the rectangle CK, KM equal to the fourth part of the square on FM and deficient by a square figure, while CK is commensurable with KM, therefore the square on CM is greater than the square on MF by the square on a straight line commensurable in length with CM."
     highlight: [CM, FM]
     hint: |
-      [[X.17]]: the excess is commensurable with {CM}.
+      By [[X.17]], sq({CM}) exceeds sq({FM}) by a square whose side is
+      commensurable in length with {CM}.
 
   - part: proof
     text: "And CM is commensurable in length with the rational straight line CD set out; therefore CF is a first apotome."

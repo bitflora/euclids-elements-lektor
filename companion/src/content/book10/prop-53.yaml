@@ -149,7 +149,7 @@ steps:
     text: "Therefore FG is incommensurable in length with K; therefore the square on FG is greater than the square on GH by the square on a straight line incommensurable with FG."
     highlight: [FG]
     hint: |
-      … so the excess is incommensurable with {FG}.
+      … so *K*, the side of the excess square, is incommensurable in length with {FG}.
 
   - part: proof
     text: "And FG, GH are rational straight lines commensurable in square only, and neither of them is commensurable in length with the rational straight line E set out."

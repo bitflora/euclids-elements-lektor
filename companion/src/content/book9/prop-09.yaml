@@ -169,4 +169,5 @@ reconstruction:
         $a = s^3 \Rightarrow a^k = (s^k)^3$. $\blacksquare$
 
 commentary: |
-  The converse is [[IX.10]].
+  By [[IX.10]], if $a^k$ is a square and $k$ is odd, then $a$ is a square.
+  If $a^k$ is a cube and $k$ is not divisible by 3, then $a$ is a cube.
