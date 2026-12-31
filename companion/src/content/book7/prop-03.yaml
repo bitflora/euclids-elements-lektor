@@ -244,7 +244,7 @@ reconstruction:
         If $f$ divides $a, b, c$, then $f \mid d$ (porism), so $f \mid \gcd(d, c) = e$, so $f \le e$.
         $\blacksquare$
   closing: |
-    With 1 counted as a number the two cases merge: $e = \gcd(\gcd(a,b), c)$ always.
+    With 1 counted as a number, $e = \gcd(\gcd(a,b), c)$ holds for any three numbers, prime to one another or not.
 
 commentary: |
   The two cases can be combined even without counting the unit as a number. By hypothesis some number

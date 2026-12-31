@@ -58,8 +58,9 @@ diagram:
   given: [U0, U1, A, B, C, D, E, F, G, H1, H, K, L, ABK, CDL, M, M1, N, N1, EFM, GHN, AB, CD, EF, GH]
   caption: |
     {H} is placed so that $AB : CD = EF : GH$; {LCD} is similar to {KAB} and {NH} to {MF}. {O}, {P} are the third
-    proportionals, and {SR} on the arbitrary {QR} is the figure of the converse's reductio. Slide the points along the
-    lines.
+    proportionals. {QR} and the similar figure {SR} on it belong to the converse's reductio, which supposes
+    $AB : CD = EF : QR$. Here {QR} is drawn at will, so that proportion holds only when {QR} = {GH}. Slide the points
+    along the lines.
 
   readouts:
     - ["AB : CD", "EF : GH"]

@@ -101,7 +101,7 @@ steps:
     text: "And the square on BG is greater than the square on GC by the square on H; therefore the square on GB is greater than the square on GC by the square on a straight line incommensurable in length with GB."
     highlight: [BG]
     hint: |
-      … so the excess is incommensurable with {BG}.
+      … so *H*, the side of the excess square, is incommensurable in length with {BG}.
 
   - part: proof
     text: "And the annex CG is commensurable in length with the rational straight line A set out; therefore BC is a fifth apotome."

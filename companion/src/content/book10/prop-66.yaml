@@ -102,13 +102,13 @@ steps:
     text: "For the square on AE is greater than the square on EB either by the square on a straight line commensurable with AE or by the square on a straight line incommensurable with it."
     highlight: [AE, EB]
     hint: |
-      Two cases for the excess.
+      Two cases: the side of the excess square is commensurable with {AE}, or it is not.
 
   - part: proof
     text: "If then the square on AE is greater than the square on EB by the square on a straight line commensurable with AE, the square on CF will also be greater than the square on FD by the square on a straight line commensurable with CF."
     highlight: [CF, FD]
     hint: |
-      Commensurable excess carries over ([[X.14]]) …
+      If commensurable, the same holds for {CF}, {FD} ([[X.14]]) …
 
   - part: proof
     text: "And, if AE is commensurable with the rational straight line set out, CF will also be commensurable with it, and for this reason each of the straight lines AB, CD is a first binomial, that is, the same in order."
@@ -132,7 +132,7 @@ steps:
     text: "But, if the square on AE is greater than the square on EB by the square on a straight line incommensurable with AE, the square on CF is also greater than the square on FD by the square on a straight line incommensurable with CF."
     highlight: [CF, FD]
     hint: |
-      Incommensurable excess carries over too …
+      If incommensurable, likewise …
 
   - part: proof
     text: "And, if AE is commensurable with the rational straight line set out, CF is also commensurable with it, and each of the straight lines AB, CD is a fourth binomial."

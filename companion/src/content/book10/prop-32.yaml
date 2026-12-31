@@ -1,6 +1,6 @@
 id: X.32
 kind: problem
-title: Medials in square only, with a medial rectangle and a commensurable excess
+title: Medials in square only, with a medial rectangle and a commensurable excess side
 
 paraphrase: |
   Find medial lines {D}, {E}, commensurable in square only, whose rectangle is medial, with $\sqrt{D^2 - E^2}$

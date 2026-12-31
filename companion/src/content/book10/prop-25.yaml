@@ -42,8 +42,8 @@ diagram:
     - "BC;line;connect;B,C;0;0;0"
   aliases: { MK: HN, NL: LN, KH: HK, DA: AD }
   caption: |
-    The squares {AD}, {BE} and the rectangle {AC} are applied in turn to the rational line {FG}, giving
-    breadths {FH}, {HK}, {KL}.
+    The square {AD}, the rectangle {AC} and the square {BE} are applied in turn to the rational line {FG}, giving
+    breadths {FH}, {HK}, {KL} respectively.
 
 steps:
   - part: enunciation

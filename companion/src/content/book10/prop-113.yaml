@@ -152,7 +152,8 @@ steps:
     text: "If now the square on BC is greater than the square on CD by the square on a straight line commensurable with BC, the square on KF will also be greater than the square on FH by the square on a straight line commensurable with KF."
     highlight: [KH]
     hint: |
-      Same order: commensurable excess carries over …
+      Same order: if the side of the excess square is commensurable with {BC}, the same holds for
+      *KF*, *FH* …
 
   - part: proof
     text: "And, if BC is commensurable in length with the rational straight line set out, so also is KF; if CD is commensurable in length with the rational straight line set out, so also is FH, but, if neither of the straight lines BC, CD, then neither of the straight lines KF, FH."
@@ -164,7 +165,7 @@ steps:
     text: "But, if the square on BC is greater than the square on CD by the square on a straight line incommensurable with BC, the square on KF is also greater than the square on FH by the square on a straight line incommensurable with KF."
     highlight: [KH]
     hint: |
-      … incommensurable excess carries over …
+      … if incommensurable, likewise …
 
   - part: proof
     text: "And, if BC is commensurable with the rational straight line set out, so also is KF; if CD is so commensurable, in length with the rational straight line set out, so also is FH; but, if neither of the straight lines BC, CD, then neither of the straight lines KF, FH."

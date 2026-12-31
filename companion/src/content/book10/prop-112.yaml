@@ -139,13 +139,13 @@ steps:
     text: "Now the square on CD is greater than the square on DB either by the square on a straight line commensurable with CD or by the square on a straight line incommensurable with it."
     highlight: [K]
     hint: |
-      Same order: two cases for the excess.
+      Same order: two cases, as the side of the excess square is commensurable with *CD* or not.
 
   - part: proof
     text: "If then the square on CD is greater than the square on DB by the square on a straight line commensurable with CD, the square on FK is also greater than the square on KE by the square on a straight line commensurable with FK."
     highlight: [K]
     hint: |
-      Commensurable excess carries over …
+      If commensurable, the same holds for *FK*, *KE* …
 
   - part: proof
     text: "And, if CD is commensurable in length with the rational straight line set out, so also is FK; if BD is so commensurable, so also is KE; but, if neither of the straight lines CD, DB is so commensurable, neither of the straight lines FK, KE is so."
@@ -157,7 +157,7 @@ steps:
     text: "But, if the square on CD is greater than the square on DB by the square on a straight line incommensurable with CD, the square on FK is also greater than the square on KE by the square on a straight line incommensurable with FK."
     highlight: [K]
     hint: |
-      Incommensurable excess carries over …
+      If incommensurable, likewise …
 
   - part: proof
     text: "And, if CD is commensurable with the rational straight line set out, so also is FK; if BD is so commensurable, so also is KE; but, if neither of the straight lines CD, DB is so commensurable, neither of the straight lines FK, KE is so; so that FE is an apotome, the terms of which FK, KE are commensurable with the terms CD, DB of the binomial straight line and in the same ratio, and it has the same order as BC."

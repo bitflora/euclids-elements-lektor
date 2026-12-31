@@ -99,7 +99,8 @@ steps:
     text: "For it can be proved similarly that the rectangle DK, KM is equal to the square on MN, and that DK is incommensurable in length with KM; therefore the square on DM is greater than the square on MG by the square on a straight line incommensurable with DM."
     highlight: [DK, KM, DM]
     hint: |
-      {DK}, {KM} incommensurable: the excess is incommensurable with {DM}.
+      {DK}, {KM} incommensurable: the side of the excess square is incommensurable in length
+      with {DM} ([[X.18]]).
 
   - part: proof
     text: "And DM, MG are commensurable in square only, and the less, MG, is commensurable in length with DE."

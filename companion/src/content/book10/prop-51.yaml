@@ -109,7 +109,7 @@ steps:
     text: "Therefore EF is incommensurable in length with H; therefore the square on EF is greater than the square on GF by the square on a straight line incommensurable with EF."
     highlight: [EF, H]
     hint: |
-      … so the excess {H} is incommensurable with {EF}.
+      … so {H}, the side of the excess square, is incommensurable in length with {EF}.
 
   - part: proof
     text: "And EF, FG are rational straight lines commensurable in square only, and EF is commensurable in length with D."
@@ -134,4 +134,4 @@ reconstruction:
     - steps: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
       text: |
         $EF = \rho$, $FG = \rho\sqrt{AC/AB}$, where neither $AC/AB$ nor $BC/AB$ is the square of a rational
-        number: the excess $\rho\sqrt{BC/AB}$ is incommensurable with $\rho$. $\blacksquare$
+        number: the side of the excess square, $\rho\sqrt{BC/AB}$, is incommensurable with $\rho$. $\blacksquare$

@@ -68,7 +68,7 @@ steps:
     text: "If then the square on FH is greater than the square on FK by the square on a straight line commensurable with FH, while neither of the straight lines FH, FK is commensurable in length with the rational straight line FG set out, KH is a third apotome."
     highlight: [KH]
     hint: |
-      Commensurable excess, neither term commensurable with {FG}: a third apotome …
+      Side of the excess square commensurable, neither term commensurable with {FG}: a third apotome …
 
   - part: proof
     text: "But KL is rational, and the rectangle contained by a rational straight line and a third apotome is irrational, and the “side” of it is irrational, and is called a second apotome of a medial straight line; so that the “side” of LH, that is, of EC, is a second apotome of a medial straight line."
@@ -80,7 +80,7 @@ steps:
     text: "But, if the square on FH is greater than the square on FK by the square on a straight line incommensurable with FH, while neither of the straight lines HF, FK is commensurable in length with FG, KH is a sixth apotome."
     highlight: [KH]
     hint: |
-      Incommensurable excess: a sixth apotome …
+      Side of the excess square incommensurable: a sixth apotome …
 
   - part: proof
     text: "But the “side” of the rectangle contained by a rational straight line and a sixth apotome is a straight line which produces with a medial area a medial whole."

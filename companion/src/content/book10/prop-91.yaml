@@ -100,7 +100,8 @@ steps:
     text: "And the whole AG is commensurable with the rational straight line AC set out, and the square on AG is greater than the square on GD by the square on a straight line commensurable in length with AG; if therefore there be applied to AG a parallelogram equal to the fourth part of the square on DG and deficient by a square figure, it divides it into commensurable parts."
     highlight: [AG, AC]
     hint: |
-      {AG} commensurable with {AC}; excess commensurable with {AG} ([[X.Def.III.1]]); so [[X.17]] applies.
+      {AG} commensurable with {AC}; the side of the square sq({AG}) − sq({GD}) commensurable
+      with {AG} ([[X.Def.III.1]]); so [[X.17]] applies.
 
   - part: construction
     text: "Let DG be bisected at E, let there be applied to AG a parallelogram equal to the square on EG and deficient by a square figure, and let it be the rectangle AF, FG; therefore AF is commensurable with FG."

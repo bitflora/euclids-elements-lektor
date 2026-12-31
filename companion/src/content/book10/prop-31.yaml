@@ -1,6 +1,6 @@
 id: X.31
 kind: problem
-title: Medials in square only, with a rational rectangle and a commensurable excess
+title: Medials in square only, with a rational rectangle and a commensurable excess side
 
 paraphrase: |
   Find medial lines {C}, {D}, commensurable in square only, whose rectangle is rational, and such that

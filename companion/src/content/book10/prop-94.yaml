@@ -85,7 +85,8 @@ steps:
     text: "For let DG be the annex to AD; therefore AG, GD are rational straight lines commensurable in square only, AG is commensurable in length with the rational straight line AC set out, and the square on the whole AG is greater than the square on the annex DG by the square on a straight line incommensurable in length with AG,"
     highlight: [AG, DG]
     hint: |
-      Annex {DG}; {AG} commensurable with {AC}, excess incommensurable ([[X.Def.III.4]]).
+      Annex {DG}; {AG} commensurable with {AC}, the side of the square
+      sq({AG}) − sq({DG}) incommensurable with {AG} ([[X.Def.III.4]]).
 
   - part: proof
     text: "Since then the square on AG is greater than the square on GD by the square on a straight line incommensurable in length with AG, therefore, if there be applied to AG a parallelogram equal to the fourth part of the square on DG and deficient by a square figure, it will divide it into incommensurable parts."

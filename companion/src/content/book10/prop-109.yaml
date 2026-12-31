@@ -81,7 +81,7 @@ steps:
     text: "If then the square on HF is greater than the square on FK by the square on a straight line commensurable with HF, while the annex FK is commensurable in length with the rational straight line FG set out, KH is a second apotome."
     highlight: [KH]
     hint: |
-      Commensurable excess, annex commensurable with {FG}: a second apotome …
+      Side of the excess square commensurable, annex commensurable with {FG}: a second apotome …
 
   - part: proof
     text: "But FG is rational; so that the “side” of LH, that is, of EC, is a first apotome of a medial straight line."
@@ -93,7 +93,7 @@ steps:
     text: "But, if the square on HF is greater than the square on FK by the square on a straight line incommensurable with HF, while the annex FK is commensurable in length with the rational straight line FG set out, KH is a fifth apotome; so that the “side” of EC is a straight line which produces with a rational area a medial whole."
     highlight: [KH]
     hint: |
-      Incommensurable excess: a fifth apotome; side: produces with a rational area a medial whole ([[X.95]]).
+      Side of the excess square incommensurable: a fifth apotome; side: produces with a rational area a medial whole ([[X.95]]).
 
 reconstruction:
   lines:

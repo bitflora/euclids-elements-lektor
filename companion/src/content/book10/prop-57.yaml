@@ -79,7 +79,8 @@ steps:
     text: "For, since AD is a fourth binomial straight line, therefore AE, ED are rational straight lines commensurable in square only, the square on AE is greater than the square on ED by the square on a straight line incommensurable with AE, and AE is commensurable in length with AB."
     highlight: [AE, ED]
     hint: |
-      Fourth binomial: {AE} commensurable with {AB}, the excess incommensurable with {AE} ([[X.Def.II.4]]).
+      Fourth binomial: {AE} commensurable with {AB}, the side of the square
+      sq({AE}) − sq({ED}) incommensurable with {AE} ([[X.Def.II.4]]).
 
   - part: construction
     text: "Let DE be bisected at F, and let there be applied to AE a parallelogram, the rectangle AG, GE, equal to the square on EF; therefore AG is incommensurable in length with GE."

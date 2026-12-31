@@ -85,13 +85,13 @@ steps:
     text: "And the square on AE is greater than the square on EB either by the square on a straight line commensurable with AE or by the square on a straight line incommensurable with it."
     highlight: [AE, BE]
     hint: |
-      Two cases for the excess.
+      Two cases: the side of the excess square is commensurable with {AE}, or it is not.
 
   - part: proof
     text: "If then the square on AE is greater than the square on EB by the square on a straight line commensurable with AE, the square on CF will also be greater than the square on FD by the square on a straight line commensurable with CF."
     highlight: [CF, DF]
     hint: |
-      Commensurable excess carries over ([[X.14]]) …
+      If commensurable, the same holds for {CF}, {FD} ([[X.14]]) …
 
   - part: proof
     text: "And, if AE is commensurable in length with the rational straight line set out, CF is so also, if BE, then DF also, [id.] and, if neither of the straight lines AE, EB, then neither of the straight lines CF, FD."
@@ -103,7 +103,7 @@ steps:
     text: "But, if the square on AE is greater than the square on EB by the square on a straight line incommensurable with AE, the square on CF will also be greater than the square on FD by the square on a straight line incommensurable with CF."
     highlight: [CF, DF]
     hint: |
-      Incommensurable excess carries over …
+      If incommensurable, likewise …
 
   - part: proof
     text: "And, if AE is commensurable in length with the rational straight line set out, CF is so also, if BE, then DF also, and, if neither of the straight lines AE, EB, then neither of the straight lines CF, FD."
