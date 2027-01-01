@@ -259,7 +259,14 @@ steps:
   - part: setting-out
     text: "[Case 2.]"
     hint: |
-      The other case.
+      Euclid now takes {AE} > {EB}. He does not mention {AE} = {EB}, but Case 1 still works there. Choose a
+      multiple {FG} of {AE} greater than {D}; the same multiple of {EB} gives {GH} = {K}. Since {GH} ≥ {M} and
+      {FG} > {D}, their sum {FH} exceeds {M} + {D} = {N}, while {K} < {N}.
+    explain:
+      implicit: |
+        {AE} = {EB} can happen: it means that {AB} is double {C}. For example, let {AB} = 6, {C} = 3, {D} = 5,
+        so that {AE} = {EB} = 3. Six copies give {FG} = {GH} = {K} = 18. The first multiple of {D} greater than
+        18 is {N} = 20, and the one before it is {M} = 15. So {K} < {N} < {FH}, that is, 18 < 20 < 36.
 
   - part: setting-out
     text: "Again, let AE be greater than EB."
@@ -361,3 +368,5 @@ gaps: |
   - **Least multiple**: choosing "the first" multiple of {D} that exceeds {K} uses the well-ordering of the
     whole numbers.
   - **Case 2** is completed only by "in the same manner".
+  - **{AE} = {EB}**, when {AB} is double {C}, falls under neither case as stated. The argument of Case 1
+    covers it unchanged.
